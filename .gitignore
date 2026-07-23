@@ -1,0 +1,74 @@
+# Dependencies
+node_modules/
+
+# Compiled and generated output
+dist/
+dist-web/
+web-build/
+coverage/
+.expo/
+.next/
+.turbo/
+.cache/
+*.tsbuildinfo
+expo-env.d.ts
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.seed
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Native mobile build output and signing material
+android/
+ios/
+.gradle/
+.kotlin/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+
+# Test and tooling output
+.nyc_output/
+test-results/
+playwright-report/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Local assistant/tool configuration
+.agents/
+.codex/
+.claude/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+.thumbnail

@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<template id="__bundler_thumbnail" data-bg-color="#0a0c0b">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#0a0c0b"/>
+    <circle cx="600" cy="400" r="230" fill="none" stroke="#c8ff3c" stroke-opacity="0.14" stroke-width="6"/>
+    <rect x="516" y="300" width="168" height="180" rx="46" fill="#c8ff3c"/>
+    <path d="M600 330l-52 26v39c0 33 22 55 52 65 30-10 52-32 52-65v-39l-52-26z" fill="#0a0c0b"/>
+    <path d="M581 405l19-13 19 13-7 23h-24l-7-23z" fill="#c8ff3c"/>
+  </svg>
+</template>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:radial-gradient(140% 90% at 50% 0%,#141a17 0%,#070908 55%,#050605 100%);min-height:100vh;font-family:'Archivo',system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;align-items:center;justify-content:center;padding:28px 0}
+a{color:#c8ff3c;text-decoration:none}a:hover{color:#dcff85}
+.tc-phone{
+  --bg:#0a0c0b; --nav:rgba(12,15,13,.92); --sheet:#0f1311;
+  --surface:#141916; --surface2:#1c231f; --surface3:#0f1210;
+  --text:#f2f5f2; --text2:#cdd4ce; --muted:#8b968d; --muted2:#9aa69d; --faint:#5f6a62; --disable:#4b544d;
+  --hair04:rgba(255,255,255,.04); --hair05:rgba(255,255,255,.05); --hair06:rgba(255,255,255,.06);
+  --hair08:rgba(255,255,255,.08); --hair09:rgba(255,255,255,.09); --hair10:rgba(255,255,255,.1);
+  --hair12:rgba(255,255,255,.12); --hair15:rgba(255,255,255,.15); --hair20:rgba(255,255,255,.2);
+}
+.tc-phone.tc-light{
+  --bg:#eaeee6; --nav:rgba(247,249,244,.92); --sheet:#ffffff;
+  --surface:#ffffff; --surface2:#eaefe4; --surface3:#e4e9dd;
+  --text:#12160f; --text2:#414d43; --muted:#6b756c; --muted2:#5f6a60; --faint:#98a197; --disable:#b2bab0;
+  --hair04:rgba(0,0,0,.05); --hair05:rgba(0,0,0,.06); --hair06:rgba(0,0,0,.07);
+  --hair08:rgba(0,0,0,.09); --hair09:rgba(0,0,0,.1); --hair10:rgba(0,0,0,.1);
+  --hair12:rgba(0,0,0,.13); --hair15:rgba(0,0,0,.16); --hair20:rgba(0,0,0,.2);
+}
+#tc-scroll::-webkit-scrollbar{width:0;height:0}
+.tc-phone [style*="overflow-x"]::-webkit-scrollbar{display:none;width:0;height:0}
+.tc-phone [style*="overflow-x"]{scrollbar-width:none;-ms-overflow-style:none}
+@keyframes tcup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes tcpin{0%{transform:scale(.4);opacity:0}60%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
+@keyframes tcpulse{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes tcspin{to{transform:rotate(360deg)}}
+</style>
+</helmet>
+<div class="tc-phone" style="width:390px;height:844px;position:relative;border-radius:52px;background:var(--bg);box-shadow:0 0 0 11px #161917,0 0 0 13px #2a2f2b,0 40px 90px -20px rgba(0,0,0,.8);overflow:hidden;font-family:'Archivo',sans-serif">
+
+  <div style="position:absolute;top:0;left:0;right:0;height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;z-index:60;color:var(--text);font-size:14px;font-weight:700;pointer-events:none">
+    <span>9:41</span>
+    <div style="position:absolute;left:50%;top:10px;transform:translateX(-50%);width:104px;height:26px;background:#050605;border-radius:16px"></div>
+    <div style="display:flex;gap:6px;align-items:center">
+      <span style="font-size:11px">5G</span>
+      <div style="width:22px;height:11px;border:1.5px solid var(--text);border-radius:3px;position:relative"><div style="position:absolute;inset:1.5px;right:5px;background:#c8ff3c;border-radius:1px"></div></div>
+    </div>
+  </div>
+
+  <div id="tc-scroll" style="position:absolute;inset:0;overflow-y:auto;background:var(--bg)">
+
+    <!-- SPLASH -->
+    <sc-if value="{{ isSplash }}" hint-placeholder-val="{{ true }}">
+      <div style="height:844px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(120% 80% at 50% 30%,#12331e 0%,#0a0c0b 60%);position:relative;overflow:hidden">
+        <div style="position:absolute;top:120px;left:50%;transform:translateX(-50%);width:280px;height:280px;border:2px solid rgba(200,255,60,.12);border-radius:50%"></div>
+        <div style="position:absolute;bottom:80px;left:50%;transform:translateX(-50%);width:520px;height:520px;border:2px solid rgba(200,255,60,.06);border-radius:50%"></div>
+        <div style="width:96px;height:96px;border-radius:28px;background:#c8ff3c;display:flex;align-items:center;justify-content:center;box-shadow:0 20px 50px -10px rgba(200,255,60,.5);animation:tcpin .7s ease both">
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z" fill="#0a0c0b"></path><path d="m9 12 3-2 3 2-1.2 3.6H10.2L9 12Z" fill="#c8ff3c"></path></svg>
+        </div>
+        <div style="font-family:'Anton',sans-serif;font-size:44px;letter-spacing:2px;color:var(--text);margin-top:26px;animation:tcup .6s .15s both">TOP<span style="color:#c8ff3c">CORNER</span></div>
+        <div style="color:#8b968d;font-size:13px;letter-spacing:3px;text-transform:uppercase;margin-top:4px;animation:tcup .6s .3s both">Book · Play · Compete</div>
+        <div style="position:absolute;bottom:70px;width:26px;height:26px;border:3px solid rgba(200,255,60,.25);border-top-color:#c8ff3c;border-radius:50%;animation:tcspin .8s linear infinite"></div>
+      </div>
+    </sc-if>
+
+    <!-- LOGIN -->
+    <sc-if value="{{ isLogin }}" hint-placeholder-val="{{ false }}">
+      <div style="min-height:844px;display:flex;flex-direction:column;padding:0 26px;background:linear-gradient(180deg,#0f1f14 0%,#0a0c0b 45%)">
+        <div style="height:200px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:6px">
+          <div style="width:60px;height:60px;border-radius:18px;background:#c8ff3c;display:flex;align-items:center;justify-content:center"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-4Z" fill="#0a0c0b"></path></svg></div>
+        </div>
+        <div style="font-family:'Anton',sans-serif;font-size:38px;line-height:1.05;color:var(--text);letter-spacing:.5px">GET IN THE<br><span style="color:#c8ff3c">GAME.</span></div>
+        <div style="color:#8b968d;font-size:15px;margin-top:12px;line-height:1.5">Book pitches, join games near you, and split the cost in seconds.</div>
+        <div style="margin-top:34px;display:flex;flex-direction:column;gap:12px">
+          <div style="background:var(--surface);border:1px solid var(--hair09);border-radius:14px;padding:15px 16px;color:#8b968d;font-size:14px">Phone or email</div>
+          <div style="background:var(--surface);border:1px solid var(--hair09);border-radius:14px;padding:15px 16px;color:#8b968d;font-size:14px">Password</div>
+        </div>
+        <button onClick="{{ login }}" style="margin-top:20px;background:#c8ff3c;color:#0a0c0b;border:none;border-radius:14px;padding:17px;font-family:'Archivo';font-weight:800;font-size:16px;cursor:pointer">Continue</button>
+        <div style="display:flex;align-items:center;gap:12px;margin:22px 0;color:#5f6a62;font-size:12px"><div style="flex:1;height:1px;background:var(--hair08)"></div>OR<div style="flex:1;height:1px;background:var(--hair08)"></div></div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+          <button onClick="{{ login }}" style="background:var(--surface);border:1px solid var(--hair10);border-radius:14px;padding:14px;color:var(--text);font-family:'Archivo';font-weight:600;font-size:14px;cursor:pointer">Continue with Google</button>
+          <button onClick="{{ login }}" style="background:var(--surface);border:1px solid var(--hair10);border-radius:14px;padding:14px;color:var(--text);font-family:'Archivo';font-weight:600;font-size:14px;cursor:pointer">Continue with Apple</button>
+        </div>
+        <div onClick="{{ skipLogin }}" style="text-align:center;color:#8b968d;font-size:13px;margin-top:26px;cursor:pointer">New here? <span style="color:#c8ff3c;font-weight:700">Create account</span></div>
+      </div>
+    </sc-if>
+
+    <!-- ONBOARD -->
+    <sc-if value="{{ isOnboard }}" hint-placeholder-val="{{ false }}">
+      <div style="min-height:844px;display:flex;flex-direction:column;padding:60px 26px 26px;background:linear-gradient(180deg,#0f1f14,#0a0c0b 40%)">
+        <div style="display:flex;gap:6px;margin-bottom:28px">
+          <div style="flex:1;height:4px;border-radius:2px;background:#c8ff3c"></div>
+          <div style="flex:1;height:4px;border-radius:2px;background:{{ onbStep2 }}"></div>
+          <div style="flex:1;height:4px;border-radius:2px;background:{{ onbStep3 }}"></div>
+        </div>
+        <sc-if value="{{ onbIs1 }}" hint-placeholder-val="{{ true }}">
+          <div style="font-family:'Anton',sans-serif;font-size:30px;color:var(--text)">WHAT'S YOUR POSITION?</div>
+          <div style="color:#8b968d;font-size:14px;margin:8px 0 24px">Captains use this to invite you to the right games.</div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <sc-for list="{{ posChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.select }}" style="padding:12px 18px;border-radius:12px;border:1px solid var(--hair12);background:{{ c.bg }};color:{{ c.col }};font-family:'Archivo';font-weight:700;font-size:14px;cursor:pointer">{{ c.label }}</button></sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ onbIs2 }}" hint-placeholder-val="{{ false }}">
+          <div style="font-family:'Anton',sans-serif;font-size:30px;color:var(--text)">WHAT'S YOUR LEVEL?</div>
+          <div style="color:#8b968d;font-size:14px;margin:8px 0 24px">We'll match you to balanced games.</div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <sc-for list="{{ lvlChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.select }}" style="text-align:left;padding:16px 18px;border-radius:14px;border:1px solid var(--hair12);background:{{ c.bg }};color:{{ c.col }};font-family:'Archivo';font-weight:700;font-size:15px;cursor:pointer">{{ c.label }}</button></sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ onbIs3 }}" hint-placeholder-val="{{ false }}">
+          <div style="font-family:'Anton',sans-serif;font-size:30px;color:var(--text)">STAY IN THE LOOP</div>
+          <div style="color:#8b968d;font-size:14px;margin:8px 0 24px">Turn on alerts for game invites, payments and match reminders.</div>
+          <div style="display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:16px"><div style="width:38px;height:38px;border-radius:11px;background:rgba(200,255,60,.14);display:flex;align-items:center;justify-content:center;color:#c8ff3c;font-weight:800">🔔</div><div style="flex:1;color:var(--text);font-weight:600;font-size:14px">Push notifications</div><div style="width:44px;height:26px;background:#c8ff3c;border-radius:14px;position:relative"><div style="position:absolute;top:3px;right:3px;width:20px;height:20px;background:#0a0c0b;border-radius:50%"></div></div></div>
+            <div style="display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:16px"><div style="width:38px;height:38px;border-radius:11px;background:rgba(77,163,255,.14);display:flex;align-items:center;justify-content:center;color:#4da3ff;font-weight:800">📍</div><div style="flex:1;color:var(--text);font-weight:600;font-size:14px">Location — find nearby turfs</div><div style="width:44px;height:26px;background:#c8ff3c;border-radius:14px;position:relative"><div style="position:absolute;top:3px;right:3px;width:20px;height:20px;background:#0a0c0b;border-radius:50%"></div></div></div>
+          </div>
+        </sc-if>
+        <div style="flex:1"></div>
+        <button onClick="{{ onbNext }}" style="background:#c8ff3c;color:#0a0c0b;border:none;border-radius:14px;padding:17px;font-family:'Archivo';font-weight:800;font-size:16px;cursor:pointer">{{ onbCta }}</button>
+        <button onClick="{{ onbBack }}" style="background:none;border:none;color:#8b968d;font-size:14px;margin-top:12px;cursor:pointer;font-family:'Archivo'">Back</button>
+      </div>
+    </sc-if>
+
+    <!-- HOME -->
+    <sc-if value="{{ isHome }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:64px 0 110px">
+        <div style="padding:0 20px;display:flex;align-items:center;justify-content:space-between">
+          <div style="display:flex;align-items:center;gap:13px">
+            <div onClick="{{ goProfile }}" style="width:48px;height:48px;border-radius:50%;background:#c8ff3c;display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:18px;cursor:pointer;flex:none">JR</div>
+            <div style="display:flex;flex-direction:column;gap:4px">
+              <div style="font-family:'Anton',sans-serif;font-size:22px;color:var(--text);letter-spacing:.5px;line-height:1">HEY, JORDAN</div>
+              <div style="color:var(--muted);font-size:12px;display:flex;align-items:center;gap:5px;line-height:1">{{ greeting }} · <span onClick="{{ changeArea }}" style="color:var(--text2);font-weight:700;cursor:pointer">📍 Westlands ⌄</span></div>
+            </div>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center">
+          <div onClick="{{ toggleTheme }}" style="width:44px;height:44px;border-radius:14px;background:var(--surface);border:1px solid var(--hair08);display:flex;align-items:center;justify-content:center;cursor:pointer">
+            <sc-if value="{{ isDark }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="1.8"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></sc-if>
+            <sc-if value="{{ isLight }}" hint-placeholder-val="{{ false }}"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg></sc-if>
+          </div>
+          <div onClick="{{ openNotif }}" style="position:relative;width:44px;height:44px;border-radius:14px;background:var(--surface);border:1px solid var(--hair08);display:flex;align-items:center;justify-content:center;cursor:pointer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="1.8"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path></svg>
+            <div style="position:absolute;top:9px;right:10px;width:8px;height:8px;background:#c8ff3c;border-radius:50%;border:2px solid var(--bg)"></div>
+          </div>
+          </div>
+        </div>
+
+        <!-- PLAY TONIGHT hero -->
+        <div style="padding:26px 20px 0">
+          <sc-if value="{{ hasHero }}" hint-placeholder-val="{{ true }}">
+          <div onClick="{{ heroMatch.open }}" style="position:relative;border-radius:22px;overflow:hidden;cursor:pointer;background:#0f2417;border:1px solid rgba(200,255,60,.22)">
+            <div style="position:absolute;inset:0;background:repeating-linear-gradient(112deg,#1b7040 0 15px,#155a34 15px 30px);opacity:.9"></div>
+            <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,13,.55) 0%,rgba(10,14,11,.82) 62%,rgba(10,14,11,.96) 100%)"></div>
+            <div style="position:relative;padding:20px 20px 22px">
+              <div style="display:flex;align-items:center;gap:8px">
+                <span style="font-size:10px;font-weight:900;letter-spacing:1px;color:#0a0c0b;background:#c8ff3c;padding:4px 9px;border-radius:7px">⚡ PLAY TONIGHT</span>
+                <span style="font-size:10px;font-weight:700;color:#c8ff3c;background:rgba(10,12,11,.5);padding:4px 9px;border-radius:7px">Matches your position</span>
+              </div>
+              <div style="font-family:'Anton',sans-serif;font-size:28px;color:#fff;margin-top:18px;line-height:1">{{ heroMatch.title }}</div>
+              <div style="color:#cdd4ce;font-size:13px;margin-top:9px">{{ heroMatch.fmt }} · {{ heroMatch.level }} · {{ heroMatch.when }}</div>
+              <div style="color:#cdd4ce;font-size:13px;margin-top:3px">{{ heroMatch.turf }} · {{ heroMatch.dist }} away</div>
+              <div style="display:inline-flex;align-items:center;gap:6px;margin-top:15px;background:rgba(255,207,77,.16);border:1px solid rgba(255,207,77,.35);color:#ffcf4d;font-size:12px;font-weight:800;padding:7px 12px;border-radius:9px">🎯 Needs 1 midfielder — that's you</div>
+              <div style="display:flex;align-items:center;gap:14px;margin-top:20px">
+                <div style="flex:none"><span style="font-family:'Anton';font-size:26px;color:#fff">${{ heroMatch.price }}</span><span style="color:#8b968d;font-size:12px;font-weight:600">/player</span></div>
+                <button onClick="{{ heroMatch.join }}" style="flex:none;margin-left:auto;background:#c8ff3c;color:#0a0c0b;border:none;border-radius:13px;padding:14px 30px;font-weight:800;font-size:15px;font-family:'Archivo';cursor:pointer">{{ heroMatch.joinLabel }}</button>
+              </div>
+            </div>
+          </div>
+          </sc-if>
+          <sc-if value="{{ hasHeroEmpty }}" hint-placeholder-val="{{ false }}">
+          <div style="border-radius:22px;background:var(--surface);border:1px dashed var(--hair15);padding:26px 20px;text-align:center">
+            <div style="width:52px;height:52px;border-radius:15px;background:var(--surface2);display:flex;align-items:center;justify-content:center;margin:0 auto;font-size:24px">🌙</div>
+            <div style="font-family:'Anton',sans-serif;font-size:20px;color:var(--text);margin-top:14px">NO MATCH FITS YOU TONIGHT</div>
+            <div style="color:var(--muted);font-size:13px;margin-top:6px;line-height:1.5;text-wrap:pretty">We'll alert you the moment a 7v7 opens near Westlands. Meanwhile:</div>
+            <div style="display:flex;gap:10px;margin-top:16px">
+              <button onClick="{{ goExplore }}" style="flex:1;background:#c8ff3c;color:#0a0c0b;border:none;border-radius:12px;padding:13px;font-weight:800;font-size:14px;font-family:'Archivo';cursor:pointer">Browse matches</button>
+              <button onClick="{{ goCreate }}" style="flex:1;background:var(--surface2);color:var(--text);border:1px solid var(--hair12);border-radius:12px;padding:13px;font-weight:700;font-size:14px;font-family:'Archivo';cursor:pointer">Create one</button>
+            </div>
+          </div>
+          </sc-if>
+        </div>
+
+        <!-- quick actions (4) -->
+        <div style="display:flex;gap:10px;padding:18px 20px 0">
+          <div onClick="{{ goPlay }}" style="flex:1;cursor:pointer;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c8ff3c" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="m9 8 3-2 3 2-1 4h-4l-1-4Z"></path></svg><span style="color:var(--text);font-size:11px;font-weight:700">Find Match</span></div>
+          <div onClick="{{ goBook }}" style="flex:1;cursor:pointer;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c8ff3c" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"></rect><path d="M3 9h18M8 2v4M16 2v4"></path></svg><span style="color:var(--text);font-size:11px;font-weight:700">Book Turf</span></div>
+          <div onClick="{{ goCreate }}" style="flex:1;cursor:pointer;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#c8ff3c" stroke-width="2"><path d="M12 5v14M5 12h14"></path></svg><span style="color:var(--text);font-size:11px;font-weight:700">Create</span></div>
+          <div onClick="{{ goCompete }}" style="flex:1;cursor:pointer;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:8px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffcf4d" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 5H4v2a3 3 0 0 0 3 3M17 5h3v2a3 3 0 0 1-3 3"></path></svg><span style="color:var(--text);font-size:11px;font-weight:700">Compete</span></div>
+        </div>
+
+        <!-- next game -->
+        <div style="padding:24px 20px 0">
+          <div style="font-family:'Anton',sans-serif;font-size:15px;letter-spacing:1px;color:var(--text);margin-bottom:12px">YOUR NEXT GAME</div>
+          <sc-if value="{{ hasUpcoming }}" hint-placeholder-val="{{ true }}">
+          <div style="border-radius:20px;overflow:hidden;background:var(--surface);border:1px solid var(--hair08)">
+            <div style="height:96px;background:repeating-linear-gradient(112deg,#1b7040 0 16px,#155a34 16px 32px);position:relative;display:flex;align-items:flex-end;padding:12px 16px"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,11,0) 40%,rgba(10,12,11,.85))"></div><div style="position:relative;color:#c8ff3c;font-weight:800;font-size:12px;background:rgba(10,12,11,.6);padding:4px 10px;border-radius:8px">TODAY · 7:00 PM</div></div>
+            <div style="padding:14px 16px">
+              <div style="font-family:'Anton',sans-serif;font-size:19px;color:var(--text)">TUESDAY 5V5 KICKABOUT</div>
+              <div style="color:#8b968d;font-size:13px;margin-top:3px">Riverside Arena · Downtown · 1.2 mi</div>
+              <div style="display:flex;gap:8px;margin-top:14px">
+                <button style="flex:1;background:#c8ff3c;color:#0a0c0b;border:none;border-radius:11px;padding:12px;font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Directions</button>
+                <button style="flex:1;background:var(--surface2);color:var(--text);border:1px solid var(--hair10);border-radius:11px;padding:12px;font-weight:700;font-size:13px;font-family:'Archivo';cursor:pointer">Payment: Paid ✓</button>
+              </div>
+            </div>
+          </div>
+          </sc-if>
+          <sc-if value="{{ hasUpcomingEmpty }}" hint-placeholder-val="{{ false }}">
+          <div style="border-radius:20px;background:var(--surface);border:1px dashed var(--hair15);padding:22px 20px;display:flex;align-items:center;gap:14px">
+            <div style="width:46px;height:46px;border-radius:13px;background:var(--surface2);display:flex;align-items:center;justify-content:center;font-size:22px;flex:none">📅</div>
+            <div style="flex:1">
+              <div style="color:var(--text);font-weight:800;font-size:14px">Nothing booked yet</div>
+              <div style="color:var(--muted);font-size:12px;margin-top:2px;line-height:1.4">Join a match or book a turf and it'll show up here with a countdown.</div>
+            </div>
+            <button onClick="{{ goExplore }}" style="background:#c8ff3c;color:#0a0c0b;border:none;border-radius:11px;padding:10px 16px;font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer;flex:none">Find</button>
+          </div>
+          </sc-if>
+        </div>
+
+        <!-- games needing players -->
+        <div style="padding:26px 0 0">
+          <div style="padding:0 20px;display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px"><div style="font-family:'Anton',sans-serif;font-size:15px;letter-spacing:1px;color:var(--text)">RECOMMENDED MATCHES</div><span onClick="{{ goPlay }}" style="color:#c8ff3c;font-size:12px;font-weight:700;cursor:pointer">See all</span></div>
+          <div style="display:flex;gap:12px;padding:0 20px;overflow-x:auto">
+            <sc-for list="{{ gamesNeed }}" as="g" hint-placeholder-count="3">
+              <div onClick="{{ g.open }}" style="flex:none;width:230px;background:var(--surface);border:1px solid var(--hair08);border-radius:18px;padding:14px;cursor:pointer">
+                <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:10px;font-weight:800;letter-spacing:.5px;color:#0a0c0b;background:#c8ff3c;padding:3px 8px;border-radius:6px">{{ g.fmt }}</span><span style="color:#8b968d;font-size:11px">{{ g.level }}</span></div>
+                <div style="font-family:'Anton',sans-serif;font-size:16px;color:var(--text);margin-top:10px;line-height:1.1">{{ g.title }}</div>
+                <div style="color:#8b968d;font-size:12px;margin-top:4px">{{ g.turf }} · {{ g.when }}</div>
+                <div style="margin-top:10px;padding:8px 10px;background:rgba(255,207,77,.1);border-radius:9px;color:#ffcf4d;font-size:11px;font-weight:700">Needs: {{ g.needsStr }}</div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-top:11px"><span style="color:var(--text);font-weight:800;font-size:15px">${{ g.price }}<span style="color:#8b968d;font-size:11px;font-weight:500">/player</span></span><button onClick="{{ g.join }}" style="background:#c8ff3c;color:#0a0c0b;border:none;border-radius:9px;padding:8px 16px;font-weight:800;font-size:12px;font-family:'Archivo';cursor:pointer">Join</button></div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <!-- suggested turfs -->
+        <div style="padding:26px 0 0">
+          <div style="padding:0 20px;display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px"><div style="font-family:'Anton',sans-serif;font-size:15px;letter-spacing:1px;color:var(--text)">TURFS NEAR YOU</div><span onClick="{{ goBook }}" style="color:#c8ff3c;font-size:12px;font-weight:700;cursor:pointer">See all</span></div>
+          <div style="display:flex;gap:12px;padding:0 20px;overflow-x:auto">
+            <sc-for list="{{ topTurfs }}" as="t" hint-placeholder-count="4">
+              <div onClick="{{ t.open }}" style="flex:none;width:180px;background:var(--surface);border:1px solid var(--hair08);border-radius:18px;overflow:hidden;cursor:pointer">
+                <div style="height:100px;background:{{ t.img }};position:relative"><div onClick="{{ t.toggleFav }}" style="position:absolute;top:8px;right:8px;width:30px;height:30px;border-radius:9px;background:rgba(10,12,11,.55);display:flex;align-items:center;justify-content:center;font-size:14px">{{ t.heart }}</div><div style="position:absolute;bottom:8px;left:8px;background:rgba(10,12,11,.65);color:#c8ff3c;font-size:11px;font-weight:700;padding:3px 8px;border-radius:7px">★ {{ t.rating }}</div></div>
+                <div style="padding:11px 12px"><div style="font-weight:800;color:var(--text);font-size:14px">{{ t.name }}</div><div style="color:#8b968d;font-size:11px;margin-top:2px">{{ t.area }} · {{ t.dist }}</div><div style="color:#c8ff3c;font-size:13px;font-weight:800;margin-top:8px">from ${{ t.price }}<span style="color:#8b968d;font-size:11px;font-weight:500">/hr</span></div></div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <!-- friends playing -->
+        <div style="padding:26px 0 0">
+          <div style="padding:0 20px;display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px"><div style="font-family:'Anton',sans-serif;font-size:15px;letter-spacing:1px;color:var(--text)">FRIENDS PLAYING</div><span onClick="{{ goCommunity }}" style="color:#c8ff3c;font-size:12px;font-weight:700;cursor:pointer">See all</span></div>
+          <div style="display:flex;gap:10px;padding:0 20px;overflow-x:auto">
+            <sc-for list="{{ friendsPlaying }}" as="f" hint-placeholder-count="4">
+              <div onClick="{{ f.open }}" style="flex:none;width:150px;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:13px;cursor:pointer">
+                <div style="display:flex;align-items:center;gap:9px">
+                  <div style="width:38px;height:38px;border-radius:50%;background:{{ f.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:13px">{{ f.init }}</div>
+                  <div><div style="color:var(--text);font-weight:800;font-size:13px">{{ f.name }}</div><div style="color:var(--muted);font-size:11px">{{ f.when }}</div></div>
+                </div>
+                <div style="margin-top:10px;padding:7px 9px;background:var(--surface2);border-radius:9px;color:var(--text2);font-size:11px;font-weight:600;display:flex;align-items:center;gap:5px">⚽ {{ f.match }}</div>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+
+        <!-- suggested players -->
+        <div style="padding:26px 0 0">
+          <div style="padding:0 20px;display:flex;align-items:baseline;justify-content:space-between;margin-bottom:12px"><div style="font-family:'Anton',sans-serif;font-size:15px;letter-spacing:1px;color:var(--text)">PLAYERS FOR YOU</div><span onClick="{{ goCommunity }}" style="color:#c8ff3c;font-size:12px;font-weight:700;cursor:pointer">See all</span></div>
+          <div style="display:flex;gap:12px;padding:0 20px;overflow-x:auto">
+            <sc-for list="{{ suggestPlayers }}" as="p" hint-placeholder-count="4">
+              <div onClick="{{ p.open }}" style="flex:none;width:130px;background:var(--surface);border:1px solid var(--hair08);border-radius:18px;padding:14px;text-align:center;cursor:pointer">
+                <div style="width:52px;height:52px;border-radius:50%;margin:0 auto;background:{{ p.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-size:17px;font-family:'Anton'">{{ p.init }}</div>
+                <div style="color:var(--text);font-weight:700;font-size:13px;margin-top:9px">{{ p.name }}</div>
+                <div style="color:#8b968d;font-size:11px">{{ p.pos }} · Lvl {{ p.level }}</div>
+                <button style="margin-top:9px;width:100%;background:var(--surface2);border:1px solid rgba(200,255,60,.3);color:#c8ff3c;border-radius:9px;padding:7px;font-weight:700;font-size:12px;font-family:'Archivo';cursor:pointer">+ Follow</button>
+              </div>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- BOOK -->
+    <sc-if value="{{ isBook }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:56px 0 110px">
+        <div style="padding:0 20px">
+          <div style="font-family:'Anton',sans-serif;font-size:26px;color:var(--text);letter-spacing:.5px">BOOK A TURF</div>
+          <div style="display:flex;gap:10px;margin-top:14px">
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair09);border-radius:13px;padding:13px 14px;display:flex;align-items:center;gap:9px;color:#8b968d;font-size:14px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#8b968d" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3-3"></path></svg>Search turfs or areas</div>
+            <div onClick="{{ toggleMap }}" style="width:48px;height:48px;border-radius:13px;background:{{ mapBtnBg }};border:1px solid var(--hair10);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:{{ mapBtnStroke }}" stroke-width="2"><path d="m9 4-6 2v14l6-2 6 2 6-2V4l-6 2-6-2ZM9 4v14M15 6v14"></path></svg></div>
+          </div>
+          <div style="display:flex;gap:8px;margin-top:14px;overflow-x:auto">
+            <sc-for list="{{ formatChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.select }}" style="flex:none;padding:9px 15px;border-radius:11px;border:1px solid var(--hair10);background:{{ c.bg }};color:{{ c.col }};font-weight:700;font-size:13px;font-family:'Archivo';cursor:pointer">{{ c.label }}</button></sc-for>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:16px">
+            <div style="color:#8b968d;font-size:13px"><span style="color:var(--text);font-weight:700">{{ turfsCount }} turfs</span> near Downtown</div>
+            <div onClick="{{ toggleFilters }}" style="display:flex;align-items:center;gap:6px;color:#c8ff3c;font-size:13px;font-weight:700;cursor:pointer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#c8ff3c" stroke-width="2"><path d="M4 6h16M7 12h10M10 18h4"></path></svg>Filters</div>
+          </div>
+        </div>
+
+        <!-- map view -->
+        <sc-if value="{{ mapView }}" hint-placeholder-val="{{ false }}">
+          <div style="margin:14px 20px 0;height:220px;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(135deg,#102016,#0d1512);border:1px solid var(--hair08)">
+            <div style="position:absolute;inset:0;background-image:linear-gradient(var(--hair04) 1px,transparent 1px),linear-gradient(90deg,var(--hair04) 1px,transparent 1px);background-size:34px 34px"></div>
+            <div style="position:absolute;top:60px;left:70px;background:#c8ff3c;color:#0a0c0b;font-weight:800;font-size:11px;padding:4px 8px;border-radius:8px;animation:tcpin .5s both">$48 · 7PM</div>
+            <div style="position:absolute;top:130px;left:180px;background:var(--surface);color:var(--text);font-weight:800;font-size:11px;padding:4px 8px;border-radius:8px;border:1px solid var(--hair15);animation:tcpin .5s .1s both">$40</div>
+            <div style="position:absolute;top:96px;left:250px;background:var(--surface);color:var(--text);font-weight:800;font-size:11px;padding:4px 8px;border-radius:8px;border:1px solid var(--hair15);animation:tcpin .5s .2s both">$65</div>
+            <div style="position:absolute;bottom:44px;left:120px;width:16px;height:16px;background:#4da3ff;border-radius:50%;box-shadow:0 0 0 6px rgba(77,163,255,.25)"></div>
+          </div>
+        </sc-if>
+
+        <!-- filters sheet -->
+        <sc-if value="{{ filtersOpen }}" hint-placeholder-val="{{ false }}">
+          <div style="margin:14px 20px 0;background:var(--surface);border:1px solid var(--hair08);border-radius:18px;padding:16px">
+            <div style="color:var(--text);font-weight:800;font-size:13px;margin-bottom:10px">Amenities</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px">
+              <span style="padding:8px 12px;border-radius:10px;background:var(--surface2);border:1px solid var(--hair10);color:var(--text2);font-size:12px;font-weight:600">Floodlights</span>
+              <span style="padding:8px 12px;border-radius:10px;background:rgba(200,255,60,.14);border:1px solid rgba(200,255,60,.4);color:#c8ff3c;font-size:12px;font-weight:700">Parking ✓</span>
+              <span style="padding:8px 12px;border-radius:10px;background:var(--surface2);border:1px solid var(--hair10);color:var(--text2);font-size:12px;font-weight:600">Showers</span>
+              <span style="padding:8px 12px;border-radius:10px;background:var(--surface2);border:1px solid var(--hair10);color:var(--text2);font-size:12px;font-weight:600">Referee</span>
+              <span style="padding:8px 12px;border-radius:10px;background:var(--surface2);border:1px solid var(--hair10);color:var(--text2);font-size:12px;font-weight:600">Indoor</span>
+              <span style="padding:8px 12px;border-radius:10px;background:var(--surface2);border:1px solid var(--hair10);color:var(--text2);font-size:12px;font-weight:600">Bibs</span>
+            </div>
+            <div style="color:var(--text);font-weight:800;font-size:13px;margin:14px 0 8px">Max price / hr</div>
+            <div style="height:5px;background:var(--surface2);border-radius:3px;position:relative"><div style="position:absolute;left:0;top:0;bottom:0;width:62%;background:#c8ff3c;border-radius:3px"></div><div style="position:absolute;left:62%;top:50%;transform:translate(-50%,-50%);width:18px;height:18px;background:#c8ff3c;border-radius:50%"></div></div>
+            <div style="display:flex;justify-content:space-between;color:#8b968d;font-size:11px;margin-top:6px"><span>$20</span><span style="color:#c8ff3c;font-weight:700">$60</span><span>$100</span></div>
+          </div>
+        </sc-if>
+
+        <div style="display:flex;flex-direction:column;gap:14px;padding:16px 20px 0">
+          <sc-for list="{{ turfs }}" as="t" hint-placeholder-count="5">
+            <div onClick="{{ t.open }}" style="background:var(--surface);border:1px solid var(--hair08);border-radius:18px;overflow:hidden;cursor:pointer">
+              <div style="height:130px;background:{{ t.img }};position:relative">
+                <div onClick="{{ t.toggleFav }}" style="position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:11px;background:rgba(10,12,11,.55);display:flex;align-items:center;justify-content:center;font-size:16px">{{ t.heart }}</div>
+                <div style="position:absolute;bottom:10px;left:10px;display:flex;gap:6px"><span style="background:rgba(10,12,11,.7);color:#c8ff3c;font-size:11px;font-weight:800;padding:4px 9px;border-radius:8px">★ {{ t.rating }}</span><span style="background:rgba(10,12,11,.7);color:var(--text);font-size:11px;font-weight:600;padding:4px 9px;border-radius:8px">{{ t.dist }}</span></div>
+              </div>
+              <div style="padding:13px 15px">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-weight:800;color:var(--text);font-size:16px">{{ t.name }}</div><div style="color:#8b968d;font-size:12px;margin-top:2px">{{ t.area }} · {{ t.fmtStr }}</div></div><div style="text-align:right"><div style="color:#c8ff3c;font-weight:800;font-size:16px">${{ t.price }}</div><div style="color:#8b968d;font-size:10px">per hour</div></div></div>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:11px"><span style="color:var(--muted2);font-size:11px;background:var(--surface2);padding:4px 9px;border-radius:7px">{{ t.surface }}</span><span style="color:var(--muted2);font-size:11px;background:var(--surface2);padding:4px 9px;border-radius:7px">{{ t.amenStr }}</span></div>
+                <div style="display:flex;align-items:center;gap:7px;margin-top:11px"><span style="color:#8b968d;font-size:12px">Next:</span><span style="background:rgba(200,255,60,.12);color:#c8ff3c;font-size:12px;font-weight:700;padding:4px 10px;border-radius:8px">7:00 PM</span><span style="background:rgba(200,255,60,.12);color:#c8ff3c;font-size:12px;font-weight:700;padding:4px 10px;border-radius:8px">9:00 PM</span></div>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- TURF DETAIL -->
+    <sc-if value="{{ isTurf }}" hint-placeholder-val="{{ false }}">
+      <div style="padding-bottom:100px">
+        <div style="height:250px;background:{{ turf.img }};position:relative">
+          <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,11,.5) 0%,rgba(10,12,11,0) 30%,rgba(10,12,11,.9) 100%)"></div>
+          <div style="position:absolute;top:58px;left:20px;right:20px;display:flex;justify-content:space-between">
+            <div onClick="{{ back }}" style="width:40px;height:40px;border-radius:12px;background:rgba(10,12,11,.6);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div>
+            <div style="display:flex;gap:8px"><div onClick="{{ toggleTurfFav }}" style="width:40px;height:40px;border-radius:12px;background:rgba(10,12,11,.6);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:17px">{{ turfHeart }}</div><div style="width:40px;height:40px;border-radius:12px;background:rgba(10,12,11,.6);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M8 7l4-4 4 4"></path></svg></div></div>
+          </div>
+          <div style="position:absolute;bottom:16px;left:20px;right:20px">
+            <div style="font-family:'Anton',sans-serif;font-size:28px;color:var(--text);letter-spacing:.5px">{{ turfName }}</div>
+            <div style="display:flex;gap:10px;align-items:center;color:var(--text2);font-size:13px;margin-top:4px"><span>★ {{ turfRating }} ({{ turfReviews }})</span><span>·</span><span>{{ turfArea }}</span><span>·</span><span style="color:#c8ff3c">Open now</span></div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:22px;padding:14px 20px 0;border-bottom:1px solid var(--hair08)">
+          <div onClick="{{ setTurfAbout }}" style="padding-bottom:12px;color:{{ tabAboutC }};font-weight:800;font-size:14px;cursor:pointer;border-bottom:2px solid {{ tabAboutLine }}">About</div>
+          <div onClick="{{ setTurfBook }}" style="padding-bottom:12px;color:{{ tabBookC }};font-weight:800;font-size:14px;cursor:pointer;border-bottom:2px solid {{ tabBookLine }}">Book</div>
+          <div onClick="{{ setTurfGames }}" style="padding-bottom:12px;color:{{ tabGamesC }};font-weight:800;font-size:14px;cursor:pointer;border-bottom:2px solid {{ tabGamesLine }}">Open Games</div>
+        </div>
+
+        <sc-if value="{{ showAbout }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:18px 20px">
+            <div style="color:var(--text2);font-size:14px;line-height:1.6">A premium floodlit venue in the heart of {{ turfArea }}. Two {{ turfSurface }} pitches, secure parking and a café. Arrive 15 minutes before kickoff.</div>
+            <div style="font-family:'Anton',sans-serif;font-size:15px;color:var(--text);margin:20px 0 12px">AMENITIES</div>
+            <div style="display:flex;flex-wrap:wrap;gap:9px">
+              <sc-for list="{{ turfAmenList }}" as="a" hint-placeholder-count="4"><div style="display:flex;align-items:center;gap:7px;background:var(--surface);border:1px solid var(--hair08);border-radius:11px;padding:10px 13px;color:var(--text2);font-size:12px;font-weight:600">✓ {{ a }}</div></sc-for>
+            </div>
+            <div style="font-family:'Anton',sans-serif;font-size:15px;color:var(--text);margin:20px 0 12px">HOUSE RULES</div>
+            <div style="display:flex;flex-direction:column;gap:8px;color:var(--muted2);font-size:13px">
+              <div>• Turf shoes only — no metal studs</div>
+              <div>• Arrive 15 minutes early; late arrival doesn't extend your slot</div>
+              <div>• Payment must clear before kickoff</div>
+              <div>• Teams must vacate the pitch on time</div>
+            </div>
+            <div style="font-family:'Anton',sans-serif;font-size:15px;color:var(--text);margin:20px 0 12px">LOCATION</div>
+            <div style="height:130px;border-radius:16px;background:linear-gradient(135deg,#102016,#0d1512);border:1px solid var(--hair08);position:relative;overflow:hidden"><div style="position:absolute;inset:0;background-image:linear-gradient(var(--hair04) 1px,transparent 1px),linear-gradient(90deg,var(--hair04) 1px,transparent 1px);background-size:30px 30px"></div><div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:18px;height:18px;background:#c8ff3c;border-radius:50% 50% 50% 0;rotate:-45deg"></div></div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ showBook }}" hint-placeholder-val="{{ true }}">
+          <div style="padding:18px 20px">
+            <div style="display:flex;gap:8px;overflow-x:auto;margin-bottom:16px">
+              <div style="flex:none;width:52px;text-align:center;padding:10px 0;border-radius:12px;background:#c8ff3c;color:#0a0c0b"><div style="font-size:10px;font-weight:700">TODAY</div><div style="font-family:'Anton';font-size:18px">09</div></div>
+              <div style="flex:none;width:52px;text-align:center;padding:10px 0;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);color:var(--text2)"><div style="font-size:10px;font-weight:700">FRI</div><div style="font-family:'Anton';font-size:18px">10</div></div>
+              <div style="flex:none;width:52px;text-align:center;padding:10px 0;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);color:var(--text2)"><div style="font-size:10px;font-weight:700">SAT</div><div style="font-family:'Anton';font-size:18px">11</div></div>
+              <div style="flex:none;width:52px;text-align:center;padding:10px 0;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);color:var(--text2)"><div style="font-size:10px;font-weight:700">SUN</div><div style="font-family:'Anton';font-size:18px">12</div></div>
+              <div style="flex:none;width:52px;text-align:center;padding:10px 0;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);color:var(--text2)"><div style="font-size:10px;font-weight:700">MON</div><div style="font-family:'Anton';font-size:18px">13</div></div>
+            </div>
+            <div style="color:#8b968d;font-size:12px;margin-bottom:10px">5-a-side · Pitch A · select a time</div>
+            <div style="display:flex;flex-direction:column;gap:9px">
+              <sc-for list="{{ slots }}" as="s" hint-placeholder-count="6">
+                <div onClick="{{ s.select }}" style="display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-radius:13px;background:{{ s.bg }};border:1px solid {{ s.border }};cursor:{{ s.cursor }}">
+                  <div style="display:flex;align-items:center;gap:12px"><span style="font-family:'Anton';font-size:17px;color:{{ s.timeColor }}">{{ s.time }}</span><span style="font-size:11px;font-weight:700;color:{{ s.labelColor }}">{{ s.label }}</span></div>
+                  <div style="color:{{ s.priceColor }};font-weight:800;font-size:15px">{{ s.priceStr }}</div>
+                </div>
+              </sc-for>
+            </div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ showGames }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+            <sc-for list="{{ games }}" as="g" hint-placeholder-count="3">
+              <div onClick="{{ g.open }}" style="background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:14px;cursor:pointer">
+                <div style="display:flex;justify-content:space-between"><span style="font-size:10px;font-weight:800;color:#0a0c0b;background:#c8ff3c;padding:3px 8px;border-radius:6px">{{ g.fmt }}</span><span style="color:#8b968d;font-size:12px">{{ g.joinedN }}/{{ g.cap }} joined</span></div>
+                <div style="font-family:'Anton';font-size:16px;color:var(--text);margin-top:9px">{{ g.title }}</div>
+                <div style="color:#8b968d;font-size:12px;margin-top:2px">{{ g.when }} · {{ g.level }}</div>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+      </div>
+    </sc-if>
+
+    <!-- CHECKOUT -->
+    <sc-if value="{{ isCheckout }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:52px 0 120px">
+        <div style="display:flex;align-items:center;gap:14px;padding:0 20px 14px"><div onClick="{{ back }}" style="width:40px;height:40px;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div><div style="font-family:'Anton';font-size:22px;color:var(--text)">CHECKOUT</div></div>
+
+        <div style="padding:0 20px">
+          <div style="background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:16px">
+            <div style="display:flex;justify-content:space-between;margin-bottom:12px"><div style="font-weight:800;color:var(--text);font-size:15px">{{ turfName }}</div><div style="color:#c8ff3c;font-weight:800">${{ cp }}</div></div>
+            <div style="display:flex;flex-direction:column;gap:7px;color:var(--muted2);font-size:13px">
+              <div style="display:flex;justify-content:space-between"><span>Pitch · format</span><span style="color:var(--text2)">Pitch A · 5v5</span></div>
+              <div style="display:flex;justify-content:space-between"><span>Date · time</span><span style="color:var(--text2)">Today · {{ slotTime }}</span></div>
+              <div style="display:flex;justify-content:space-between"><span>Duration</span><span style="color:var(--text2)">1 hour</span></div>
+            </div>
+          </div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 12px">PAYMENT</div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <sc-for list="{{ payModes }}" as="m" hint-placeholder-count="3">
+              <div onClick="{{ m.select }}" style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;background:{{ m.bg }};border:1px solid {{ m.border }};cursor:pointer">
+                <div style="width:20px;height:20px;border-radius:50%;border:2px solid {{ m.dot }};display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border-radius:50%;background:{{ m.dotFill }}"></div></div>
+                <div style="flex:1"><div style="color:var(--text);font-weight:700;font-size:14px">{{ m.label }}</div><div style="color:#8b968d;font-size:12px;margin-top:1px">{{ m.sub }}</div></div>
+              </div>
+            </sc-for>
+          </div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 12px">ADD-ONS</div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div onClick="{{ toggleRef }}" style="display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px 15px;cursor:pointer"><div style="flex:1;color:var(--text);font-weight:600;font-size:14px">Referee <span style="color:#8b968d;font-weight:500">· +$15</span></div><div style="width:44px;height:26px;background:{{ refTrack }};border-radius:14px;position:relative"><div style="position:absolute;top:3px;left:{{ refKnobL }};width:20px;height:20px;background:#0a0c0b;border-radius:50%"></div></div></div>
+            <div onClick="{{ toggleBall }}" style="display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px 15px;cursor:pointer"><div style="flex:1;color:var(--text);font-weight:600;font-size:14px">Match ball <span style="color:#8b968d;font-weight:500">· +$5</span></div><div style="width:44px;height:26px;background:{{ ballTrack }};border-radius:14px;position:relative"><div style="position:absolute;top:3px;left:{{ ballKnobL }};width:20px;height:20px;background:#0a0c0b;border-radius:50%"></div></div></div>
+            <div onClick="{{ toggleBibs }}" style="display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px 15px;cursor:pointer"><div style="flex:1;color:var(--text);font-weight:600;font-size:14px">Bibs set <span style="color:#8b968d;font-weight:500">· +$4</span></div><div style="width:44px;height:26px;background:{{ bibsTrack }};border-radius:14px;position:relative"><div style="position:absolute;top:3px;left:{{ bibsKnobL }};width:20px;height:20px;background:#0a0c0b;border-radius:50%"></div></div></div>
+          </div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 12px">INVITE PLAYERS</div>
+          <div style="display:flex;gap:8px"><div style="flex:1;background:var(--surface);border:1px dashed rgba(200,255,60,.4);border-radius:13px;padding:13px;text-align:center;color:#c8ff3c;font-weight:700;font-size:13px;cursor:pointer">+ Add from team</div><div style="flex:1;background:var(--surface);border:1px dashed var(--hair15);border-radius:13px;padding:13px;text-align:center;color:var(--text2);font-weight:700;font-size:13px;cursor:pointer">Share link</div></div>
+        </div>
+
+        <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg,rgba(10,12,11,0),#0a0c0b 30%);padding:20px;display:flex;gap:12px;align-items:center">
+          <div><div style="color:#8b968d;font-size:11px">You pay now</div><div style="font-family:'Anton';font-size:26px;color:#c8ff3c">${{ payNow }}</div></div>
+          <button onClick="{{ payNowAction }}" style="flex:1;background:#c8ff3c;color:#0a0c0b;border:none;border-radius:14px;padding:17px;font-weight:800;font-size:16px;font-family:'Archivo';cursor:pointer">Pay &amp; Confirm</button>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- CONFIRM -->
+    <sc-if value="{{ isConfirm }}" hint-placeholder-val="{{ false }}">
+      <div style="min-height:844px;display:flex;flex-direction:column;padding:0 26px 26px;background:radial-gradient(110% 60% at 50% 10%,#12331e,#0a0c0b 55%)">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center">
+          <div style="width:88px;height:88px;border-radius:50%;background:#c8ff3c;display:flex;align-items:center;justify-content:center;animation:tcpin .6s both"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#0a0c0b" stroke-width="3"><path d="m5 13 4 4L19 7"></path></svg></div>
+          <div style="font-family:'Anton';font-size:30px;color:var(--text);margin-top:22px">YOU'RE BOOKED!</div>
+          <div style="color:#8b968d;font-size:14px;margin-top:8px;line-height:1.5">Booking <span style="color:#c8ff3c;font-weight:700">#TC-4821</span> confirmed.<br>We've sent the details and entry PIN to your phone.</div>
+          <div style="margin-top:26px;width:100%;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:16px;text-align:left">
+            <div style="display:flex;justify-content:space-between;margin-bottom:9px"><span style="color:#8b968d;font-size:13px">Turf</span><span style="color:var(--text);font-weight:700;font-size:13px">{{ turfName }}</span></div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:9px"><span style="color:#8b968d;font-size:13px">When</span><span style="color:var(--text);font-weight:700;font-size:13px">Today · {{ slotTime }} · 1 hr</span></div>
+            <div style="display:flex;justify-content:space-between;margin-bottom:9px"><span style="color:#8b968d;font-size:13px">Entry PIN</span><span style="color:#c8ff3c;font-weight:800;font-size:13px;letter-spacing:2px">7042</span></div>
+            <div style="display:flex;justify-content:space-between"><span style="color:#8b968d;font-size:13px">Paid now</span><span style="color:var(--text);font-weight:700;font-size:13px">${{ payNow }}</span></div>
+          </div>
+        </div>
+        <button style="background:var(--surface);border:1px solid var(--hair12);color:var(--text);border-radius:14px;padding:15px;font-weight:700;font-size:15px;font-family:'Archivo';cursor:pointer;margin-bottom:10px">Add to calendar · Share invite</button>
+        <button onClick="{{ confirmDone }}" style="background:#c8ff3c;color:#0a0c0b;border:none;border-radius:14px;padding:17px;font-weight:800;font-size:16px;font-family:'Archivo';cursor:pointer">Done</button>
+      </div>
+    </sc-if>
+
+    <!-- PLAY -->
+    <sc-if value="{{ isPlay }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:56px 0 110px">
+        <div style="padding:0 20px;display:flex;align-items:flex-start;justify-content:space-between">
+          <div style="font-family:'Anton';font-size:26px;color:var(--text);letter-spacing:.5px">FIND A GAME</div>
+          <button onClick="{{ goCreate }}" style="background:#c8ff3c;color:#0a0c0b;border:none;border-radius:11px;padding:9px 15px;font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">+ Create</button>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:14px;padding:0 20px;overflow-x:auto">
+          <sc-for list="{{ formatChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.select }}" style="flex:none;padding:9px 15px;border-radius:11px;border:1px solid var(--hair10);background:{{ c.bg }};color:{{ c.col }};font-weight:700;font-size:13px;font-family:'Archivo';cursor:pointer">{{ c.label }}</button></sc-for>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px;padding:16px 20px 0">
+          <sc-for list="{{ games }}" as="g" hint-placeholder-count="5">
+            <div onClick="{{ g.open }}" style="background:var(--surface);border:1px solid var(--hair08);border-radius:18px;padding:15px;cursor:pointer">
+              <div style="display:flex;justify-content:space-between;align-items:center"><div style="display:flex;gap:7px;align-items:center"><span style="font-size:10px;font-weight:800;color:#0a0c0b;background:#c8ff3c;padding:3px 8px;border-radius:6px">{{ g.fmt }}</span><span style="color:#8b968d;font-size:12px">{{ g.level }}</span></div><span style="color:#c8ff3c;font-weight:800;font-size:16px">${{ g.price }}<span style="color:#8b968d;font-size:11px;font-weight:500">/player</span></span></div>
+              <div style="font-family:'Anton';font-size:19px;color:var(--text);margin-top:10px">{{ g.title }}</div>
+              <div style="color:#8b968d;font-size:13px;margin-top:3px">{{ g.turf }} · {{ g.when }}</div>
+              <div style="margin-top:12px;display:flex;align-items:center;gap:10px"><div style="flex:1;height:6px;background:var(--surface2);border-radius:3px;overflow:hidden"><div style="height:100%;width:{{ g.progress }};background:#c8ff3c;border-radius:3px"></div></div><span style="color:var(--text2);font-size:12px;font-weight:700">{{ g.joinedN }}/{{ g.cap }}</span></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:12px"><span style="background:rgba(255,207,77,.1);color:#ffcf4d;font-size:11px;font-weight:700;padding:6px 11px;border-radius:9px">Needs: {{ g.needsStr }}</span><button onClick="{{ g.join }}" style="background:{{ g.joinBg }};color:{{ g.joinCol }};border:1px solid rgba(200,255,60,.3);border-radius:10px;padding:9px 20px;font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">{{ g.joinLabel }}</button></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- MATCH DETAIL -->
+    <sc-if value="{{ isMatch }}" hint-placeholder-val="{{ false }}">
+      <div style="padding-bottom:120px">
+        <div style="height:205px;background:repeating-linear-gradient(112deg,#1b7040 0 16px,#155a34 16px 32px);position:relative">
+          <div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,11,.45),rgba(10,12,11,.92))"></div>
+          <div onClick="{{ back }}" style="position: absolute; top: 52px; left: 20px; width: 40px; height: 40px; border-radius: 12px; background: rgba(10, 12, 11, 0.6); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div>
+          <div style="position:absolute;bottom:14px;left:20px;right:20px"><div style="display:flex;gap:7px;margin-bottom:7px"><span style="font-size:10px;font-weight:800;color:#0a0c0b;background:#c8ff3c;padding:3px 8px;border-radius:6px">{{ match.fmt }}</span><span style="font-size:10px;font-weight:700;color:var(--text2);background:rgba(10,12,11,.6);padding:3px 8px;border-radius:6px">{{ match.level }}</span></div><div style="font-family:'Anton';font-size:25px;color:var(--text)">{{ match.title }}</div><div style="color:var(--text2);font-size:13px;margin-top:3px">{{ match.turf }} · {{ match.when }}</div></div>
+        </div>
+        <div style="padding:16px 20px 0">
+          <div style="display:flex;gap:10px">
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Price / player</div><div style="font-family:'Anton';font-size:20px;color:#c8ff3c;margin-top:3px">${{ match.price }}</div></div>
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Spots left</div><div style="font-family:'Anton';font-size:20px;color:var(--text);margin-top:3px">{{ matchSpots }}</div></div>
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Level</div><div style="font-weight:800;font-size:13px;color:var(--text);margin-top:6px">{{ match.level }}</div></div>
+          </div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 12px">POSITION NEEDS</div>
+          <div style="display:flex;gap:8px">
+            <sc-for list="{{ matchPosNeeds }}" as="p" hint-placeholder-count="4">
+              <div style="flex:1;background:{{ p.bg }};border:1px solid {{ p.border }};border-radius:13px;padding:12px 8px;text-align:center">
+                <div style="font-size:10px;font-weight:800;color:var(--muted);letter-spacing:.5px">{{ p.pos }}</div>
+                <div style="font-family:'Anton';font-size:20px;color:{{ p.col }};margin-top:4px">{{ p.txt }}</div>
+                <div style="font-size:10px;font-weight:700;color:{{ p.col }};margin-top:2px">{{ p.status }}</div>
+              </div>
+            </sc-for>
+          </div>
+
+          <div style="margin-top:14px;background:{{ matchBalanceBg }};border:1px solid var(--hair08);border-radius:14px;padding:14px 16px">
+            <div style="display:flex;align-items:center;justify-content:space-between"><span style="color:var(--text);font-weight:700;font-size:13px">⚖️ Team balance</span><span style="color:{{ matchBalanceCol }};font-weight:800;font-size:13px">{{ matchBalance }}</span></div>
+            <div style="height:7px;background:var(--surface2);border-radius:4px;overflow:hidden;margin-top:10px"><div style="height:100%;width:{{ matchBalancePct }};background:{{ matchBalanceCol }};border-radius:4px"></div></div>
+            <div style="color:var(--muted);font-size:11px;margin-top:8px">Teams are auto-balanced by position and skill when the match fills.</div>
+          </div>
+
+          <sc-if value="{{ matchGk }}" hint-placeholder-val="{{ false }}">
+            <div style="margin-top:14px;background:rgba(255,207,77,.09);border:1px solid rgba(255,207,77,.3);border-radius:14px;padding:14px;display:flex;align-items:center;gap:12px"><div style="width:40px;height:40px;border-radius:11px;background:rgba(255,207,77,.18);display:flex;align-items:center;justify-content:center;font-size:19px">🧤</div><div style="flex:1"><div style="color:#ffcf4d;font-weight:800;font-size:13px">Goalkeeper needed</div><div style="color:#c9a86a;font-size:12px">Keeper plays free · invite one nearby</div></div><button style="background:#ffcf4d;color:#0a0c0b;border:none;border-radius:9px;padding:8px 12px;font-weight:800;font-size:12px;font-family:'Archivo';cursor:pointer">Invite</button></div>
+          </sc-if>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 12px">TEAM LAYOUT</div>
+          <div style="display:flex;gap:10px">
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px"><div style="color:#c8ff3c;font-weight:800;font-size:12px;margin-bottom:10px">TEAM A</div><div style="display:flex;flex-direction:column;gap:7px"><sc-for list="{{ teamA }}" as="r" hint-placeholder-count="7"><div style="display:flex;align-items:center;gap:8px"><span style="font-size:10px;font-weight:800;color:#8b968d;width:26px">{{ r.pos }}</span><span style="flex:1;font-size:12px;color:{{ r.col }};background:{{ r.bg }};padding:5px 9px;border-radius:8px;border:1px solid var(--hair06)">{{ r.name }}</span></div></sc-for></div></div>
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px"><div style="color:#4da3ff;font-weight:800;font-size:12px;margin-bottom:10px">TEAM B</div><div style="display:flex;flex-direction:column;gap:7px"><sc-for list="{{ teamB }}" as="r" hint-placeholder-count="7"><div style="display:flex;align-items:center;gap:8px"><span style="font-size:10px;font-weight:800;color:#8b968d;width:26px">{{ r.pos }}</span><span style="flex:1;font-size:12px;color:{{ r.col }};background:{{ r.bg }};padding:5px 9px;border-radius:8px;border:1px solid var(--hair06)">{{ r.name }}</span></div></sc-for></div></div>
+          </div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 10px">KIT &amp; CHAT</div>
+          <div style="display:flex;gap:10px;margin-bottom:10px"><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:12px;padding:12px;display:flex;align-items:center;gap:9px"><div style="width:20px;height:20px;border-radius:50%;background:#0a0c0b;border:1px solid #444"></div><span style="color:var(--text2);font-size:12px;font-weight:600">Team A · Black</span></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:12px;padding:12px;display:flex;align-items:center;gap:9px"><div style="width:20px;height:20px;border-radius:50%;background:var(--text)"></div><span style="color:var(--text2);font-size:12px;font-weight:600">Team B · White</span></div></div>
+          <div style="background:var(--surface);border:1px solid var(--hair08);border-radius:12px;padding:12px;display:flex;align-items:center;gap:10px"><div style="width:34px;height:34px;border-radius:50%;background:#c8ff3c;display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-size:12px;font-family:'Anton'">HA</div><div style="flex:1"><div style="color:var(--text);font-size:12px;font-weight:700">Hassan (captain)</div><div style="color:#8b968d;font-size:11px">"Bring dark shirts, arrive 6:45 👍"</div></div></div>
+        </div>
+        <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg,rgba(10,12,11,0),#0a0c0b 30%);padding:20px;display:flex;gap:10px">
+          <button style="width:52px;background:var(--surface2);border:1px solid var(--hair12);border-radius:14px;color:var(--text);cursor:pointer;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="2"><path d="M4 12v8h16v-8M12 3v13M8 7l4-4 4 4"></path></svg></button>
+          <button onClick="{{ joinThis }}" style="flex:1;background:{{ matchJoinBg }};color:{{ matchJoinCol }};border:none;border-radius:14px;padding:16px;font-weight:800;font-size:16px;font-family:'Archivo';cursor:pointer">{{ matchJoinLabel }}</button>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- CREATE GAME -->
+    <sc-if value="{{ isCreate }}" hint-placeholder-val="{{ false }}">
+      <div style="min-height:844px;display:flex;flex-direction:column;padding:52px 20px 26px">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:18px"><div onClick="{{ cBack }}" style="width:40px;height:40px;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div><div style="font-family:'Anton';font-size:22px;color:var(--text)">CREATE GAME</div></div>
+        <div style="display:flex;gap:6px;margin-bottom:24px"><div style="flex:1;height:4px;border-radius:2px;background:#c8ff3c"></div><div style="flex:1;height:4px;border-radius:2px;background:{{ cStep2 }}"></div><div style="flex:1;height:4px;border-radius:2px;background:{{ cStep3 }}"></div><div style="flex:1;height:4px;border-radius:2px;background:{{ cStep4 }}"></div></div>
+
+        <sc-if value="{{ cIs1 }}" hint-placeholder-val="{{ true }}">
+          <div style="font-family:'Anton';font-size:24px;color:var(--text)">FORMAT &amp; TYPE</div>
+          <div style="color:#8b968d;font-size:13px;margin:6px 0 18px">How many a side, and what kind of game?</div>
+          <div style="color:var(--text2);font-weight:700;font-size:13px;margin-bottom:10px">Format</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><sc-for list="{{ cFormatChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.select }}" style="padding:11px 18px;border-radius:12px;border:1px solid var(--hair12);background:{{ c.bg }};color:{{ c.col }};font-weight:800;font-size:14px;font-family:'Archivo';cursor:pointer">{{ c.label }}</button></sc-for></div>
+          <div style="color:var(--text2);font-weight:700;font-size:13px;margin:20px 0 10px">Type</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap"><sc-for list="{{ cTypeChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.select }}" style="padding:11px 16px;border-radius:12px;border:1px solid var(--hair12);background:{{ c.bg }};color:{{ c.col }};font-weight:700;font-size:13px;font-family:'Archivo';cursor:pointer">{{ c.label }}</button></sc-for></div>
+        </sc-if>
+        <sc-if value="{{ cIs2 }}" hint-placeholder-val="{{ false }}">
+          <div style="font-family:'Anton';font-size:24px;color:var(--text)">SKILL LEVEL</div>
+          <div style="color:#8b968d;font-size:13px;margin:6px 0 18px">Set the level so the right players join.</div>
+          <div style="display:flex;flex-direction:column;gap:10px"><sc-for list="{{ cLevelChips }}" as="c" hint-placeholder-count="5"><button onClick="{{ c.select }}" style="text-align:left;padding:15px 18px;border-radius:14px;border:1px solid var(--hair12);background:{{ c.bg }};color:{{ c.col }};font-weight:700;font-size:15px;font-family:'Archivo';cursor:pointer">{{ c.label }}</button></sc-for></div>
+        </sc-if>
+        <sc-if value="{{ cIs3 }}" hint-placeholder-val="{{ false }}">
+          <div style="font-family:'Anton';font-size:24px;color:var(--text)">POSITIONS &amp; PAYMENT</div>
+          <div style="color:#8b968d;font-size:13px;margin:6px 0 18px">Which positions do you still need?</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span style="padding:10px 14px;border-radius:11px;background:rgba(200,255,60,.14);border:1px solid rgba(200,255,60,.4);color:#c8ff3c;font-weight:700;font-size:13px">Goalkeeper ✓</span>
+            <span style="padding:10px 14px;border-radius:11px;background:var(--surface);border:1px solid var(--hair10);color:var(--text2);font-weight:600;font-size:13px">Defender</span>
+            <span style="padding:10px 14px;border-radius:11px;background:rgba(200,255,60,.14);border:1px solid rgba(200,255,60,.4);color:#c8ff3c;font-weight:700;font-size:13px">Midfielder ✓</span>
+            <span style="padding:10px 14px;border-radius:11px;background:var(--surface);border:1px solid var(--hair10);color:var(--text2);font-weight:600;font-size:13px">Winger</span>
+            <span style="padding:10px 14px;border-radius:11px;background:var(--surface);border:1px solid var(--hair10);color:var(--text2);font-weight:600;font-size:13px">Striker</span>
+          </div>
+          <div style="color:var(--text2);font-weight:700;font-size:13px;margin:20px 0 10px">Payment</div>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;background:rgba(200,255,60,.08);border:1px solid #c8ff3c"><div style="width:20px;height:20px;border-radius:50%;border:2px solid #c8ff3c;display:flex;align-items:center;justify-content:center"><div style="width:9px;height:9px;border-radius:50%;background:#c8ff3c"></div></div><div style="color:var(--text);font-weight:700;font-size:14px">Split equally per player</div></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:14px;border-radius:14px;background:var(--surface);border:1px solid var(--hair08)"><div style="width:20px;height:20px;border-radius:50%;border:2px solid #5f6a62"></div><div style="color:var(--text2);font-weight:600;font-size:14px">Captain pays / free game</div></div>
+          </div>
+        </sc-if>
+        <sc-if value="{{ cIs4 }}" hint-placeholder-val="{{ false }}">
+          <div style="font-family:'Anton';font-size:24px;color:var(--text)">VISIBILITY</div>
+          <div style="color:#8b968d;font-size:13px;margin:6px 0 18px">Who can see and join this game?</div>
+          <div style="display:flex;flex-direction:column;gap:10px"><sc-for list="{{ cVisChips }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.select }}" style="text-align:left;padding:15px 18px;border-radius:14px;border:1px solid var(--hair12);background:{{ c.bg }};color:{{ c.col }};font-weight:700;font-size:15px;font-family:'Archivo';cursor:pointer">{{ c.label }}</button></sc-for></div>
+          <div style="margin-top:20px;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:16px"><div style="color:#8b968d;font-size:12px;margin-bottom:8px">Summary</div><div style="color:var(--text);font-weight:700;font-size:14px">{{ cFormat }}v{{ cFormat }} · {{ cType }}</div><div style="color:var(--text2);font-size:13px;margin-top:3px">{{ cLevel }} · {{ cVis }}</div></div>
+        </sc-if>
+
+        <div style="flex:1"></div>
+        <button onClick="{{ cNext }}" style="background:#c8ff3c;color:#0a0c0b;border:none;border-radius:14px;padding:17px;font-weight:800;font-size:16px;font-family:'Archivo';cursor:pointer">{{ cCta }}</button>
+      </div>
+    </sc-if>
+
+    <!-- CHALLENGE -->
+    <sc-if value="{{ isChallenge }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:52px 0 40px">
+        <div style="display:flex;align-items:center;gap:14px;padding:0 20px 6px"><div onClick="{{ back }}" style="width:40px;height:40px;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div><div style="font-family:'Anton';font-size:22px;color:var(--text)">CHALLENGE A TEAM</div></div>
+        <div style="color:#8b968d;font-size:13px;padding:0 20px 14px">Find opponents at your level and set up a fixture.</div>
+        <div style="display:flex;flex-direction:column;gap:14px;padding:0 20px">
+          <sc-for list="{{ teams }}" as="t" hint-placeholder-count="3">
+            <div style="background:var(--surface);border:1px solid var(--hair08);border-radius:18px;padding:15px">
+              <div style="display:flex;gap:12px;align-items:center"><div onClick="{{ t.open }}" style="width:46px;height:46px;border-radius:13px;background:{{ t.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:16px;cursor:pointer">{{ t.init }}</div><div style="flex:1"><div style="color:var(--text);font-weight:800;font-size:15px">{{ t.name }}</div><div style="color:#8b968d;font-size:12px">{{ t.level }} · {{ t.fmt }} · {{ t.area }}</div></div></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-top:13px"><div style="display:flex;gap:5px;align-items:center"><span style="color:#8b968d;font-size:11px;margin-right:3px">Form</span><sc-for list="{{ t.formPills }}" as="f" hint-placeholder-count="5"><span style="width:20px;height:20px;border-radius:6px;background:{{ f.bg }};color:{{ f.col }};font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center">{{ f.r }}</span></sc-for></div><button onClick="{{ t.challenge }}" style="background:{{ t.challengeBg }};color:{{ t.challengeCol }};border:1px solid rgba(200,255,60,.3);border-radius:10px;padding:9px 16px;font-weight:800;font-size:12px;font-family:'Archivo';cursor:pointer">{{ t.challengeLabel }}</button></div>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- COMMUNITY -->
+    <sc-if value="{{ isCommunity }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:52px 0 40px">
+        <div style="display:flex;align-items:center;gap:14px;padding:0 20px 14px"><div onClick="{{ back }}" style="width:40px;height:40px;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div><div style="font-family:'Anton';font-size:22px;color:var(--text)">COMMUNITY</div></div>
+        <div style="display:flex;gap:8px;padding:0 20px 16px"><button onClick="{{ setCommPlayers }}" style="flex:1;padding:10px;border-radius:11px;border:none;background:{{ commPlayersBg }};color:{{ commPlayersC }};font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Players</button><button onClick="{{ setCommTeams }}" style="flex:1;padding:10px;border-radius:11px;border:none;background:{{ commTeamsBg }};color:{{ commTeamsC }};font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Teams</button><button onClick="{{ setCommKeepers }}" style="flex:1;padding:10px;border-radius:11px;border:none;background:{{ commKeepersBg }};color:{{ commKeepersC }};font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Keepers</button></div>
+
+        <sc-if value="{{ showCommPlayers }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:11px;padding:0 20px">
+            <sc-for list="{{ players }}" as="p" hint-placeholder-count="5">
+              <div onClick="{{ p.open }}" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:13px;cursor:pointer">
+                <div style="width:48px;height:48px;border-radius:50%;background:{{ p.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:16px">{{ p.init }}</div>
+                <div style="flex:1"><div style="color:var(--text);font-weight:800;font-size:14px">{{ p.name }}</div><div style="color:#8b968d;font-size:12px">{{ p.pos }} · Lvl {{ p.level }} · {{ p.rel }}% reliable</div><span style="display:inline-block;margin-top:5px;font-size:10px;font-weight:700;color:#c8ff3c;background:rgba(200,255,60,.12);padding:2px 8px;border-radius:6px">{{ p.tag }}</span></div>
+                <button style="background:var(--surface2);border:1px solid rgba(200,255,60,.3);color:#c8ff3c;border-radius:10px;padding:8px 14px;font-weight:800;font-size:12px;font-family:'Archivo';cursor:pointer">+ Follow</button>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ showCommTeams }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:12px;padding:0 20px">
+            <sc-for list="{{ teams }}" as="t" hint-placeholder-count="3">
+              <div onClick="{{ t.open }}" style="background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:14px;cursor:pointer">
+                <div style="display:flex;gap:12px;align-items:center"><div style="width:46px;height:46px;border-radius:13px;background:{{ t.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:16px">{{ t.init }}</div><div style="flex:1"><div style="color:var(--text);font-weight:800;font-size:15px">{{ t.name }}</div><div style="color:#8b968d;font-size:12px">{{ t.rec }}</div></div><span style="font-size:11px;font-weight:700;color:#ffcf4d;background:rgba(255,207,77,.12);padding:5px 10px;border-radius:8px">{{ t.openings }} openings</span></div>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ showCommKeepers }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:0 20px"><div style="background:rgba(255,207,77,.08);border:1px solid rgba(255,207,77,.25);border-radius:14px;padding:14px;margin-bottom:12px;color:#ffcf4d;font-size:13px;font-weight:600">🧤 Goalkeepers available to guest for your game</div>
+          <div style="display:flex;flex-direction:column;gap:11px">
+            <sc-for list="{{ keepers }}" as="p" hint-placeholder-count="3">
+              <div onClick="{{ p.open }}" style="display:flex;align-items:center;gap:13px;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:13px;cursor:pointer"><div style="width:48px;height:48px;border-radius:50%;background:{{ p.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:16px">{{ p.init }}</div><div style="flex:1"><div style="color:var(--text);font-weight:800;font-size:14px">{{ p.name }}</div><div style="color:#8b968d;font-size:12px">Lvl {{ p.level }} · {{ p.rel }}% reliable</div></div><button style="background:#ffcf4d;color:#0a0c0b;border:none;border-radius:10px;padding:8px 14px;font-weight:800;font-size:12px;font-family:'Archivo';cursor:pointer">Invite</button></div>
+            </sc-for>
+          </div></div>
+        </sc-if>
+      </div>
+    </sc-if>
+
+    <!-- PLAYER PROFILE -->
+    <sc-if value="{{ isPlayer }}" hint-placeholder-val="{{ false }}">
+      <div style="padding-bottom:40px">
+        <div style="height:150px;background:radial-gradient(120% 100% at 50% 0%,#12331e,#0a0c0b);position:relative"><div onClick="{{ back }}" style="position:absolute;top:58px;left:20px;width:40px;height:40px;border-radius:12px;background:rgba(10,12,11,.5);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div></div>
+        <div style="padding:0 20px;margin-top:-46px;position:relative;z-index:2">
+          <div style="width:88px;height:88px;border-radius:50%;background:{{ player.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:30px;border:4px solid #0a0c0b">{{ player.init }}</div>
+          <div style="font-family:'Anton';font-size:26px;color:var(--text);margin-top:12px">{{ player.name }}</div>
+          <div style="color:#8b968d;font-size:13px">{{ player.pos }} · {{ player.foot }} foot</div>
+          <div style="display:flex;gap:10px;margin-top:16px"><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Level</div><div style="font-family:'Anton';font-size:20px;color:#c8ff3c;margin-top:2px">{{ player.level }}</div></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Reliability</div><div style="font-family:'Anton';font-size:20px;color:{{ player.relColor }};margin-top:2px">{{ player.rel }}%</div></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Badge</div><div style="font-weight:800;font-size:12px;color:var(--text);margin-top:7px">{{ player.tag }}</div></div></div>
+          <div style="display:flex;gap:10px;margin-top:16px"><button onClick="{{ followPlayer }}" style="flex:1;background:#c8ff3c;color:#0a0c0b;border:none;border-radius:13px;padding:14px;font-weight:800;font-size:14px;font-family:'Archivo';cursor:pointer">+ Follow</button><button onClick="{{ invitePlayer }}" style="flex:1;background:var(--surface2);color:var(--text);border:1px solid var(--hair12);border-radius:13px;padding:14px;font-weight:700;font-size:14px;font-family:'Archivo';cursor:pointer">Invite to game</button></div>
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:22px 0 12px">RECENT FORM</div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="display:flex;justify-content:space-between;background:var(--surface);border:1px solid var(--hair08);border-radius:12px;padding:12px 14px"><span style="color:var(--text2);font-size:13px">Tuesday 5v5 · Riverside</span><span style="color:#c8ff3c;font-weight:800;font-size:13px">Won 6–4</span></div>
+            <div style="display:flex;justify-content:space-between;background:var(--surface);border:1px solid var(--hair08);border-radius:12px;padding:12px 14px"><span style="color:var(--text2);font-size:13px">Sunday 7v7 · Greenfield</span><span style="color:#ff9b9b;font-weight:800;font-size:13px">Lost 3–5</span></div>
+            <div style="display:flex;justify-content:space-between;background:var(--surface);border:1px solid var(--hair08);border-radius:12px;padding:12px 14px"><span style="color:var(--text2);font-size:13px">Friday Night · The Cage</span><span style="color:#c8ff3c;font-weight:800;font-size:13px">Won 8–7</span></div>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- TEAM PROFILE -->
+    <sc-if value="{{ isTeam }}" hint-placeholder-val="{{ false }}">
+      <div style="padding-bottom:120px">
+        <div style="height:150px;background:radial-gradient(120% 100% at 50% 0%,#12331e,#0a0c0b);position:relative"><div onClick="{{ back }}" style="position:absolute;top:58px;left:20px;width:40px;height:40px;border-radius:12px;background:rgba(10,12,11,.5);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div></div>
+        <div style="padding:0 20px;margin-top:-42px;position:relative;z-index:2">
+          <div style="width:82px;height:82px;border-radius:20px;background:{{ team.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:28px;border:4px solid #0a0c0b">{{ team.init }}</div>
+          <div style="font-family:'Anton';font-size:26px;color:var(--text);margin-top:12px">{{ team.name }}</div>
+          <div style="color:#8b968d;font-size:13px">{{ team.level }} · {{ team.fmt }} · {{ team.area }}</div>
+          <div style="display:flex;gap:5px;align-items:center;margin-top:12px"><span style="color:#8b968d;font-size:12px;margin-right:4px">Form</span><sc-for list="{{ team.formPills }}" as="f" hint-placeholder-count="5"><span style="width:24px;height:24px;border-radius:7px;background:{{ f.bg }};color:{{ f.col }};font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center">{{ f.r }}</span></sc-for></div>
+          <div style="background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:15px;margin-top:16px;display:flex;justify-content:space-between;text-align:center"><div><div style="font-family:'Anton';font-size:22px;color:var(--text)">{{ team.rec }}</div><div style="color:#8b968d;font-size:11px;margin-top:2px">Season record</div></div></div>
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:22px 0 12px">SQUAD</div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <sc-for list="{{ players }}" as="p" hint-placeholder-count="5"><div onClick="{{ p.open }}" style="display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--hair08);border-radius:12px;padding:11px 13px;cursor:pointer"><div style="width:38px;height:38px;border-radius:50%;background:{{ p.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:13px">{{ p.init }}</div><div style="flex:1"><div style="color:var(--text);font-weight:700;font-size:13px">{{ p.name }}</div><div style="color:#8b968d;font-size:11px">{{ p.pos }}</div></div><span style="color:#8b968d;font-size:11px">Lvl {{ p.level }}</span></div></sc-for>
+          </div>
+        </div>
+        <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg,rgba(10,12,11,0),#0a0c0b 30%);padding:20px"><button onClick="{{ challengeTeam }}" style="width:100%;background:{{ team.challengeBg }};color:{{ team.challengeCol }};border:none;border-radius:14px;padding:16px;font-weight:800;font-size:16px;font-family:'Archivo';cursor:pointer">⚔ {{ team.challengeLabel }}</button></div>
+      </div>
+    </sc-if>
+
+    <!-- COMPETE -->
+    <sc-if value="{{ isCompete }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:56px 0 110px">
+        <div style="padding:0 20px"><div style="font-family:'Anton';font-size:26px;color:var(--text);letter-spacing:.5px">COMPETE</div></div>
+        <div style="display:flex;gap:8px;padding:14px 20px 16px"><button onClick="{{ setCompTour }}" style="flex:1;padding:11px;border-radius:12px;border:none;background:{{ compTourBg }};color:{{ compTourC }};font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Tournaments</button><button onClick="{{ setCompLeague }}" style="flex:1;padding:11px;border-radius:12px;border:none;background:{{ compLeagueBg }};color:{{ compLeagueC }};font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Leagues</button></div>
+
+        <sc-if value="{{ showTours }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:14px;padding:0 20px">
+            <sc-for list="{{ tournaments }}" as="t" hint-placeholder-count="3">
+              <div onClick="{{ t.open }}" style="background:var(--surface);border:1px solid var(--hair08);border-radius:18px;overflow:hidden;cursor:pointer">
+                <div style="height:90px;background:repeating-linear-gradient(112deg,#1b7040 0 16px,#155a34 16px 32px);position:relative;display:flex;align-items:flex-end;padding:12px"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,11,0),rgba(10,12,11,.85))"></div><div style="position:relative;display:flex;gap:6px"><span style="font-size:10px;font-weight:800;color:#0a0c0b;background:#c8ff3c;padding:3px 8px;border-radius:6px">{{ t.fmt }}</span><span style="font-size:10px;font-weight:700;color:#ffcf4d;background:rgba(10,12,11,.6);padding:3px 8px;border-radius:6px">🏆 {{ t.prize }}</span></div></div>
+                <div style="padding:13px 15px"><div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-family:'Anton';font-size:18px;color:var(--text)">{{ t.name }}</div><div style="color:#8b968d;font-size:12px;margin-top:2px">{{ t.turf }} · {{ t.date }}</div></div><span style="font-size:11px;font-weight:700;color:#c8ff3c;background:rgba(200,255,60,.12);padding:4px 9px;border-radius:8px">{{ t.status }}</span></div>
+                <div style="display:flex;gap:14px;margin-top:12px;color:var(--text2);font-size:12px"><span>👥 {{ t.teams }} teams</span><span>💵 ${{ t.fee }} entry</span></div></div>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ showLeagues }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:0 20px">
+            <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:20px">
+              <sc-for list="{{ leagues }}" as="l" hint-placeholder-count="2"><div style="background:var(--surface);border:1px solid var(--hair08);border-radius:16px;padding:15px"><div style="display:flex;justify-content:space-between"><div style="font-family:'Anton';font-size:17px;color:var(--text)">{{ l.name }}</div><span style="font-size:11px;font-weight:700;color:#c8ff3c;background:rgba(200,255,60,.12);padding:4px 9px;border-radius:8px">{{ l.date }}</span></div><div style="color:#8b968d;font-size:12px;margin-top:3px">{{ l.season }} · {{ l.fmt }} · {{ l.teams }} teams</div></div></sc-for>
+            </div>
+            <div style="font-family:'Anton';font-size:15px;color:var(--text);margin-bottom:12px">DIVISION 1 · STANDINGS</div>
+            <div style="background:var(--surface);border:1px solid var(--hair08);border-radius:16px;overflow:hidden">
+              <div style="display:flex;padding:11px 14px;color:#8b968d;font-size:11px;font-weight:700;border-bottom:1px solid var(--hair06)"><span style="width:22px">#</span><span style="flex:1">Team</span><span style="width:28px;text-align:center">P</span><span style="width:28px;text-align:center">W</span><span style="width:34px;text-align:center;color:#c8ff3c">Pts</span></div>
+              <sc-for list="{{ standings }}" as="r" hint-placeholder-count="5"><div style="display:flex;padding:12px 14px;align-items:center;border-bottom:1px solid var(--hair04)"><span style="width:22px;color:#8b968d;font-weight:700;font-size:13px">{{ r.p }}</span><span style="flex:1;color:var(--text);font-weight:600;font-size:13px">{{ r.name }}</span><span style="width:28px;text-align:center;color:var(--text2);font-size:13px">{{ r.pl }}</span><span style="width:28px;text-align:center;color:var(--text2);font-size:13px">{{ r.w }}</span><span style="width:34px;text-align:center;color:#c8ff3c;font-weight:800;font-size:14px">{{ r.pts }}</span></div></sc-for>
+            </div>
+          </div>
+        </sc-if>
+      </div>
+    </sc-if>
+
+    <!-- TOURNAMENT DETAIL -->
+    <sc-if value="{{ isTournament }}" hint-placeholder-val="{{ false }}">
+      <div style="padding-bottom:120px">
+        <div style="height:180px;background:repeating-linear-gradient(112deg,#1b7040 0 16px,#155a34 16px 32px);position:relative"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,11,.4),rgba(10,12,11,.92))"></div><div onClick="{{ back }}" style="position:absolute;top:58px;left:20px;width:40px;height:40px;border-radius:12px;background:rgba(10,12,11,.6);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div><div style="position:absolute;bottom:14px;left:20px;right:20px"><div style="display:flex;gap:6px;margin-bottom:7px"><span style="font-size:10px;font-weight:800;color:#0a0c0b;background:#c8ff3c;padding:3px 8px;border-radius:6px">{{ tour.fmt }}</span><span style="font-size:10px;font-weight:700;color:#ffcf4d;background:rgba(10,12,11,.6);padding:3px 8px;border-radius:6px">🏆 {{ tour.prize }}</span></div><div style="font-family:'Anton';font-size:26px;color:var(--text)">{{ tour.name }}</div><div style="color:var(--text2);font-size:13px;margin-top:2px">{{ tour.turf }} · {{ tour.date }}</div></div></div>
+        <div style="padding:16px 20px 0">
+          <div style="display:flex;gap:10px"><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Entry fee</div><div style="font-family:'Anton';font-size:19px;color:#c8ff3c;margin-top:2px">${{ tour.fee }}</div></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Teams</div><div style="font-family:'Anton';font-size:19px;color:var(--text);margin-top:2px">{{ tour.teams }}</div></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="color:#8b968d;font-size:11px">Prize</div><div style="font-family:'Anton';font-size:19px;color:#ffcf4d;margin-top:2px">{{ tour.prize }}</div></div></div>
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 12px">FORMAT &amp; RULES</div>
+          <div style="display:flex;flex-direction:column;gap:8px;color:var(--muted2);font-size:13px"><div>• Group stage → knockout, {{ tour.fmt }} throughout</div><div>• 2×15 min halves, rolling subs</div><div>• Registration closes 48h before kickoff</div><div>• Entry fee covers pitch, referees and match balls</div></div>
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:20px 0 12px">GROUP A</div>
+          <div style="background:var(--surface);border:1px solid var(--hair08);border-radius:16px;overflow:hidden"><sc-for list="{{ standings }}" as="r" hint-placeholder-count="4"><div style="display:flex;padding:12px 14px;align-items:center;border-bottom:1px solid var(--hair04)"><span style="width:22px;color:#8b968d;font-weight:700;font-size:13px">{{ r.p }}</span><span style="flex:1;color:var(--text);font-weight:600;font-size:13px">{{ r.name }}</span><span style="width:34px;text-align:center;color:#c8ff3c;font-weight:800;font-size:14px">{{ r.pts }}</span></div></sc-for></div>
+        </div>
+        <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg,rgba(10,12,11,0),#0a0c0b 30%);padding:20px"><button onClick="{{ registerTour }}" style="width:100%;background:#c8ff3c;color:#0a0c0b;border:none;border-radius:14px;padding:16px;font-weight:800;font-size:16px;font-family:'Archivo';cursor:pointer">Register your team · ${{ tour.fee }}</button></div>
+      </div>
+    </sc-if>
+
+    <!-- PROFILE -->
+    <sc-if value="{{ isProfile }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:0 0 110px">
+        <div style="height:150px;background:radial-gradient(120% 100% at 50% 0%,#12331e,#0a0c0b);position:relative"><div onClick="{{ openNotif }}" style="position:absolute;top:52px;right:16px;width:40px;height:40px;border-radius:12px;background:rgba(10,12,11,.5);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#f2f5f2" stroke-width="1.8"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.7 21a2 2 0 0 1-3.4 0"></path></svg></div></div>
+        <div style="padding:0 20px;margin-top:-46px;position:relative;z-index:2">
+          <div style="width:88px;height:88px;border-radius:50%;background:#c8ff3c;display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:30px;border:4px solid #0a0c0b">JR</div>
+          <div style="font-family:'Anton';font-size:26px;color:var(--text);margin-top:12px">JORDAN REYES</div>
+          <div style="color:#8b968d;font-size:13px">Midfielder · Right foot · Westlands</div>
+          <div style="display:inline-flex;align-items:center;gap:6px;margin-top:8px;background:rgba(200,255,60,.12);border:1px solid rgba(200,255,60,.3);border-radius:9px;padding:5px 10px"><span style="color:#c8ff3c;font-size:11px;font-weight:800">✓ Trusted player</span><span style="color:var(--muted);font-size:11px">· Level provisional</span></div>
+          <div style="display:flex;gap:10px;margin-top:16px">
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:20px;color:#c8ff3c">94%</div><div style="color:#8b968d;font-size:10px;margin-top:2px">RELIABILITY</div></div>
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:20px;color:var(--text)">96%</div><div style="color:#8b968d;font-size:10px;margin-top:2px">ATTENDANCE</div></div>
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:20px;color:#c8ff3c">98%</div><div style="color:#8b968d;font-size:10px;margin-top:2px">WOULD PLAY</div></div>
+            <div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:20px;color:var(--text)">3.9</div><div style="color:#8b968d;font-size:10px;margin-top:2px">LEVEL</div></div>
+          </div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:22px 0 12px">TRUST &amp; SPORTSMANSHIP</div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:12px 14px"><span style="font-size:16px">🤝</span><span style="flex:1;color:var(--text);font-weight:600;font-size:13px">Sportsmanship rating</span><span style="color:#c8ff3c;font-weight:800;font-size:14px">4.8 / 5</span></div>
+            <div style="display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:12px 14px"><span style="font-size:16px">⏱️</span><span style="flex:1;color:var(--text);font-weight:600;font-size:13px">No-shows this season</span><span style="color:#c8ff3c;font-weight:800;font-size:14px">0</span></div>
+            <div style="display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:12px 14px"><span style="font-size:16px">🔥</span><span style="flex:1;color:var(--text);font-weight:600;font-size:13px">Reliability streak</span><span style="color:#c8ff3c;font-weight:800;font-size:14px">12 matches</span></div>
+          </div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:22px 0 12px">MATCH RECORD</div>
+          <div style="display:flex;gap:10px"><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:19px;color:var(--text)">47</div><div style="color:#8b968d;font-size:10px;margin-top:2px">PLAYED</div></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:19px;color:var(--text)">21</div><div style="color:#8b968d;font-size:10px;margin-top:2px">WINS</div></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:19px;color:#c8ff3c">6</div><div style="color:#8b968d;font-size:10px;margin-top:2px">MVP</div></div><div style="flex:1;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:13px;text-align:center"><div style="font-family:'Anton';font-size:19px;color:var(--text)">45%</div><div style="color:#8b968d;font-size:10px;margin-top:2px">WIN RATE</div></div></div>
+
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:22px 0 12px">MY TEAMS</div>
+          <div style="display:flex;gap:10px;overflow-x:auto"><sc-for list="{{ teams }}" as="t" hint-placeholder-count="2"><div onClick="{{ t.open }}" style="flex:none;display:flex;align-items:center;gap:10px;background:var(--surface);border:1px solid var(--hair08);border-radius:14px;padding:12px 14px;cursor:pointer"><div style="width:38px;height:38px;border-radius:11px;background:{{ t.tint }};display:flex;align-items:center;justify-content:center;color:#0a0c0b;font-weight:800;font-family:'Anton';font-size:14px">{{ t.init }}</div><div><div style="color:var(--text);font-weight:700;font-size:13px">{{ t.name }}</div><div style="color:#8b968d;font-size:11px">{{ t.fmt }}</div></div></div></sc-for></div>
+
+          <div style="margin-top:22px;display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--hair08);border-radius:16px;overflow:hidden">
+            <div onClick="{{ toggleTheme }}" style="display:flex;align-items:center;gap:13px;padding:15px 16px;cursor:pointer;border-bottom:1px solid var(--hair05)"><span style="font-size:17px">🌙</span><span style="flex:1;color:var(--text);font-weight:600;font-size:14px">Appearance</span><span style="color:var(--muted);font-size:13px;margin-right:4px">{{ themeName }}</span><div style="width:46px;height:27px;background:{{ themeTrack }};border-radius:14px;position:relative;transition:background .2s"><div style="position:absolute;top:3px;left:{{ themeKnobL }};width:21px;height:21px;background:#fff;border-radius:50%;transition:left .2s;box-shadow:0 1px 3px rgba(0,0,0,.3)"></div></div></div>
+            <div onClick="{{ goWallet }}" style="display:flex;align-items:center;gap:13px;padding:15px 16px;cursor:pointer;border-bottom:1px solid var(--hair05)"><span style="font-size:17px">💳</span><span style="flex:1;color:var(--text);font-weight:600;font-size:14px">Wallet &amp; payments</span><span style="color:#c8ff3c;font-weight:800;font-size:14px">$24.00</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5f6a62" stroke-width="2"><path d="m9 6 6 6-6 6"></path></svg></div>
+            <div style="display:flex;align-items:center;gap:13px;padding:15px 16px;border-bottom:1px solid var(--hair05)"><span style="font-size:17px">⭐</span><span style="flex:1;color:var(--text);font-weight:600;font-size:14px">Favorite turfs</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5f6a62" stroke-width="2"><path d="m9 6 6 6-6 6"></path></svg></div>
+            <div style="display:flex;align-items:center;gap:13px;padding:15px 16px;border-bottom:1px solid var(--hair05)"><span style="font-size:17px">📅</span><span style="flex:1;color:var(--text);font-weight:600;font-size:14px">My activity &amp; bookings</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5f6a62" stroke-width="2"><path d="m9 6 6 6-6 6"></path></svg></div>
+            <div style="display:flex;align-items:center;gap:13px;padding:15px 16px"><span style="font-size:17px">⚙️</span><span style="flex:1;color:var(--text);font-weight:600;font-size:14px">Settings</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5f6a62" stroke-width="2"><path d="m9 6 6 6-6 6"></path></svg></div>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- WALLET -->
+    <sc-if value="{{ isWallet }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:52px 0 40px">
+        <div style="display:flex;align-items:center;gap:14px;padding:0 20px 16px"><div onClick="{{ back }}" style="width:40px;height:40px;border-radius:12px;background:var(--surface);border:1px solid var(--hair08);display:flex;align-items:center;justify-content:center;cursor:pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="stroke:var(--text)" stroke-width="2.2"><path d="m15 18-6-6 6-6"></path></svg></div><div style="font-family:'Anton';font-size:22px;color:var(--text)">WALLET</div></div>
+        <div style="padding:0 20px">
+          <div style="background:linear-gradient(150deg,#c8ff3c,#8fd400);border-radius:20px;padding:20px;color:#0a0c0b"><div style="font-size:12px;font-weight:700;opacity:.7">Available balance</div><div style="font-family:'Anton';font-size:38px;margin-top:4px">$24.00</div><div style="display:flex;gap:10px;margin-top:16px"><button style="flex:1;background:#0a0c0b;color:#c8ff3c;border:none;border-radius:11px;padding:11px;font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Top up</button><button style="flex:1;background:rgba(10,12,11,.15);color:#0a0c0b;border:none;border-radius:11px;padding:11px;font-weight:800;font-size:13px;font-family:'Archivo';cursor:pointer">Withdraw</button></div></div>
+          <div style="font-family:'Anton';font-size:15px;color:var(--text);margin:22px 0 12px">RECENT ACTIVITY</div>
+          <div style="display:flex;flex-direction:column;gap:9px">
+            <div style="display:flex;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px 15px"><div><div style="color:var(--text);font-weight:700;font-size:13px">Diego paid his share</div><div style="color:#8b968d;font-size:11px">Tuesday 5v5 · today</div></div><span style="color:#c8ff3c;font-weight:800;font-size:14px">+$9.00</span></div>
+            <div style="display:flex;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px 15px"><div><div style="color:var(--text);font-weight:700;font-size:13px">Booking · Riverside Arena</div><div style="color:#8b968d;font-size:11px">Deposit · yesterday</div></div><span style="color:var(--text);font-weight:800;font-size:14px">−$12.00</span></div>
+            <div style="display:flex;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px 15px"><div><div style="color:var(--text);font-weight:700;font-size:13px">Refund · rained-off game</div><div style="color:#8b968d;font-size:11px">Greenfield · 3 days ago</div></div><span style="color:#c8ff3c;font-weight:800;font-size:14px">+$11.00</span></div>
+          </div>
+          <div style="margin-top:16px;background:rgba(255,92,92,.08);border:1px solid rgba(255,92,92,.25);border-radius:13px;padding:14px;display:flex;align-items:center;gap:11px"><span style="font-size:17px">⚠️</span><div style="flex:1"><div style="color:#ff9b9b;font-weight:700;font-size:13px">Outstanding: $8.00</div><div style="color:#c99;font-size:11px">Friday Night · pay before you can join new games</div></div><button style="background:#ff5c5c;color:#0a0c0b;border:none;border-radius:9px;padding:8px 13px;font-weight:800;font-size:12px;font-family:'Archivo';cursor:pointer">Pay</button></div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!--SCREENS-END-->
+  </div>
+
+  <!-- BOTTOM NAV -->
+  <sc-if value="{{ showNav }}" hint-placeholder-val="{{ false }}">
+    <div style="position:absolute;bottom:0;left:0;right:0;height:82px;background:var(--nav);backdrop-filter:blur(14px);border-top:1px solid var(--hair08);display:flex;align-items:flex-start;padding:12px 8px 0;z-index:50">
+      <div onClick="{{ goHome }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="{{ colHome }}" stroke-width="2"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"></path></svg><span style="font-size:10px;font-weight:700;color:{{ colHome }}">Home</span></div>
+      <div onClick="{{ goBook }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="{{ colBook }}" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"></rect><path d="M3 9h18M8 2v4M16 2v4"></path></svg><span style="font-size:10px;font-weight:700;color:{{ colBook }}">Book</span></div>
+      <div onClick="{{ goPlay }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="{{ colPlay }}" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="m9 8 3-2 3 2-1 4h-4l-1-4Z"></path></svg><span style="font-size:10px;font-weight:700;color:{{ colPlay }}">Play</span></div>
+      <div onClick="{{ goCompete }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="{{ colCompete }}" stroke-width="2"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 5H4v2a3 3 0 0 0 3 3M17 5h3v2a3 3 0 0 1-3 3"></path></svg><span style="font-size:10px;font-weight:700;color:{{ colCompete }}">Compete</span></div>
+      <div onClick="{{ goProfile }}" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="{{ colProfile }}" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4 4-6 8-6s8 2 8 6"></path></svg><span style="font-size:10px;font-weight:700;color:{{ colProfile }}">Profile</span></div>
+    </div>
+  </sc-if>
+
+  <!-- TOAST -->
+  <sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
+    <div style="position:absolute;bottom:100px;left:20px;right:20px;background:#c8ff3c;color:#0a0c0b;border-radius:13px;padding:14px 16px;font-weight:700;font-size:13px;z-index:80;box-shadow:0 12px 30px -6px rgba(0,0,0,.6);animation:tcup .3s both">{{ toast }}</div>
+  </sc-if>
+
+  <!-- NOTIFICATIONS SHEET -->
+  <sc-if value="{{ notifOpen }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeNotif }}" style="position:absolute;inset:0;background:rgba(5,6,5,.6);z-index:90;display:flex;align-items:flex-end">
+      <div style="width:100%;background:var(--sheet);border-radius:26px 26px 0 0;border-top:1px solid var(--hair10);padding:14px 20px 30px;animation:tcup .3s both">
+        <div style="width:40px;height:4px;background:var(--hair20);border-radius:2px;margin:0 auto 16px"></div>
+        <div style="font-family:'Anton';font-size:20px;color:var(--text);margin-bottom:14px">NOTIFICATIONS</div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;gap:12px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px"><div style="width:8px;height:8px;background:#c8ff3c;border-radius:50%;margin-top:5px"></div><div style="flex:1"><div style="color:var(--text);font-weight:700;font-size:13px">Amir joined your Tuesday 5v5</div><div style="color:#8b968d;font-size:12px;margin-top:2px">Goalkeeper slot filled · 12 min ago</div></div></div>
+          <div style="display:flex;gap:12px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px"><div style="width:8px;height:8px;background:#c8ff3c;border-radius:50%;margin-top:5px"></div><div style="flex:1"><div style="color:var(--text);font-weight:700;font-size:13px">Payment received — $9 from Diego</div><div style="color:#8b968d;font-size:12px;margin-top:2px">Tuesday 5v5 · 40 min ago</div></div></div>
+          <div style="display:flex;gap:12px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px"><div style="width:8px;height:8px;background:transparent;border-radius:50%;margin-top:5px"></div><div style="flex:1"><div style="color:var(--text2);font-weight:600;font-size:13px">Harbor United accepted your challenge</div><div style="color:#8b968d;font-size:12px;margin-top:2px">Sat 4:00 PM · Union Yard · 2 hr ago</div></div></div>
+          <div style="display:flex;gap:12px;background:var(--surface);border:1px solid var(--hair08);border-radius:13px;padding:13px"><div style="width:8px;height:8px;background:transparent;border-radius:50%;margin-top:5px"></div><div style="flex:1"><div style="color:var(--text2);font-weight:600;font-size:13px">Summer Cup 2026 fixtures released</div><div style="color:#8b968d;font-size:12px;margin-top:2px">Yesterday</div></div></div>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;430&quot;,&quot;height&quot;:&quot;900&quot;},&quot;hasTonightMatch&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Home empty states&quot;},&quot;hasUpcoming&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Home empty states&quot;}}">
+class Component extends DCLogic {
+  state = {
+    screen:'splash', tab:'home', hist:[],
+    turfId:'riverside', matchId:'g1', playerId:'p1', teamId:'t1', tourId:'to1',
+    turfTab:'book', filtersOpen:false, mapView:false,
+    format:'5', payMode:'split', addRef:false, addBall:false, addBibs:false,
+    slotTime:null, slotPrice:null,
+    onboardStep:1, onbPos:'Midfielder', onbLevel:'Intermediate',
+    createStep:1, cFormat:'7', cType:'Open game', cLevel:'Intermediate', cVis:'Public',
+    communityTab:'players', competeTab:'tournaments',
+    joined:{}, fav:{riverside:true}, challenged:{},
+    notifOpen:false, toast:null,
+    theme:'dark',
+  };
+  componentDidMount(){ this.applyTheme(); this._t=setTimeout(()=>{ this.setState(s=> s.screen==='splash'?{screen:'login'}:{}); },1700); }
+  componentDidUpdate(){ this.applyTheme(); }
+  applyTheme(){ var el=document.querySelector('.tc-phone'); if(el) el.classList.toggle('tc-light', this.state.theme==='light'); }
+  componentWillUnmount(){ clearTimeout(this._t); clearTimeout(this._tt); }
+  go(screen, extra){ this.setState(s=>({hist:[...s.hist,s.screen], screen, ...(extra||{})})); this.top(); }
+  back(){ this.setState(s=>{const h=[...s.hist]; const p=h.pop()||'home'; return {hist:h,screen:p};}); this.top(); }
+  toTab(t){ this.setState({tab:t, screen:t, hist:[], turfTab:'book'}); this.top(); }
+  top(){ setTimeout(()=>{const el=document.getElementById('tc-scroll'); if(el) el.scrollTop=0;},10); }
+  toast(m){ this.setState({toast:m}); clearTimeout(this._tt); this._tt=setTimeout(()=>this.setState({toast:null}),2400); }
+
+  get turfs(){ return [
+    {id:'riverside', name:'Riverside Arena', area:'Downtown', dist:'1.2 mi', price:48, rating:4.8, reviews:214, formats:['5','7'], surface:'Artificial turf', amen:['Floodlights','Parking','Showers','Café'], img:'repeating-linear-gradient(112deg,#1b7040 0 16px,#155a34 16px 32px)'},
+    {id:'cage', name:'The Cage', area:'Eastside', dist:'2.4 mi', price:40, rating:4.6, reviews:98, formats:['5'], surface:'Indoor futsal', amen:['Indoor','Bibs','Café','Lockers'], img:'repeating-linear-gradient(112deg,#176a54 0 16px,#12553f 16px 32px)'},
+    {id:'greenfield', name:'Greenfield Park', area:'Northgate', dist:'3.1 mi', price:65, rating:4.9, reviews:331, formats:['7','9','11'], surface:'Natural grass', amen:['Grass','Parking','Changing rooms','Referee'], img:'repeating-linear-gradient(112deg,#207a3f 0 18px,#186031 18px 36px)'},
+    {id:'union', name:'Union Yard', area:'Harbor', dist:'3.8 mi', price:52, rating:4.7, reviews:126, formats:['5','7'], surface:'Artificial turf', amen:['Floodlights','Security','Ball rental'], img:'repeating-linear-gradient(112deg,#1a6b46 0 16px,#14563a 16px 32px)'},
+    {id:'victory', name:'Victory Turf Center', area:'Westland', dist:'5.0 mi', price:58, rating:4.5, reviews:77, formats:['7','11'], surface:'Artificial turf', amen:['Referee','Ball','Bibs','Parking'], img:'repeating-linear-gradient(112deg,#1d6f3c 0 16px,#165a31 16px 32px)'},
+  ]; }
+  get games(){ return [
+    {id:'gh', title:'Thursday Night 7s', turf:'GreenPark Arena', area:'Westlands', dist:'3.2 mi', when:'Tonight · 8:00 PM', fmt:'7v7', level:'Intermediate', joinedN:12, cap:14, price:9, casual:false, needs:['1 MID'], gk:false, pn:{GK:[1,1],DEF:[3,4],MID:[3,5],ATT:[3,4]}, balance:'Balanced', friends:['MS','DF']},
+    {id:'g1', title:'Tuesday 5v5 Kickabout', turf:'Riverside Arena', when:'Tue · 7:00 PM', fmt:'5v5', level:'Intermediate', joinedN:8, cap:10, price:9, casual:false, needs:['1 GK','1 DEF'], gk:false, pn:{GK:[0,1],DEF:[2,3],MID:[3,3],ATT:[3,3]}, balance:'Balanced', friends:['LR']},
+    {id:'g2', title:'Sunday League Prep', turf:'Greenfield Park', when:'Sun · 4:00 PM', fmt:'7v7', level:'Competitive', joinedN:11, cap:14, price:12, casual:false, needs:['2 MID','1 GK'], gk:true, pn:{GK:[0,1],DEF:[4,4],MID:[3,5],ATT:[4,4]}, balance:'Slightly uneven', friends:['MS','AK','DF']},
+    {id:'g3', title:'Casual Friday Night', turf:'The Cage', when:'Fri · 8:00 PM', fmt:'5v5', level:'Casual', joinedN:6, cap:10, price:8, casual:true, needs:['4 any'], gk:false, pn:{GK:[1,1],DEF:[2,3],MID:[2,3],ATT:[1,3]}, balance:'Balanced', friends:[]},
+    {id:'g4', title:'Downtown Ballers', turf:'Union Yard', when:'Wed · 9:00 PM', fmt:'7v7', level:'Intermediate', joinedN:13, cap:14, price:11, casual:false, needs:['1 ST'], gk:false, pn:{GK:[1,1],DEF:[4,4],MID:[5,5],ATT:[3,4]}, balance:'Balanced', friends:['SO']},
+    {id:'g5', title:'Morning Grass 11s', turf:'Greenfield Park', when:'Sat · 9:00 AM', fmt:'11v11', level:'Competitive', joinedN:18, cap:22, price:14, casual:false, needs:['1 GK','3 any'], gk:true, pn:{GK:[0,1],DEF:[7,8],MID:[7,8],ATT:[4,5]}, balance:'Organizer review', friends:['MS']},
+  ]; }
+  get friendsPlaying(){ return [
+    {init:'MS', name:'Marco', tint:'#c8ff3c', when:'Tonight 8PM', match:'Thursday Night 7s', gid:'gh'},
+    {init:'DF', name:'Diego', tint:'#4da3ff', when:'Tonight 8PM', match:'Thursday Night 7s', gid:'gh'},
+    {init:'AK', name:'Amir', tint:'#ffcf4d', when:'Sun 4PM', match:'Sunday League Prep', gid:'g2'},
+    {init:'SO', name:'Sam', tint:'#b98cff', when:'Wed 9PM', match:'Downtown Ballers', gid:'g4'},
+  ]; }
+  get players(){ return [
+    {id:'p1', name:'Marco Silva', pos:'Striker', foot:'Right', level:'4.2', rel:92, tag:'Always Pays', init:'MS', tint:'#c8ff3c'},
+    {id:'p2', name:'Diego Fernández', pos:'Midfielder', foot:'Left', level:'3.8', rel:88, tag:'Team Player', init:'DF', tint:'#4da3ff'},
+    {id:'p3', name:'Amir Khan', pos:'Goalkeeper', foot:'Right', level:'4.5', rel:96, tag:'Top Keeper', init:'AK', tint:'#ffcf4d'},
+    {id:'p4', name:'Luca Romano', pos:'Defender', foot:'Right', level:'3.5', rel:90, tag:'Reliable', init:'LR', tint:'#ff8f6b'},
+    {id:'p5', name:'Sam Okoro', pos:'Winger', foot:'Left', level:'4.0', rel:85, tag:'Fast', init:'SO', tint:'#b98cff'},
+  ]; }
+  get teams(){ return [
+    {id:'t1', name:'Harbor United', level:'Competitive', fmt:'7v7', area:'Harbor', rec:'12W · 3D · 4L', form:['W','W','D','L','W'], tint:'#c8ff3c', init:'HU', openings:2},
+    {id:'t2', name:'North Rangers', level:'Intermediate', fmt:'5v5', area:'Northgate', rec:'8W · 2D · 3L', form:['W','L','W','W','D'], tint:'#4da3ff', init:'NR', openings:1},
+    {id:'t3', name:'City Rovers', level:'Semi-pro', fmt:'11v11', area:'Downtown', rec:'15W · 1D · 2L', form:['W','W','W','D','W'], tint:'#ffcf4d', init:'CR', openings:3},
+  ]; }
+  get tournaments(){ return [
+    {id:'to1', name:'Summer Cup 2026', turf:'Riverside Arena', fmt:'7v7', teams:'12 / 16', fee:120, prize:'$2,000', date:'Aug 15', status:'Registering'},
+    {id:'to2', name:'Futsal Knockout', turf:'The Cage', fmt:'5v5', teams:'20 / 24', fee:60, prize:'$800', date:'Jul 20', status:'Registering'},
+    {id:'to3', name:'Corporate Shield', turf:'Victory Turf', fmt:'7v7', teams:'8 / 8', fee:150, prize:'Trophy', date:'Sep 02', status:'Full'},
+  ]; }
+  get leagues(){ return [
+    {id:'l1', name:'Midweek League — Div 1', fmt:'11v11', season:'Season 4', teams:10, date:'Ongoing'},
+    {id:'l2', name:'Sunday 7s League', fmt:'7v7', season:'Season 2', teams:8, date:'Ongoing'},
+  ]; }
+  get standings(){ return [
+    {p:1,name:'City Rovers',pl:9,w:8,d:1,l:0,pts:25},
+    {p:2,name:'Harbor United',pl:9,w:6,d:2,l:1,pts:20},
+    {p:3,name:'North Rangers',pl:9,w:5,d:1,l:3,pts:16},
+    {p:4,name:'Eastside FC',pl:9,w:3,d:2,l:4,pts:11},
+    {p:5,name:'Union Athletic',pl:9,w:1,d:1,l:7,pts:4},
+  ]; }
+  get slots(){ return [
+    {time:'6:00 PM', price:44, state:'ok'},
+    {time:'7:00 PM', price:48, state:'ok'},
+    {time:'8:00 PM', price:48, state:'booked'},
+    {time:'9:00 PM', price:56, state:'peak'},
+    {time:'10:00 PM', price:52, state:'ok'},
+    {time:'11:00 PM', price:44, state:'maint'},
+  ]; }
+  get lineup(){ return {
+    A:[['GK','Brian'],['DEF','Musa'],['DEF','Allan'],['MID','Hassan'],['MID','You?'],['FWD','John'],['FWD','Open']],
+    B:[['GK','Open'],['DEF','Peter'],['DEF','Mark'],['MID','Alex'],['MID','Open'],['FWD','Steve'],['FWD','James']],
+  }; }
+
+  chips(list, cur, key){ return list.map(o=>{const a=this.state[key]===o.key; return {...o, active:a, bg:a?'#c8ff3c':'var(--surface)', col:a?'#0a0c0b':'var(--text2)', select:()=>this.setState({[key]:o.key})};}); }
+
+  renderVals(){
+    const S=this.state.screen;
+    const push = !['home','book','play','compete','profile','splash','login','onboard'].includes(S);
+    const turf = this.turfs.find(t=>t.id===this.state.turfId)||this.turfs[0];
+    const match = this.games.find(g=>g.id===this.state.matchId)||this.games[0];
+    const player = this.players.find(p=>p.id===this.state.playerId)||this.players[0];
+    const team = this.teams.find(t=>t.id===this.state.teamId)||this.teams[0];
+    const tour = this.tournaments.find(t=>t.id===this.state.tourId)||this.tournaments[0];
+
+    const bind = (arr,handler)=>arr.map(x=>({...x, _go:()=>handler(x)}));
+    const turfs = this.turfs.map(t=>({...t, fav:!!this.state.fav[t.id], heart:this.state.fav[t.id]?'\u2764':'\u2661', open:()=>this.go('turf',{turfId:t.id,turfTab:'book'}), toggleFav:(e)=>{e&&e.stopPropagation&&e.stopPropagation(); this.setState(s=>({fav:{...s.fav,[t.id]:!s.fav[t.id]}}));}, amenStr:t.amen.slice(0,3).join(' · '), fmtStr:t.formats.map(f=>f+'-a-side').join(' · ')}));
+    const games = this.games.map(g=>{const j=!!this.state.joined[g.id]; const jn=g.joinedN+(j?1:0); return {...g, joinedIs:j, joinedN:jn, spots:g.cap-jn, spotsStr:(g.cap-jn)+' spots left', progress:Math.round(jn/g.cap*100)+'%', open:()=>this.go('match',{matchId:g.id}), join:(e)=>{e&&e.stopPropagation&&e.stopPropagation(); if(!j){this.setState(s=>({joined:{...s.joined,[g.id]:true}})); this.toast('Joined '+g.title+' — payment requested');}}, joinLabel:j?'Joined \u2713':'Join', joinBg:j?'var(--surface2)':'#c8ff3c', joinCol:j?'#c8ff3c':'#0a0c0b', needsStr:g.needs.join(', ')};});
+    const players = this.players.map(p=>({...p, open:()=>this.go('player',{playerId:p.id})}));
+    const formPill=(r)=>({r, bg:r==='W'?'#c8ff3c':r==='D'?'#3a4139':'#4a2020', col:r==='W'?'#0a0c0b':r==='D'?'var(--text2)':'#ff9b9b'});
+    const decorateTeam=(t)=>{const ch=!!this.state.challenged[t.id]; return {...t, formPills:t.form.map(formPill), open:()=>this.go('team',{teamId:t.id}), challenged:ch, challengeLabel:ch?'Challenge sent \u2713':'Challenge', challengeBg:ch?'var(--surface2)':'#c8ff3c', challengeCol:ch?'#c8ff3c':'#0a0c0b', challenge:(e)=>{e&&e.stopPropagation&&e.stopPropagation(); if(!ch){this.setState(s=>({challenged:{...s.challenged,[t.id]:true}})); this.toast('Challenge sent to '+t.name);}}};};
+    const teams = this.teams.map(decorateTeam);
+    const tournaments = this.tournaments.map(t=>({...t, open:()=>this.go('tournament',{tourId:t.id})}));
+
+    // availability slots
+    const slots = this.slots.map(sl=>{const open=sl.state==='ok'||sl.state==='peak'; const peak=sl.state==='peak'; return {...sl, ok:open,
+      label: sl.state==='booked'?'Booked': sl.state==='maint'?'Maintenance': peak?'Peak time':'Available',
+      bg: peak?'rgba(255,207,77,.07)': open?'var(--surface)':'var(--surface3)',
+      border: peak?'rgba(255,207,77,.32)': open?'var(--hair08)':'var(--hair05)',
+      cursor: open?'pointer':'not-allowed',
+      timeColor: open?'var(--text)':'var(--disable)',
+      labelColor: peak?'#ffcf4d': open?'#c8ff3c':'#5f6a62',
+      priceColor: peak?'#ffcf4d': open?'#c8ff3c':'var(--disable)',
+      priceStr: sl.state==='booked'?'Booked': sl.state==='maint'?'Closed':'$'+sl.price,
+      select: open ? ()=>this.go('checkout',{slotTime:sl.time,slotPrice:sl.price}) : null };});
+
+    // checkout math
+    const cp = this.state.slotPrice||turf.price;
+    const players10 = this.state.format==='5'?10:(this.state.format==='7'?14:22);
+    const addons = (this.state.addRef?15:0)+(this.state.addBall?5:0)+(this.state.addBibs?4:0);
+    const total = cp+addons;
+    const perPlayer = Math.ceil(total/players10);
+    const deposit = Math.round(cp*0.25);
+    const payModes = ['split','deposit','full'].map(k=>{const a=this.state.payMode===k; return {key:k, label:k==='split'?'Split per player':k==='deposit'?'Pay deposit':'Pay full', sub:k==='split'?('$'+perPlayer+' × '+players10+' players'):k==='deposit'?('$'+deposit+' now, rest before kickoff'):('$'+total+' total'), active:a, bg:a?'rgba(200,255,60,.08)':'var(--surface)', border:a?'#c8ff3c':'var(--hair08)', dot:a?'#c8ff3c':'#5f6a62', dotFill:a?'#c8ff3c':'transparent', select:()=>this.setState({payMode:k})};});
+    const payNow = this.state.payMode==='split'?perPlayer:this.state.payMode==='deposit'?deposit:total;
+
+    const formatChips = this.chips([{key:'5',label:'5-a-side'},{key:'7',label:'7-a-side'},{key:'9',label:'9-a-side'},{key:'11',label:'11-a-side'}], this.state.format,'format');
+
+    return {
+      // routing
+      isSplash:S==='splash', isLogin:S==='login', isOnboard:S==='onboard',
+      isHome:S==='home', isBook:S==='book', isPlay:S==='play', isCompete:S==='compete', isProfile:S==='profile',
+      isTurf:S==='turf', isCheckout:S==='checkout', isConfirm:S==='confirm', isMatch:S==='match',
+      isCreate:S==='create', isChallenge:S==='challenge', isCommunity:S==='community',
+      isTournament:S==='tournament', isPlayer:S==='player', isTeam:S==='team', isWallet:S==='wallet', isNotif:S==='notif',
+      showNav: ['home','book','play','compete','profile'].includes(S),
+      cHome:S==='home'?'#0a0c0b':'#6f7a72', cHomeBg:S==='home'?'#c8ff3c':'transparent',
+      colHome:S==='home'?'#c8ff3c':'#727d75', colBook:S==='book'?'#c8ff3c':'#727d75', colPlay:S==='play'?'#c8ff3c':'#727d75', colCompete:S==='compete'?'#c8ff3c':'#727d75', colProfile:S==='profile'?'#c8ff3c':'#727d75',
+      // nav + global
+      back:()=>this.back(), goHome:()=>this.toTab('home'), goBook:()=>this.toTab('book'), goPlay:()=>this.toTab('play'), goCompete:()=>this.toTab('compete'), goProfile:()=>this.toTab('profile'),
+      goCommunity:()=>this.go('community'), goCreate:()=>this.go('create',{createStep:1}), goChallenge:()=>this.go('challenge'), goWallet:()=>this.go('wallet'),
+      openNotif:()=>this.setState({notifOpen:true}), closeNotif:()=>this.setState({notifOpen:false}), notifOpen:this.state.notifOpen,
+      themeClass:this.state.theme==='light'?'tc-light':'', isDark:this.state.theme==='dark', isLight:this.state.theme==='light',
+      themeName:this.state.theme==='light'?'Light':'Dark',
+      themeTrack:this.state.theme==='light'?'#c8ff3c':'var(--surface2)', themeKnobL:this.state.theme==='light'?'22px':'3px',
+      toggleTheme:()=>this.setState(s=>({theme:s.theme==='light'?'dark':'light'})),
+      toast:this.state.toast,
+      // auth/onboard
+      login:()=>this.go('onboard',{onboardStep:1}), skipLogin:()=>this.toTab('home'),
+      onboardStep:this.state.onboardStep,
+      onbNext:()=>{ if(this.state.onboardStep>=3){ this.setState({screen:'home',tab:'home',hist:[]}); this.top(); } else this.setState(s=>({onboardStep:s.onboardStep+1})); },
+      onbBack:()=>{ if(this.state.onboardStep<=1) this.back(); else this.setState(s=>({onboardStep:s.onboardStep-1})); },
+      posChips:['Goalkeeper','Defender','Midfielder','Winger','Striker'].map(p=>{const a=this.state.onbPos===p; return {label:p, active:a, bg:a?'#c8ff3c':'var(--surface)', col:a?'#0a0c0b':'var(--text2)', select:()=>this.setState({onbPos:p})};}),
+      lvlChips:['Beginner','Casual','Intermediate','Competitive','Semi-pro'].map(l=>{const a=this.state.onbLevel===l; return {label:l, active:a, bg:a?'#c8ff3c':'var(--surface)', col:a?'#0a0c0b':'var(--text2)', select:()=>this.setState({onbLevel:l})};}),
+      onbPos:this.state.onbPos, onbLevel:this.state.onbLevel,
+      // data
+      turfs, games, players, teams, tournaments, leagues:this.leagues, standings:this.standings,
+      gamesNeed: games.filter(g=>g.spots>0 && g.id!=='gh').slice(0,4),
+      heroMatch: games.find(g=>g.id==='gh'),
+      hasHero: (this.props.hasTonightMatch ?? true), hasHeroEmpty: !(this.props.hasTonightMatch ?? true),
+      hasUpcoming: (this.props.hasUpcoming ?? true), hasUpcomingEmpty: !(this.props.hasUpcoming ?? true),
+      goExplore:()=>this.toTab('play'), changeArea:()=>this.toast('Showing turfs & matches near Westlands'),
+      greeting: (function(){ var h=new Date().getHours(); return h<12?'Good morning':(h<17?'Good afternoon':(h<21?'Good evening':'Good night')); })(),
+      friendsPlaying: this.friendsPlaying.map(fp=>({...fp, open:()=>this.go('match',{matchId:fp.gid})})),
+      topTurfs: turfs.slice(0,4), suggestPlayers: players.slice(0,4), suggestTeams: teams,
+      // book
+      filtersOpen:this.state.filtersOpen, toggleFilters:()=>this.setState(s=>({filtersOpen:!s.filtersOpen})),
+      mapView:this.state.mapView, toggleMap:()=>this.setState(s=>({mapView:!s.mapView})),
+      formatChips, turfsCount:this.turfs.length,
+      mapBtnBg:this.state.mapView?'#c8ff3c':'var(--surface)', mapBtnStroke:this.state.mapView?'#0a0c0b':'var(--text)',
+      onbStep2:this.state.onboardStep>=2?'#c8ff3c':'var(--surface2)', onbStep3:this.state.onboardStep>=3?'#c8ff3c':'var(--surface2)',
+      onbIs1:this.state.onboardStep===1, onbIs2:this.state.onboardStep===2, onbIs3:this.state.onboardStep===3,
+      onbCta:this.state.onboardStep>=3?'Enter TOPCORNER':'Continue',
+      turfName:turf.name, turfRating:turf.rating, turfReviews:turf.reviews, turfArea:turf.area, turfSurface:turf.surface, turfHeart:this.state.fav[turf.id]?'\u2764':'\u2661', turfAmenList:turf.amen,
+      tabAboutLine:this.state.turfTab==='about'?'#c8ff3c':'transparent', tabBookLine:this.state.turfTab==='book'?'#c8ff3c':'transparent', tabGamesLine:this.state.turfTab==='games'?'#c8ff3c':'transparent',
+      refKnobL:this.state.addRef?'21px':'3px', ballKnobL:this.state.addBall?'21px':'3px', bibsKnobL:this.state.addBibs?'21px':'3px',
+      refTrack:this.state.addRef?'#c8ff3c':'var(--surface2)', ballTrack:this.state.addBall?'#c8ff3c':'var(--surface2)', bibsTrack:this.state.addBibs?'#c8ff3c':'var(--surface2)',
+      // turf detail
+      turf, turfFav:!!this.state.fav[turf.id], toggleTurfFav:()=>this.setState(s=>({fav:{...s.fav,[turf.id]:!s.fav[turf.id]}})),
+      turfTab:this.state.turfTab, setTurfAbout:()=>this.setState({turfTab:'about'}), setTurfBook:()=>this.setState({turfTab:'book'}), setTurfGames:()=>this.setState({turfTab:'games'}),
+      tabAboutC:this.state.turfTab==='about'?'#c8ff3c':'#8b968d', tabBookC:this.state.turfTab==='book'?'#c8ff3c':'#8b968d', tabGamesC:this.state.turfTab==='games'?'#c8ff3c':'#8b968d',
+      showAbout:this.state.turfTab==='about', showBook:this.state.turfTab==='book', showGames:this.state.turfTab==='games',
+      slots,
+      // checkout
+      cp, total, perPlayer, deposit, players10, payModes, payNow,
+      addRef:this.state.addRef, addBall:this.state.addBall, addBibs:this.state.addBibs,
+      toggleRef:()=>this.setState(s=>({addRef:!s.addRef})), toggleBall:()=>this.setState(s=>({addBall:!s.addBall})), toggleBibs:()=>this.setState(s=>({addBibs:!s.addBibs})),
+      slotTime:this.state.slotTime||'7:00 PM',
+      payNowAction:()=>this.go('confirm'),
+      confirmDone:()=>this.toTab('home'),
+      // match
+      match, matchJoined:!!this.state.joined[match.id], matchSpots:match.cap-match.joinedN, matchNeeds:match.needs,
+      matchJoinLabel:this.state.joined[match.id]?'Joined \u2713 · Paid':'Join this game', matchJoinBg:this.state.joined[match.id]?'var(--surface2)':'#c8ff3c', matchJoinCol:this.state.joined[match.id]?'#c8ff3c':'#0a0c0b',
+      matchGk:match.gk,
+      matchPosNeeds: (function(pn){ if(!pn) return []; var order=[['GK','Goalkeeper'],['DEF','Defender'],['MID','Midfielder'],['ATT','Attacker']]; return order.map(function(o){ var v=pn[o[0]]||[0,0]; var full=v[0]>=v[1]; return {pos:o[0], label:o[1], filled:v[0], cap:v[1], txt:v[0]+'/'+v[1], col:full?'#c8ff3c':'#ffcf4d', bg:full?'rgba(200,255,60,.1)':'rgba(255,207,77,.1)', border:full?'rgba(200,255,60,.28)':'rgba(255,207,77,.3)', status:full?'Filled':'Open'}; }); })(match.pn),
+      matchBalance: match.balance||'Balanced',
+      matchBalanceCol: (match.balance==='Balanced')?'#c8ff3c':(match.balance==='Slightly uneven'?'#ffcf4d':'#ff8f6b'),
+      matchBalanceBg: (match.balance==='Balanced')?'rgba(200,255,60,.1)':(match.balance==='Slightly uneven'?'rgba(255,207,77,.1)':'rgba(255,143,107,.1)'),
+      matchBalancePct: (match.balance==='Balanced')?'92%':(match.balance==='Slightly uneven'?'68%':'44%'),
+      teamA:this.lineup.A.map(r=>({pos:r[0], name:r[1], open:r[1]==='Open'||r[1]==='You?', col:(r[1]==='Open')?'#5f6a62':(r[1]==='You?'?'#c8ff3c':'var(--text)'), bg:(r[1]==='Open')?'transparent':'var(--surface2)'})),
+      teamB:this.lineup.B.map(r=>({pos:r[0], name:r[1], open:r[1]==='Open', col:(r[1]==='Open')?'#5f6a62':'var(--text)', bg:(r[1]==='Open')?'transparent':'var(--surface2)'})),
+      joinThis:()=>{ if(!this.state.joined[match.id]){ this.setState(s=>({joined:{...s.joined,[match.id]:true}})); this.toast('Joined '+match.title+' — payment requested'); } },
+      // create booleans
+      cIs1:this.state.createStep===1, cIs2:this.state.createStep===2, cIs3:this.state.createStep===3, cIs4:this.state.createStep===4,
+      cStep2:this.state.createStep>=2?'#c8ff3c':'var(--surface2)', cStep3:this.state.createStep>=3?'#c8ff3c':'var(--surface2)', cStep4:this.state.createStep>=4?'#c8ff3c':'var(--surface2)',
+      cCta:this.state.createStep>=4?'Publish game':'Continue',
+      cFormat:this.state.cFormat, cType:this.state.cType, cLevel:this.state.cLevel, cVis:this.state.cVis,
+      // create game
+      createStep:this.state.createStep,
+      cNext:()=>{ if(this.state.createStep>=4){ this.toast('Game published!'); this.toTab('play'); } else this.setState(s=>({createStep:s.createStep+1})); },
+      cBack:()=>{ if(this.state.createStep<=1) this.back(); else this.setState(s=>({createStep:s.createStep-1})); },
+      cFormatChips:['5','7','9','11'].map(f=>({label:f+'v'+f, active:this.state.cFormat===f, select:()=>this.setState({cFormat:f})})),
+      cTypeChips:['Open game','Private game','Team vs team','Training'].map(t=>({label:t, active:this.state.cType===t, select:()=>this.setState({cType:t})})),
+      cLevelChips:['Beginner','Casual','Intermediate','Competitive','Semi-pro'].map(l=>({label:l, active:this.state.cLevel===l, select:()=>this.setState({cLevel:l})})),
+      cVisChips:['Public','Friends only','Team only','Invite link'].map(v=>({label:v, active:this.state.cVis===v, select:()=>this.setState({cVis:v})})),
+      // community
+      communityTab:this.state.communityTab, setCommPlayers:()=>this.setState({communityTab:'players'}), setCommTeams:()=>this.setState({communityTab:'teams'}), setCommKeepers:()=>this.setState({communityTab:'keepers'}),
+      commPlayersC:this.state.communityTab==='players'?'#0a0c0b':'var(--text2)', commPlayersBg:this.state.communityTab==='players'?'#c8ff3c':'var(--surface2)',
+      commTeamsC:this.state.communityTab==='teams'?'#0a0c0b':'var(--text2)', commTeamsBg:this.state.communityTab==='teams'?'#c8ff3c':'var(--surface2)',
+      commKeepersC:this.state.communityTab==='keepers'?'#0a0c0b':'var(--text2)', commKeepersBg:this.state.communityTab==='keepers'?'#c8ff3c':'var(--surface2)',
+      showCommPlayers:this.state.communityTab==='players', showCommTeams:this.state.communityTab==='teams', showCommKeepers:this.state.communityTab==='keepers',
+      keepers: players.filter(p=>p.pos==='Goalkeeper').concat(players.slice(0,2)),
+      // compete
+      competeTab:this.state.competeTab, setCompTour:()=>this.setState({competeTab:'tournaments'}), setCompLeague:()=>this.setState({competeTab:'leagues'}),
+      compTourC:this.state.competeTab==='tournaments'?'#0a0c0b':'var(--text2)', compTourBg:this.state.competeTab==='tournaments'?'#c8ff3c':'var(--surface2)',
+      compLeagueC:this.state.competeTab==='leagues'?'#0a0c0b':'var(--text2)', compLeagueBg:this.state.competeTab==='leagues'?'#c8ff3c':'var(--surface2)',
+      showTours:this.state.competeTab==='tournaments', showLeagues:this.state.competeTab==='leagues',
+      tour, registerTour:()=>this.toast('Team registered for '+tour.name),
+      // player/team
+      player:{...player, relColor:player.rel>=90?'#c8ff3c':'#ffcf4d'}, team:decorateTeam(team),
+      followPlayer:()=>this.toast('Following '+player.name), invitePlayer:()=>this.toast(player.name+' invited to your game'),
+      challengeTeam:()=>{ if(!this.state.challenged[team.id]){this.setState(s=>({challenged:{...s.challenged,[team.id]:true}})); this.toast('Challenge sent to '+team.name);} },
+    };
+  }
+}
+</script>
+</body>
+</html>

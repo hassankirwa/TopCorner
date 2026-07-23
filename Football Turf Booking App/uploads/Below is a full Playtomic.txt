@@ -1,0 +1,1878 @@
+Below is a full Playtomic-style product teardown: design features, sections, tabs, flows, and user stories. I’m treating this as a blueprint for building a similar sports-booking/community app. I cannot guarantee every hidden/internal Playtomic feature because apps vary by country, club configuration, sport, subscription, and app version, but this captures the full visible product structure from public Playtomic information plus the flows you described.
+
+Playtomic’s core proposition is: find courts, book courts, join matches, meet players, follow clubs, track level/results, learn, compete, and manage payments in one app. Their official site describes it as an app to “find courts, meet players, and join matches,” while their help center separates the product into App & Settings, Reservations & Payments, Open Matches & Community, Level & Results, Learn & Compete, and Subscriptions & Offers.
+
+1. App-level design philosophy
+
+Playtomic is not just a booking app. It is a sports marketplace + social network + player profile + club discovery system.
+
+The app combines:
+
+Court booking
+Open match joining
+Player discovery
+Club discovery
+Community matching
+Payments and split payments
+Player level/ranking
+Results and match history
+Learning/classes
+Tournaments/leagues
+Club offers and wallets
+Notifications
+Profile and social graph
+
+That is why it feels powerful: the app does not only answer “where can I play?” It answers:
+
+Where can I play, with whom, at what level, at what price, at which club, and how do I track my progress afterward?
+
+2. Main app structure / bottom navigation
+
+From your description and public Playtomic app behavior, the main mobile structure can be modelled like this:
+
+Bottom navigation
+1. Home
+
+The landing dashboard. It gives the user shortcuts and recommendations.
+
+2. Community / Matches
+
+A discovery area for finding players, open matches, friends, or community activity.
+
+3. Profile / My Profile
+
+Personal identity, level, stats, bookings, match history, payments, settings, and preferences.
+
+Some versions may expose “Book,” “Play,” or “Compete” differently, but functionally these are the main pillars.
+
+3. Home screen design features
+
+The Home screen is designed for fast action. It avoids making the user search manually every time.
+
+Home screen sections
+Top bar
+
+Features:
+
+Notification bell
+Location / city context
+Possible app logo or greeting
+Sometimes search or profile shortcut
+Possibly promotional banners or club alerts
+
+User story:
+
+As a player, I want to immediately see alerts, upcoming matches, and quick actions so that I can quickly decide what to do next.
+
+Welcome header
+
+Example:
+
+“Hi Hassan, ready to play?”
+
+Purpose:
+
+Personalizes the experience
+Makes the app feel like a sports companion
+Encourages action
+
+User story:
+
+As a returning user, I want the app to welcome me and show relevant options so that I do not feel like I am starting from zero every time.
+
+Quick action icons
+
+From your observation:
+
+Book
+Learn
+Compete
+Find match
+
+These are very important. They represent the four major user intentions.
+
+Book
+
+For users who already have friends or want a private court.
+
+Learn
+
+For classes, coaching, academies, clinics, training sessions.
+
+Compete
+
+For tournaments, leagues, ladders, rankings, events.
+
+Find match
+
+For users who want to join existing players or create an open match.
+
+User story:
+
+As a player, I want quick shortcuts for booking, learning, competing, and finding matches so that I can choose my intention in one tap.
+
+Find casual match section
+
+This is one of the strongest Playtomic ideas.
+
+Instead of forcing the user to know a club first, the app asks:
+
+“Do you want to play casually?”
+
+Features:
+
+Suggested open matches
+Level indicators
+Time/date
+Club/location
+Available player slots
+Gender/mixed indicator if applicable
+Price per player
+Join button
+Match type: casual or competitive
+
+Playtomic supports Open Matches where users can join or create public matches. Their help center explains that Open Matches are used when a user does not have a full group and wants other players to join.
+
+User story:
+
+As a player without a complete group, I want to find casual matches near me so that I can still play even when my friends are unavailable.
+
+Suggested clubs for you
+
+Design elements:
+
+Horizontal club cards
+Club image/logo
+Club name
+Distance
+Sports available
+Rating or popularity
+Price indicator
+“See all”
+Favorite heart icon
+
+Purpose:
+
+Drives club discovery
+Helps new users find nearby venues
+Encourages repeat booking
+
+User story:
+
+As a player, I want to discover clubs near me so that I can find good places to play without manually searching.
+
+Suggested friends / players for you
+
+Design elements:
+
+Player avatar
+Name
+Level
+Mutual clubs or mutual matches
+Follow/add button
+“See all”
+
+Public App Store descriptions mention personalized recommendations, following players, and connecting with people from a user’s club or nearby clubs.
+
+User story:
+
+As a player, I want to discover other players near my level so that I can build a regular playing network.
+
+Upcoming activity card
+
+This may appear when the user has an active booking or match.
+
+Features:
+
+Next booking
+Match time
+Club
+Court
+Players
+Entry PIN if available
+Payment status
+Add to calendar
+Directions
+Cancel button if allowed
+
+Playtomic support says some clubs use entry PINs and players can find them in reservation details or confirmation email.
+
+User story:
+
+As a player with an upcoming booking, I want to see the next match details immediately so that I know where to go, when to arrive, and how to access the court.
+
+4. Book court flow
+
+This is the heart of the app.
+
+Entry point
+
+User taps:
+
+Home → Book
+Home → Book a court
+Club profile → Book tab
+Search result → Club → Book
+
+Playtomic’s help documentation says users can reserve a private court from a club profile through the Book tab, choosing date, time, and court, then completing payment.
+
+Book court screen sections
+
+From your description:
+
+Top area
+Search
+View map
+Search field
+Current location / around me
+Location icon
+Favorite heart filter
+Search field
+
+Placeholder examples:
+
+Search clubs
+Search lanes/courts
+Search by club name
+Search around me
+Location controls
+Around me
+Current city
+Manual location
+Turn on location
+Distance radius
+Map/list toggle
+View map
+View list
+Filters section
+
+Possible filters:
+
+Sport: padel, tennis, pickleball, football, squash, etc.
+Date
+Time
+Duration
+Indoor/outdoor
+Covered/uncovered
+Price range
+Court type
+Club amenities
+Favorite clubs only
+Distance
+Availability
+Number of players
+Match type
+Club rating
+Membership benefits
+Offers/discounts
+Results list
+
+Each club/court card may show:
+
+Club image/logo
+Club name
+Location
+Distance
+Available times
+Starting price
+Sport tags
+Favorite heart
+Availability indicator
+Club rating or popularity
+“Book” CTA
+
+User story:
+
+As a player, I want to search and filter available courts near me so that I can quickly find a court that matches my sport, time, location, and budget.
+
+Court search result card
+
+A good card should include:
+
+Profile picture / club image
+Club name
+Area/location
+Distance from user
+First available time
+Price
+Sport type
+Favorite button
+Availability status
+Possibly “from KES X” or “from €X”
+Court count
+
+User story:
+
+As a player comparing clubs, I want to see price, distance, and availability before opening the club so that I can make a fast decision.
+
+5. Club detail page
+
+When user opens a club, Playtomic turns the club into a mini marketplace profile.
+
+Club header
+
+Design features:
+
+Club cover image
+Club logo/avatar
+Club name
+Location
+Favorite heart button
+Share button
+Distance
+Rating/reviews if available
+Sports supported
+Membership label if linked
+Opening status: open/closed
+
+User story:
+
+As a player, I want to view a club profile before booking so that I can trust the venue and understand its facilities.
+
+Club tabs
+
+From your description and Playtomic help:
+
+1. Home tab
+
+Club overview.
+
+2. Book tab
+
+Private court reservations.
+
+3. Open Matches tab
+
+Join or create public matches at that club.
+
+Some clubs may also expose:
+
+4. Activities / Learn
+
+Classes, lessons, clinics.
+
+5. Competitions
+
+Tournaments and leagues.
+
+Playtomic help specifically mentions the club profile having a Book tab and an Open Matches tab.
+
+Club Home tab sections
+Club information
+Name
+Address
+Distance
+Contact information
+Description
+Sports offered
+Available courts
+Court names
+Court types
+Indoor/outdoor
+Surface
+Lighting
+Covered/uncovered
+Availability today
+Amenities
+
+Icon-based list, for example:
+
+Parking
+Showers
+Changing rooms
+Café/restaurant
+Shop
+Equipment rental
+Coaching
+Toilets
+Lockers
+Wi-Fi
+Floodlights
+Pro shop
+Video recording if club offers it
+
+Playtomic says video recordings are managed by clubs directly and not every club offers the service.
+
+Map
+Club location
+Directions button
+Open in Google Maps / Apple Maps
+Opening hours
+Day-by-day schedule
+Today’s opening status
+Holiday exceptions if configured
+Top players
+Player avatars
+Levels
+Club ranking
+Frequent players
+Follow/add buttons
+Club activities
+Open matches
+Classes
+Tournaments
+Offers
+Club policies
+Cancellation policy
+Refund rules
+Weather policy
+Access rules
+Payment rules
+
+Playtomic explains that cancellation policies are set by clubs, and players can only cancel inside the allowed cancellation period.
+
+User story:
+
+As a player, I want full club information, amenities, map, hours, and top players so that I can decide whether the club is worth booking.
+
+6. Book tab flow inside club
+Book tab design
+
+Sections:
+
+Date selector
+Time slots
+Court list
+Price per slot
+Availability status
+Disabled unavailable slots
+Court type details
+Duration selector
+Payment CTA
+
+From your description:
+
+Calendar at top
+Time buttons listed vertically/portrait
+Available times clickable
+Unavailable times disabled and crossed out
+Price shown
+Court options shown
+
+User story:
+
+As a player, I want to select date, time, and court from a simple availability grid so that I can book without calling the club.
+
+Booking details screen
+
+Before payment, the user sees:
+
+Club
+Court
+Sport
+Date
+Start time
+Duration
+Price
+Cancellation policy
+Player slots
+Add friends
+Pay full amount or split payment
+Payment method
+Wallet/club balance if available
+Promo/offer if available
+
+The App Store listing says users can pay the court fee in full themselves or split it with other players.
+
+User story:
+
+As a booking organizer, I want to review all booking details and choose whether to pay fully or split payment so that I can manage the cost fairly.
+
+Add friends to booking
+
+Features:
+
+Search friends
+Add from contacts/community
+Invite via link
+Assign players to slots
+Show who has paid
+Show pending payments
+
+User story:
+
+As a player organizing a private match, I want to add friends to my reservation so that everyone knows the match details and can pay their share.
+
+Payment flow
+
+Features:
+
+Card payment
+Club wallet if available
+Split payment
+Full payment
+Payment confirmation
+Receipt
+Booking confirmation email
+Refund handling if cancellation allowed
+
+Playtomic public matches must be paid through the app; their help center notes that if a public match is paid at the club instead, a debt can appear in the app.
+
+User story:
+
+As a player, I want secure payment inside the app so that my reservation is confirmed immediately.
+
+7. Open Matches feature
+
+This is one of Playtomic’s biggest differentiators.
+
+Open Matches tab
+
+Purpose:
+
+Allow users to join games created by other players or start a new public match.
+
+Playtomic says the Open Matches tab is for joining existing matches or creating a match and inviting other players to join.
+
+Open match card
+
+A match card should show:
+
+Sport
+Club
+Date/time
+Price per player
+Player level range
+Casual/competitive label
+Gender/mixed requirement if any
+Number of joined players
+Open spots
+Player avatars
+Court
+Match status
+Join/request button
+
+User story:
+
+As a solo player, I want to see open matches with level, price, location, and available spots so that I can join the right game.
+
+Join open match flow
+
+Steps:
+
+User opens Find Match or Open Matches tab
+Filters by sport, date, location, level, gender, price
+Opens match details
+Reviews players and rules
+Joins or requests a spot
+Pays through app
+Receives confirmation
+Match appears in activity/profile
+
+Some matches may support direct join; others may require approval depending on configuration.
+
+User story:
+
+As a player, I want to join an open match near my level so that I can play even when I do not have a full team.
+
+Create open match flow
+
+Steps:
+
+Select club
+Select court/time
+Choose match type
+Choose casual or competitive
+Set level range
+Set gender/mixed rules if applicable
+Publish match
+Invite/share link
+Other players join
+Match fills up
+Payment is completed
+Match becomes confirmed
+
+User story:
+
+As a player, I want to create an open match so that other nearby players can join and complete the game.
+
+Casual vs competitive match
+Casual match
+Social game
+May not affect ranking/level
+Lower pressure
+Good for beginners or friendly play
+Competitive match
+More serious
+May affect Playtomic level/ranking depending on rules
+Score entry matters
+Used for player progression
+
+The Playtomic help center includes articles for casual vs competitive public matches and level/results, showing that match type matters in the app.
+
+User story:
+
+As a player, I want to choose casual or competitive mode so that the match matches my intention and skill seriousness.
+
+8. Community Match feature
+
+This is important because it allows users to create matches even outside Playtomic clubs.
+
+Playtomic calls this Community Match. It allows a user to create a match at a private court or sports facility not bookable through Playtomic. However, Playtomic does not handle court booking or payments for Community Matches; the organizer must book the court and manage payments manually.
+
+Community Match flow
+
+Steps from Playtomic help:
+
+Go to “Find a match”
+Tap “Start a match”
+Choose between:
+In a Playtomic Club
+I already know where I’m playing
+Fill in:
+Sport
+Location
+Date and time
+Number of players
+Match type
+Level
+Optional court booked flag
+Optional price per person
+Private/public visibility
+Create match
+Share link if needed
+
+Playtomic lists these fields in its Community Match help article.
+
+User story:
+
+As a player who already has access to a private court, I want to create a community match so that I can organize players without needing the court to be listed on Playtomic.
+
+Community Match management
+
+Features:
+
+Remove player
+Player leaves match
+Cancel match
+Add to calendar
+Share link
+Receive notifications when players join or are removed
+
+Playtomic says organizers can remove players, add the match to calendar, and cancel community matches from their activity area.
+
+User story:
+
+As a community match organizer, I want to manage players and cancellation so that I remain in control of a match I created outside official club booking.
+
+9. Find Match screen
+
+This can be treated as a dedicated discovery area.
+
+Sections
+Search/filter header
+Sport
+Location
+Date
+Time
+Distance
+Level
+Match type
+Gender/mixed
+Price
+Available spots
+Match list
+Open matches
+Community matches
+Competitive matches
+Casual matches
+Club-hosted matches
+Start a match button
+
+Allows user to create:
+
+Open Match in Playtomic club
+Community Match outside Playtomic club
+Empty state
+
+If no matches:
+
+Suggest changing filters
+Suggest creating a match
+Suggest nearby clubs
+Notify me when matches appear
+
+User story:
+
+As a player looking for a game, I want one place to find existing matches or create my own so that I can play faster.
+
+10. Learn feature
+
+The Learn section is for training and improvement.
+
+Playtomic’s help center categorizes Learn & Compete as a section for improving through classes and testing skills through tournaments and leagues.
+
+Learn section possible features
+Group classes
+Private lessons
+Coaching sessions
+Beginner clinics
+Kids classes
+Training programs
+Academy courses
+Club-led activities
+Skill-level-based sessions
+Booking and payment for classes
+Learn card design
+
+Each class/activity card may show:
+
+Title
+Coach name
+Club
+Date/time
+Duration
+Level
+Number of spots
+Price
+Sport
+Join/book button
+
+User story:
+
+As a player who wants to improve, I want to find classes and coaching sessions near me so that I can train at my level.
+
+11. Compete feature
+
+Compete is where Playtomic becomes more than casual booking.
+
+The App Store/Google Play descriptions mention leagues, tournaments, rankings, improving game, climbing rankings, and meeting new players.
+
+Compete section features
+Tournaments
+Leagues
+Rankings
+Competitive events
+Club competitions
+Brackets
+Leaderboards
+Registration/payment
+Match schedules
+Results
+Standings
+Points
+Level-based divisions
+
+User story:
+
+As a competitive player, I want to discover and join leagues or tournaments so that I can test myself, improve my ranking, and play structured games.
+
+Tournament detail page
+
+Sections:
+
+Tournament name
+Club/organizer
+Sport
+Date/time
+Format
+Level requirement
+Gender/category
+Price
+Number of teams/players
+Rules
+Prize/reward if any
+Register button
+Participants
+Schedule
+Bracket/standings
+Results
+
+User story:
+
+As a player, I want to view tournament rules, level, price, and schedule before registering so that I know whether I qualify and can attend.
+
+League detail page
+
+Sections:
+
+League name
+Season
+Division
+Standings
+Fixtures
+Results
+Points
+Rules
+Participants
+Registration status
+Club/location
+
+User story:
+
+As a league player, I want to see fixtures, standings, and results so that I can track my progress through the season.
+
+12. Community tab / social features
+
+The community layer is what makes Playtomic sticky.
+
+Community features
+Find friends
+Follow players
+Suggested players
+Player search
+Club communities
+Recently played with
+Players near you
+Similar level players
+Invite contacts
+Player profile previews
+Match invites
+Activity feed, depending on version
+Notifications when friends join matches
+Private/public profile controls
+
+Playtomic’s App Store description says users can connect with people from their club or nearby clubs, receive personalized recommendations, and follow players in the community.
+
+User story:
+
+As a player, I want to connect with other players so that I can find regular partners and build a sports network.
+
+Player profile preview
+
+Design elements:
+
+Avatar
+Name
+Level
+Preferred sport
+Location/club
+Stats summary
+Follow/add friend button
+Recent matches
+Mutual friends/clubs
+Reliability/no-show indicators if available
+
+User story:
+
+As a player, I want to see another player’s level and activity before joining them so that I know whether the match will be balanced.
+
+13. Profile / My Profile
+
+This is the user’s sports identity.
+
+Profile header
+Profile photo
+Name
+Username
+Location
+Main sport
+Level
+Edit profile
+Public/private profile toggle
+Share profile
+
+Playtomic help includes profile-related support articles such as creating an account, changing personal information, making profile private, finding friends, deleting account/data, and understanding profile sections.
+
+User story:
+
+As a player, I want a personal sports profile so that other players can recognize me and understand my level before playing.
+
+Profile sections
+1. Activity
+Upcoming bookings
+Upcoming matches
+Past bookings
+Past matches
+Classes
+Tournaments
+Leagues
+2. Stats
+Matches played
+Wins
+Losses
+Final scores
+Win rate
+Best partners
+Recent performance
+Sport-specific stats
+Advanced stats for Premium users
+
+App Store descriptions say free accounts can see basic stats such as matches played, wins/losses, and final scores, while advanced stats are available with Premium.
+
+User story:
+
+As a player, I want to track my matches, wins, losses, and scores so that I can see my progress over time.
+
+3. Level
+Current Playtomic level
+Level history
+Sport-specific level
+Competitive impact
+How level is calculated
+Suggested level range for matches
+
+The help center has a Level & Results category that explains Playtomic level and entering match results.
+
+User story:
+
+As a player, I want a visible level so that I can join balanced matches and track my improvement.
+
+4. Results
+Enter match score
+Confirm score
+Dispute/correction flow
+Final result
+Effect on level if competitive
+Match history
+
+User story:
+
+As a player, I want to enter and confirm results so that my profile and ranking stay accurate.
+
+5. Friends/following
+Followers
+Following
+Friends
+Suggested players
+Invite contacts
+
+User story:
+
+As a player, I want to manage my sports contacts so that I can easily invite people to future matches.
+
+6. Favorite clubs
+Saved clubs
+Quick booking
+Club offers
+Club wallet/membership benefits
+
+Playtomic says adding a club as a favorite can link a player to the club’s customer list, and club membership benefits depend on the club having the correct email/category in its back office.
+
+User story:
+
+As a regular player, I want to favorite clubs so that I can quickly book my usual venues and access club benefits.
+
+7. Payments/wallet
+Payment methods
+Club wallet balances
+Refunds
+Debt/payment pending
+Receipts
+Transaction history
+Premium subscription
+
+Playtomic has support categories for Reservations & Payments and Subscriptions & Offers, and club wallets can be used depending on restrictions such as court, sport, activity, or time slot.
+
+User story:
+
+As a player, I want to manage payment methods, wallet balance, and receipts so that I can control my spending and resolve payment issues.
+
+8. Settings
+Personal info
+Email
+Phone
+Password/login
+Language
+Notifications
+Privacy
+Profile visibility
+Location permissions
+Payment methods
+Help/support
+Delete account
+Terms/privacy
+
+User story:
+
+As a user, I want to control my account, privacy, language, and notifications so that the app fits my preferences.
+
+14. Notifications system
+Notification types
+Booking confirmation
+Payment confirmation
+Match joined
+Player left match
+Match full
+Match canceled
+Refund processed
+Friend request/follow
+Club offers
+Tournament reminders
+League updates
+Result confirmation
+Score pending
+Entry PIN / access reminder
+Upcoming match reminder
+Weather/cancellation if supported by club
+
+Playtomic says Community Match creators receive notifications when players join or are removed.
+
+User story:
+
+As a player, I want timely notifications so that I do not miss bookings, payments, match changes, or results.
+
+15. Search and filtering system
+
+This is critical to the UX.
+
+Global search
+
+Search entities:
+
+Clubs
+Courts
+Players
+Matches
+Tournaments
+Classes
+Locations
+Common filters
+Sport
+Location
+Date
+Time
+Distance
+Price
+Level
+Gender/mixed
+Availability
+Favorites
+Club amenities
+Indoor/outdoor
+Match type
+Competitive/casual
+Number of players
+Open spots
+
+User story:
+
+As a user, I want powerful search filters so that I can quickly narrow hundreds of options to the exact court, match, or activity I need.
+
+16. Map experience
+Map screen
+
+Features:
+
+Pins for clubs
+User location
+Search this area
+Price/availability markers
+Club preview card
+Distance
+Favorite heart
+Filter overlay
+List/map toggle
+
+User story:
+
+As a player, I want to view clubs on a map so that I can choose a convenient location based on distance and surrounding area.
+
+17. Favorites system
+Favorite entities
+Clubs
+Possibly players
+Activities/matches, depending on design
+Saved searches
+Favorite behavior
+Heart icon on club cards
+Favorite clubs filter
+Faster booking
+Club activity notifications
+Link to club account/member benefits
+
+Playtomic help says users can add a club as favorite and follow favorite club activities.
+
+User story:
+
+As a frequent player, I want to favorite my preferred clubs so that I can access them faster and receive relevant updates.
+
+18. Booking cancellation and refund logic
+
+This is a major operational feature.
+
+Cancellation rules
+Club sets cancellation policy
+User can cancel inside allowed window
+Outside policy, user must contact club
+Weather cancellation depends on club decision
+Refund goes back to original payment method if cancellation is approved
+Reservations are not editable; user must cancel and rebook if possible
+
+Playtomic’s FAQ says clubs set cancellation policies, Playtomic cannot bypass them, and reservations are not editable; if the user chose wrong date/time, the practical solution is cancellation/rebooking or contacting the club.
+
+User story:
+
+As a player, I want to know the cancellation policy before paying so that I understand whether I can get a refund if my plans change.
+
+19. Reservation detail page
+
+A booking detail page should include:
+
+Booking ID
+Club
+Address
+Map/directions
+Court
+Date/time
+Duration
+Players
+Payment status
+Cancellation policy
+Entry PIN if applicable
+Receipt
+Add to calendar
+Share booking
+Contact club
+Cancel button if allowed
+
+User story:
+
+As a player, I want all booking details in one page so that I can manage the reservation without searching emails or calling support.
+
+20. Match detail page
+Match detail sections
+Match title/type
+Sport
+Club/location
+Date/time
+Court
+Price per person
+Level range
+Casual/competitive
+Players
+Open spots
+Teams/positions
+Chat/comments if supported
+Invite/share
+Join/request/leave
+Payment status
+Add to calendar
+Cancel/leave rules
+Result entry after match
+
+User story:
+
+As a match participant, I want a detailed match page so that I know who is playing, where, when, how much it costs, and what actions I can take.
+
+21. Player positions in open match
+
+Playtomic support includes an article for changing player positions in Open Matches.
+
+Feature
+Assign players to teams
+Reorder positions
+Balance teams
+Doubles/singles support
+Possibly left/right side preference
+
+User story:
+
+As a match organizer, I want to manage player positions so that teams are balanced before the match starts.
+
+22. No-show and attendance handling
+
+Playtomic support includes “What happens if a player doesn’t show up?” under Open Matches.
+
+Possible features
+Report no-show
+Club handling
+Player reliability impact
+Payment/debt handling
+Replacement player support
+Match cancellation if incomplete
+
+User story:
+
+As a player, I want a way to handle no-shows so that one unreliable player does not ruin the match for everyone.
+
+23. Payment debt handling
+
+Playtomic’s FAQ states that public matches must be paid through the app, and if a public match is paid at the club instead, a debt may appear in the app.
+
+Feature
+Pending debt display
+Pay debt button
+Block joining future matches until paid, if enforced
+Explanation message
+Contact club guidance
+
+User story:
+
+As a player, I want to understand and clear payment debt so that I can keep using the platform normally.
+
+24. Club wallet / membership benefits
+Club wallet features
+Wallet balance
+Club top-up
+Restricted wallet usage
+Refund handling
+Club-specific benefits
+Advance booking days
+Discounted prices
+Member categories
+
+Playtomic says club benefits like advance reservation days and discounted prices depend on the club correctly linking the player’s email/category in its back office.
+
+User story:
+
+As a club member, I want my membership benefits to appear automatically so that I can access discounts and early booking rights.
+
+25. Premium subscription
+Premium possible features
+Advanced stats
+Better analytics
+Exclusive features
+Enhanced profile insights
+Offers/discounts depending on market
+Subscription management
+
+The App Store description says advanced stats are available with Premium, while free accounts still show basic stats.
+
+User story:
+
+As a serious player, I want advanced stats and premium features so that I can understand my performance more deeply.
+
+26. Help and support
+Support features
+Help center
+Submit request
+Booking FAQs
+Payment FAQs
+Cancellation help
+Club contact details
+Account deletion
+Data/privacy help
+Language support
+
+Playtomic Help is organized into support categories including App & Settings, Reservations & Payments, Open Matches & Community, Level & Results, Learn & Compete, and Subscriptions & Offers.
+
+User story:
+
+As a user with a booking or payment issue, I want help articles and support options so that I know whether to contact Playtomic or the club.
+
+27. Full feature inventory
+
+Here is the full feature list grouped by module.
+
+A. Authentication and onboarding
+Sign up
+Login
+Email/phone verification
+Forgot password
+Create player profile
+Upload profile picture
+Select sport
+Select level
+Select location
+Accept terms/privacy
+Notification permission
+Location permission
+Payment setup
+Find friends
+Suggested clubs
+Favorite clubs
+B. Home
+Greeting/welcome header
+Notification bell
+Quick actions
+Book
+Learn
+Compete
+Find match
+Suggested casual matches
+Suggested clubs
+Suggested players/friends
+Upcoming booking/match
+Offers/promotions
+Recently viewed clubs
+Favorite clubs shortcut
+C. Club discovery
+Search clubs
+View list
+View map
+Around me
+Location selector
+Filters
+Favorite club
+Club cards
+Distance
+Price
+Availability
+Sport tags
+Club details
+Club amenities
+Opening hours
+Map/directions
+Club contact
+Top players
+Club activities
+D. Court booking
+Date selector
+Time selector
+Court selector
+Availability list
+Disabled unavailable slots
+Price display
+Duration
+Private booking
+Add friends
+Full payment
+Split payment
+Wallet payment
+Confirmation
+Receipt
+Booking email
+Entry PIN
+Add to calendar
+Cancel booking
+Refund handling
+E. Open matches
+Find open matches
+Filter matches
+Join match
+Request spot
+Create match
+Set level
+Set gender/mixed rule
+Casual/competitive
+Price per player
+Player slots
+Player avatars
+Change player positions
+Leave match
+Cancel match
+Report no-show
+Enter result
+Confirm result
+F. Community matches
+Create match outside Playtomic club
+Add custom location
+Mark court as booked
+Set price manually
+Private/public match
+Share match link
+Add/remove players
+Add to calendar
+Cancel community match
+No in-app booking/payment responsibility
+G. Learn
+Classes
+Coaching
+Training activities
+Group lessons
+Private lessons
+Level-based lessons
+Booking/payment
+Activity details
+Coach details
+Class capacity
+H. Compete
+Tournaments
+Leagues
+Rankings
+Standings
+Brackets
+Fixtures
+Results
+Registration
+Payment
+Competitive divisions
+Club competitions
+I. Community/social
+Find players
+Suggested players
+Follow players
+Friends
+Invite friends
+Player profile
+Club community
+Match invitations
+Recently played with
+Similar level players
+Privacy controls
+J. Profile
+Profile photo
+Name
+Level
+Sports
+Stats
+Match history
+Results
+Upcoming activity
+Favorite clubs
+Friends/following
+Wallet/payment
+Premium
+Settings
+Privacy
+Delete account
+K. Level and results
+Player level
+Level by sport
+Competitive results
+Match scores
+Wins/losses
+Final scores
+Ranking movement
+Basic stats
+Advanced premium stats
+L. Payments
+Payment methods
+Split payment
+Full payment
+Wallet
+Club wallet
+Refunds
+Receipts
+Pending debt
+Promo/offer
+Subscription payment
+M. Notifications
+Booking confirmation
+Match joined
+Player joined/left
+Payment success/failure
+Refund
+Result pending
+Score confirmed
+Upcoming match
+Club offer
+Tournament update
+League update
+Friend/follow activity
+28. Full user stories by role
+Player
+Onboarding
+
+As a new player, I want to create an account and set my sport, location, and level so that the app can recommend relevant clubs, matches, and players.
+
+Book court
+
+As a player with friends, I want to book a private court by date, time, and location so that we can play without calling the club.
+
+Split payment
+
+As an organizer, I want to split the court fee with other players so that I do not have to collect money manually.
+
+Join match
+
+As a solo player, I want to join open matches with players near my level so that I can play even when I do not have a group.
+
+Create open match
+
+As a player, I want to create an open match so that other players can join and fill the remaining slots.
+
+Create community match
+
+As a player using a private court, I want to create a community match so that I can organize players even when the venue is not bookable through the app.
+
+Learn
+
+As a beginner or improving player, I want to book classes so that I can improve my technique.
+
+Compete
+
+As a competitive player, I want to join leagues and tournaments so that I can test my level and climb rankings.
+
+Track progress
+
+As a player, I want to see stats, results, wins, losses, and level changes so that I can measure improvement.
+
+Social
+
+As a player, I want to follow or add other players so that I can build a reliable sports network.
+
+Favorite club
+
+As a frequent club user, I want to save clubs as favorites so that I can quickly book my usual venues.
+
+Manage activity
+
+As a player, I want to see upcoming and past bookings/matches so that I can stay organized.
+
+Match organizer
+Manage players
+
+As a match organizer, I want to add, remove, and invite players so that I can complete the match lineup.
+
+Manage positions
+
+As a match organizer, I want to change player positions so that teams are balanced.
+
+Cancel match
+
+As a match organizer, I want to cancel a match within allowed rules so that players are notified and payments are handled correctly.
+
+Share match
+
+As a match organizer, I want to share a match link so that I can recruit players outside the app.
+
+Club
+
+Even though you asked about the app, the player app depends heavily on club-side features.
+
+Manage availability
+
+As a club, I want to publish court availability so that players can book without calling reception.
+
+Manage pricing
+
+As a club, I want to configure prices by court, time, sport, and member category so that bookings reflect my business rules.
+
+Manage cancellation policy
+
+As a club, I want to define cancellation rules so that refunds and cancellations follow my policy.
+
+Manage members
+
+As a club, I want to link players to member categories so that they receive discounts and early booking benefits.
+
+Manage activities
+
+As a club, I want to publish classes, tournaments, open matches, and leagues so that players can discover and join them.
+
+29. Screen-by-screen product map
+1. Splash / loading
+Logo
+Loading state
+Session check
+2. Login / register
+Email/phone/social login
+Password
+OTP/verification
+Forgot password
+3. Onboarding
+Name
+Photo
+Sport
+Level
+Location
+Favorite clubs
+Find friends
+4. Home
+Header
+Notification bell
+Quick actions
+Find casual match
+Suggested clubs
+Suggested friends
+Upcoming activities
+5. Book search
+Search field
+Around me
+View map
+Filters
+Club list
+6. Map view
+Pins
+Club preview cards
+Filters
+Search this area
+7. Club detail
+Header
+Home tab
+Book tab
+Open Matches tab
+Activities/Competitions if enabled
+8. Club Home tab
+Club info
+Amenities
+Map
+Opening hours
+Top players
+Policies
+9. Book tab
+Date selector
+Time slots
+Courts
+Prices
+Disabled unavailable times
+Book CTA
+10. Booking checkout
+Summary
+Add players
+Payment method
+Split/full payment
+Cancellation policy
+Confirm
+11. Booking confirmation
+Success state
+Booking details
+Add calendar
+Share
+Directions
+12. Find Match
+Filters
+Match list
+Start match
+Join/request
+13. Match detail
+Match info
+Players
+Level
+Price
+Join/leave
+Share
+Calendar
+Results after match
+14. Start match
+Choose Playtomic club or custom location
+Set sport/date/time
+Set players
+Set casual/competitive
+Set privacy
+Publish
+15. Learn
+Classes list
+Coach/activity detail
+Book class
+Pay
+16. Compete
+Tournaments
+Leagues
+Rankings
+Standings
+Register
+17. Community
+Suggested players
+Friends
+Following
+Club communities
+Player search
+18. Player profile
+Photo/name
+Level
+Stats
+Match history
+Follow/add
+19. My Profile
+Personal profile
+Activity
+Stats
+Level
+Results
+Favorites
+Wallet
+Settings
+20. Activity
+Upcoming bookings
+Past bookings
+Matches
+Classes
+Competitions
+21. Wallet/payment
+Payment methods
+Club wallets
+Receipts
+Debts
+Refunds
+22. Settings
+Account
+Personal info
+Language
+Notifications
+Privacy
+Help
+Delete account
+30. What makes Playtomic feel “classic” and strong
+
+The strongest design ideas to borrow are:
+
+1. Intent-first home screen
+
+They do not start with a boring menu. They start with what the player wants to do:
+
+Book
+Learn
+Compete
+Find match
+
+For your platform, this is better than just showing “clubs.”
+
+2. Club as a rich profile, not just a listing
+
+Each venue feels like a mini-homepage:
+
+Courts
+Amenities
+Map
+Opening hours
+Top players
+Matches
+Activities
+
+For football turfs, this would be powerful.
+
+3. Open match marketplace
+
+This is the biggest feature to copy.
+
+For turf football, you can adapt it as:
+
+“Join 5-a-side”
+“Join 7-a-side”
+“Need 2 players”
+“Goalkeeper needed”
+“Team looking for opponent”
+“Casual evening game”
+“Competitive league prep”
+4. Player level and profile
+
+For racket sports, level is critical. For football, you can create:
+
+Beginner
+Casual
+Intermediate
+Competitive
+Semi-pro
+Position: GK, defender, midfielder, winger, striker
+Preferred foot
+Availability
+Reliability rating
+5. Split payment
+
+This solves a real African/Kenyan turf pain point.
+
+Instead of one organizer chasing everyone for money:
+
+Each player pays their share
+Team captain can pay deposit
+Balance split among players
+M-Pesa integration
+Auto-reminders
+6. Community layer
+
+A pure booking app is easy to copy. A community app is harder.
+
+Add:
+
+Follow players
+Create teams
+Join casual games
+Rate reliability
+Invite friends
+Match history
+Team stats
+7. Disabled unavailable slots
+
+This is a small UX detail but very important.
+
+Show unavailable times but disable/cross them out. This teaches users the turf is active and helps them choose nearby available times.
+
+31. If adapting this to football turf booking
+
+Your football version should have these main tabs:
+
+Home
+Welcome
+Book turf
+Find game
+Create team
+Join tournament
+Suggested turfs
+Games needing players
+Upcoming booking
+Book
+Search turfs
+View map
+Around me
+Filter by 5-a-side, 7-a-side, 11-a-side
+Filter by floodlights, parking, changing rooms, security, price
+Book slot
+Pay deposit/full/split
+Play / Find Match
+Join casual game
+Create game
+Team vs team challenge
+Need players
+Need goalkeeper
+Open slots
+Level
+Price per player
+Community
+Players
+Teams
+Friends
+Nearby players
+Team invites
+Player positions
+Profile
+My bookings
+My games
+My team
+My stats
+Wallet
+Settings
+32. The simplest MVP version
+
+For your first version, do not build everything at once. Start with this:
+
+User registration/login
+Home with quick actions
+Turf listing
+Turf detail page
+Availability calendar
+Booking with M-Pesa deposit/full payment
+Split payment
+Find match / open game
+Player profile
+Notifications
+Admin panel for turf owners
+
+Then later add:
+
+Teams
+Leagues
+Tournaments
+Player ratings
+Wallet
+Coaching
+Premium
+Advanced stats
+33. Best Playtomic-inspired feature hierarchy for your platform
+
+Use this structure:
+
+App
+├── Home
+│   ├── Welcome
+│   ├── Notifications
+│   ├── Quick Actions
+│   │   ├── Book Turf
+│   │   ├── Find Game
+│   │   ├── Create Team
+│   │   └── Compete
+│   ├── Games Near You
+│   ├── Suggested Turfs
+│   └── Suggested Players
+│
+├── Book
+│   ├── Search
+│   ├── Map
+│   ├── Filters
+│   ├── Turf List
+│   ├── Turf Detail
+│   ├── Availability
+│   ├── Checkout
+│   └── Confirmation
+│
+├── Play
+│   ├── Open Games
+│   ├── Create Game
+│   ├── Join Game
+│   ├── Team Challenge
+│   └── Community Game
+│
+├── Compete
+│   ├── Tournaments
+│   ├── Leagues
+│   ├── Standings
+│   └── Results
+│
+├── Community
+│   ├── Players
+│   ├── Teams
+│   ├── Friends
+│   └── Invites
+│
+└── Profile
+    ├── My Activity
+    ├── My Bookings
+    ├── My Games
+    ├── My Team
+    ├── Stats
+    ├── Wallet
+    └── Settings
+
+This is the cleanest way to borrow Playtomic’s strength without copying it blindly

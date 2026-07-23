@@ -1,0 +1,1803 @@
+Below is the Playtomic-style football turf booking app blueprint. I’ll wire every Playtomic-style component into a football/turf equivalent, but make it fit how football actually works in Kenya/Nairobi: 5-a-side, 6-a-side, 7-a-side, 11-a-side, night games, team captains, M-Pesa deposits, split payments, goalkeepers, team challenges, open games, leagues, tournaments, and turf owner operations.
+
+Think of the app as:
+
+“Playtomic for football turfs — book a pitch, find players, join games, create teams, challenge teams, pay easily, and compete.”
+
+1. Core app concept
+
+The app should not only be a turf booking system.
+
+It should be a full football ecosystem:
+
+Football Turf App
+├── Book a Turf
+├── Find a Game
+├── Create a Game
+├── Join a Team
+├── Challenge Another Team
+├── Join a Tournament
+├── Track Player Stats
+├── Pay by M-Pesa
+├── Split Cost with Players
+├── Follow Turfs, Teams, and Players
+└── Manage Upcoming Matches
+
+Playtomic works because it connects venue + player + match + payment + competition.
+
+Your football version should connect:
+
+Turf + Captain + Players + Teams + Payments + Match History + Community
+2. Main bottom navigation
+
+Use five main tabs.
+
+Bottom Navigation
+├── Home
+├── Book
+├── Play
+├── Community
+└── Profile
+1. Home
+
+The dashboard. Shows quick actions, upcoming games, suggested turfs, and games needing players.
+
+2. Book
+
+Search and book turfs by location, time, size, price, and amenities.
+
+3. Play
+
+Find open football games, create a match, join a team, or challenge another team.
+
+4. Community
+
+Players, teams, captains, friends, clubs, and turf communities.
+
+5. Profile
+
+Player identity, bookings, payments, teams, stats, wallet, and settings.
+
+3. Home screen
+Playtomic component
+
+Welcome header, notification bell, quick icons, casual match suggestions, suggested clubs, suggested friends.
+
+Football turf equivalent
+
+The home screen should immediately answer:
+
+Do you want to book a turf?
+Do you want to join a game?
+Do you need players?
+Do you want to challenge another team?
+Do you want to compete?
+Home screen layout
+Home Screen
+├── Top Bar
+│   ├── Location: Nairobi / Around me
+│   ├── Notification bell
+│   └── Profile shortcut
+│
+├── Welcome Header
+│   └── "Ready for a game, Hassan?"
+│
+├── Quick Action Icons
+│   ├── Book Turf
+│   ├── Find Game
+│   ├── Create Game
+│   ├── Challenge Team
+│   └── Tournaments
+│
+├── Your Next Game
+│   ├── Date/time
+│   ├── Turf
+│   ├── Team/opponent
+│   ├── Payment status
+│   └── Directions
+│
+├── Games Needing Players
+│   ├── Need 2 players
+│   ├── Need goalkeeper
+│   ├── Need defender
+│   └── Join button
+│
+├── Suggested Turfs Near You
+│   ├── Turf cards
+│   └── See all
+│
+├── Suggested Teams
+│   ├── Teams looking for players
+│   └── Join/request button
+│
+└── Suggested Players
+    ├── Similar level players
+    └── Add/follow
+User stories
+
+As a football player, I want to see games near me immediately so that I can join a match without searching too much.
+
+As a team captain, I want quick access to book a turf, create a match, and invite players so that I can organize games faster.
+
+As a casual player, I want to see games that need players so that I can play even when I do not have a team.
+
+4. Quick action icons
+
+In Playtomic, the quick actions are:
+
+Book
+Learn
+Compete
+Find Match
+
+For football, use:
+
+Book Turf
+Find Game
+Create Game
+Challenge Team
+Compete
+1. Book Turf
+
+For captains or groups that already have players.
+
+2. Find Game
+
+For solo players who want to join open games.
+
+3. Create Game
+
+For captains who have booked or want to organize a match.
+
+4. Challenge Team
+
+For organized teams looking for opponents.
+
+5. Compete
+
+For tournaments, leagues, and cup competitions.
+
+5. Book tab
+Playtomic component
+
+Search clubs, view map, search field, around me, favorite filter, filters, list of courts.
+
+Football turf equivalent
+
+Search turfs, view map, find nearby pitches, filter by size, availability, lighting, price, parking, and surface.
+
+Book screen structure
+Book Screen
+├── Search Header
+│   ├── Search field: "Search turfs, areas, or venues"
+│   ├── Around me
+│   ├── View map
+│   └── Favorites filter
+│
+├── Sport / Format Selector
+│   ├── 5-a-side
+│   ├── 6-a-side
+│   ├── 7-a-side
+│   ├── 9-a-side
+│   └── 11-a-side
+│
+├── Date & Time Filter
+│   ├── Today
+│   ├── Tomorrow
+│   ├── Weekend
+│   ├── Evening
+│   └── Custom date/time
+│
+├── Filters
+│   ├── Price range
+│   ├── Distance
+│   ├── Floodlights
+│   ├── Parking
+│   ├── Changing rooms
+│   ├── Showers
+│   ├── Security
+│   ├── Spectator area
+│   ├── Ball provided
+│   ├── Referee available
+│   ├── Bibs available
+│   ├── Indoor/covered
+│   └── Favorite turfs only
+│
+└── Turf List
+    ├── Turf image
+    ├── Turf name
+    ├── Area
+    ├── Distance
+    ├── Available time
+    ├── Price
+    ├── Pitch sizes
+    ├── Amenities icons
+    └── Book button
+Football-specific filters
+
+This is where your app becomes better than a normal booking system.
+
+Football Filters
+├── Pitch Size
+│   ├── 5-a-side
+│   ├── 6-a-side
+│   ├── 7-a-side
+│   ├── 9-a-side
+│   └── 11-a-side
+│
+├── Surface
+│   ├── Artificial turf
+│   ├── Natural grass
+│   ├── Indoor turf
+│   └── Futsal court
+│
+├── Time
+│   ├── Morning
+│   ├── Afternoon
+│   ├── Evening
+│   └── Late night
+│
+├── Amenities
+│   ├── Floodlights
+│   ├── Parking
+│   ├── Showers
+│   ├── Changing rooms
+│   ├── Lockers
+│   ├── Café
+│   ├── Seating area
+│   ├── Security
+│   └── First aid
+│
+├── Match Support
+│   ├── Referee available
+│   ├── Ball provided
+│   ├── Bibs provided
+│   ├── Photographer/video available
+│   └── Scoreboard available
+│
+└── Payment
+    ├── M-Pesa accepted
+    ├── Deposit allowed
+    ├── Full payment required
+    └── Split payment supported
+6. Turf listing card
+Playtomic equivalent
+
+Club/court card with image, name, time, price, heart.
+
+Football version
+
+Each turf card should show:
+
+Turf Card
+├── Turf cover image
+├── Turf name
+├── Location/area
+├── Distance from user
+├── Available slots today
+├── Starting price
+├── Pitch sizes
+├── Icons
+│   ├── Parking
+│   ├── Floodlights
+│   ├── Changing rooms
+│   └── Security
+├── Rating/reviews
+├── Favorite heart
+└── Book CTA
+
+Example card:
+
+Ligi Ndogo Grounds
+Ngong Road • 3.2 km away
+Available: 7:00 PM, 8:00 PM, 9:00 PM
+5-a-side • 7-a-side • Floodlights • Parking
+From KES 4,000/hr
+[Book Now]
+User story
+
+As a captain, I want to compare turfs by distance, price, pitch size, and available time so that I can pick the best place for my team.
+
+7. Map view
+Playtomic component
+
+View map with clubs around the user.
+
+Football equivalent
+
+Map of turfs around the player.
+
+Map View
+├── User location pin
+├── Turf pins
+├── Price labels
+├── Availability indicator
+├── Search this area
+├── Bottom turf preview card
+├── Filter button
+└── List/map toggle
+
+Pin examples:
+
+KES 4K
+7PM
+5v5
+
+A turf pin should show useful information before clicking.
+
+User story
+
+As a player, I want to view nearby turfs on a map so that I can choose one based on convenience and travel time.
+
+8. Turf detail page
+Playtomic equivalent
+
+Club profile with home tab, book tab, open matches, amenities, map, opening hours, top players.
+
+Football equivalent
+
+Each turf has a full venue profile.
+
+Turf detail page structure
+Turf Detail Page
+├── Header
+│   ├── Cover image
+│   ├── Turf logo
+│   ├── Turf name
+│   ├── Area/location
+│   ├── Favorite heart
+│   ├── Share button
+│   └── Rating
+│
+├── Tabs
+│   ├── Home
+│   ├── Book
+│   ├── Open Games
+│   ├── Teams
+│   └── Competitions
+9. Turf Home tab
+Sections
+Turf Home Tab
+├── About the Turf
+├── Available Pitch Types
+├── Amenities
+├── Map & Directions
+├── Opening Hours
+├── House Rules
+├── Cancellation Policy
+├── Top Teams
+├── Top Players
+├── Upcoming Open Games
+├── Upcoming Tournaments
+└── Reviews
+Available pitch types
+Pitch Types
+├── 5-a-side pitch
+├── 6-a-side pitch
+├── 7-a-side pitch
+├── 11-a-side pitch
+├── Futsal court
+└── Training area
+
+Each pitch type should show:
+
+Pitch Card
+├── Pitch name
+├── Size
+├── Surface
+├── Lighting
+├── Max players
+├── Price per hour
+└── View availability
+Amenities
+
+Use icon-based amenities.
+
+Amenities
+├── Floodlights
+├── Parking
+├── Changing rooms
+├── Showers
+├── Toilets
+├── Lockers
+├── Café/restaurant
+├── Security
+├── Ball rental
+├── Bibs
+├── Referee on request
+├── First aid
+├── Spectator seating
+├── Water point
+├── Mosque/prayer space if available
+├── Kids area if available
+└── Video recording if available
+House rules
+
+Football turfs need stronger rules than racket clubs.
+
+House Rules
+├── No metal studs
+├── Turf shoes only
+├── Arrive 15 minutes early
+├── Payment must be cleared before kickoff
+├── No alcohol/smoking if venue forbids
+├── Respect referees and staff
+├── Damage charges apply
+├── Late arrival does not extend booking
+└── Teams must vacate pitch on time
+User story
+
+As a captain, I want to see turf amenities, rules, map, opening hours, and pitch types so that I know whether the venue suits my team before booking.
+
+10. Turf Book tab
+Playtomic equivalent
+
+Calendar, time buttons, available/unavailable slots, disabled crossed-out times.
+
+Football equivalent
+
+Pitch availability by date, pitch size, and time.
+
+Book tab structure
+Book Tab
+├── Date selector
+├── Pitch size selector
+│   ├── 5-a-side
+│   ├── 6-a-side
+│   ├── 7-a-side
+│   └── 11-a-side
+├── Duration selector
+│   ├── 30 mins
+│   ├── 1 hour
+│   ├── 1.5 hours
+│   └── 2 hours
+├── Time slots
+│   ├── Available
+│   ├── Unavailable
+│   ├── Reserved
+│   ├── Maintenance
+│   └── Peak time
+└── Book button
+Time slot design
+
+Available slot:
+
+7:00 PM
+KES 4,000/hr
+Available
+
+Unavailable slot:
+
+8:00 PM
+Booked
+Disabled / crossed out
+
+Peak slot:
+
+9:00 PM
+KES 5,000/hr
+Peak Time
+
+Deposit slot:
+
+10:00 PM
+KES 4,500/hr
+Deposit: KES 1,000
+User story
+
+As a captain, I want to see available and unavailable turf slots clearly so that I can book a time without calling the venue.
+
+11. Booking checkout
+Playtomic equivalent
+
+Booking summary, add friends, pay full or split, confirmation.
+
+Football equivalent
+
+Football booking checkout must handle captains, deposits, split payments, and team invites.
+
+Checkout screen
+Booking Checkout
+├── Booking Summary
+│   ├── Turf name
+│   ├── Pitch
+│   ├── Format: 5v5 / 7v7 / 11v11
+│   ├── Date
+│   ├── Time
+│   ├── Duration
+│   ├── Total price
+│   └── Deposit required
+│
+├── Game Type
+│   ├── Private team booking
+│   ├── Open game
+│   ├── Team vs team
+│   └── Training session
+│
+├── Payment Option
+│   ├── Pay full amount
+│   ├── Pay deposit only
+│   ├── Split among players
+│   └── Team wallet
+│
+├── Invite Players
+│   ├── Add from contacts
+│   ├── Add team members
+│   ├── Share link
+│   └── Auto-split cost
+│
+├── Add-ons
+│   ├── Referee
+│   ├── Ball
+│   ├── Bibs
+│   ├── Photographer
+│   └── Water package
+│
+└── Confirm & Pay
+Payment options
+
+This is critical for Kenya.
+
+Payment Methods
+├── M-Pesa STK Push
+├── Card
+├── Wallet
+├── Team wallet
+├── Club/turf credit
+└── Promo code
+Split payment flow
+
+Example:
+
+Total: KES 5,000
+Players: 10
+Each player pays: KES 500
+Captain deposit: KES 1,000
+Remaining balance: KES 4,000
+
+Statuses:
+
+Player Payment Status
+├── Paid
+├── Pending
+├── Failed
+├── Captain paid for player
+└── Removed from slot
+User stories
+
+As a captain, I want to pay only a deposit so that I can secure the turf before collecting money from players.
+
+As a player, I want to pay my share directly in the app so that I do not have to send money manually to the captain.
+
+As a turf owner, I want payment confirmed before kickoff so that I reduce no-shows and unpaid bookings.
+
+12. Booking confirmation page
+Sections
+Booking Confirmation
+├── Success message
+├── Booking code
+├── Turf name
+├── Date/time
+├── Pitch
+├── Map/directions
+├── Payment status
+├── Player payment list
+├── Share invite link
+├── Add to calendar
+├── Contact turf
+└── Cancellation policy
+User story
+
+As a captain, I want confirmation details and a shareable invite link so that I can quickly notify all players.
+
+13. Open Games
+Playtomic equivalent
+
+Open Matches.
+
+Football equivalent
+
+Open Games are public football matches that need players.
+
+This is one of the most important modules.
+
+Open Games screen
+Open Games
+├── Filters
+│   ├── Location
+│   ├── Date
+│   ├── Time
+│   ├── Format: 5v5 / 7v7 / 11v11
+│   ├── Skill level
+│   ├── Position needed
+│   ├── Price per player
+│   ├── Casual/competitive
+│   └── Turf
+│
+├── Game Cards
+│   ├── Game title
+│   ├── Turf
+│   ├── Time
+│   ├── Format
+│   ├── Players joined
+│   ├── Positions needed
+│   ├── Price per player
+│   └── Join button
+│
+└── Start Game Button
+Open Game card
+
+Example:
+
+Friday Night 7v7
+Kilimani Turf • 8:00 PM
+Need: 1 Goalkeeper, 2 Midfielders
+Level: Intermediate
+KES 500/player
+8/14 joined
+[Join Game]
+Player slots
+
+Football needs position-based slots.
+
+Player Slots
+├── Goalkeeper
+├── Defender
+├── Midfielder
+├── Winger
+├── Striker
+└── Any position
+
+For 5-a-side:
+
+5v5 Slots
+├── GK
+├── Defender
+├── Midfielder
+├── Forward
+└── Any
+
+For 7-a-side:
+
+7v7 Slots
+├── GK
+├── 2 Defenders
+├── 2 Midfielders
+├── 2 Forwards
+
+For 11-a-side:
+
+11v11 Slots
+├── GK
+├── RB
+├── CB
+├── CB
+├── LB
+├── CDM
+├── CM
+├── CAM
+├── RW
+├── LW
+└── ST
+User story
+
+As a solo footballer, I want to join games that need my position so that I can play where I am useful.
+
+14. Create Game
+Playtomic equivalent
+
+Create Open Match / Community Match.
+
+Football equivalent
+
+Create football game.
+
+Create Game flow
+Create Game
+├── Step 1: Choose game source
+│   ├── Book new turf
+│   ├── Use existing booking
+│   └── I already have a venue
+│
+├── Step 2: Game format
+│   ├── 5v5
+│   ├── 6v6
+│   ├── 7v7
+│   ├── 9v9
+│   └── 11v11
+│
+├── Step 3: Game type
+│   ├── Private game
+│   ├── Open game
+│   ├── Team vs team
+│   ├── Training
+│   └── Trial match
+│
+├── Step 4: Level
+│   ├── Beginner
+│   ├── Casual
+│   ├── Intermediate
+│   ├── Competitive
+│   └── Semi-pro
+│
+├── Step 5: Positions needed
+│   ├── Goalkeeper
+│   ├── Defender
+│   ├── Midfielder
+│   ├── Winger
+│   └── Striker
+│
+├── Step 6: Payment setup
+│   ├── Captain pays
+│   ├── Split equally
+│   ├── Team A pays / Team B pays
+│   └── Free game
+│
+├── Step 7: Visibility
+│   ├── Public
+│   ├── Friends only
+│   ├── Team only
+│   └── Invite link only
+│
+└── Step 8: Publish game
+User stories
+
+As a captain, I want to create a public game and list missing positions so that suitable players can join.
+
+As a player, I want to see the game level before joining so that I do not enter a game that is too difficult or too easy.
+
+15. Community Game
+Playtomic equivalent
+
+Community Match: user already knows where they are playing.
+
+Football equivalent
+
+Community Game: match outside listed turfs.
+
+Use case
+
+A user has already booked a school field, estate pitch, church ground, company pitch, or private turf manually.
+
+They still want to use the app to organize players.
+
+Community Game fields
+Community Game
+├── Game title
+├── Location name
+├── Pin location
+├── Date/time
+├── Format
+├── Number of players
+├── Skill level
+├── Positions needed
+├── Price per player
+├── Court/pitch already booked?
+├── Payment handled in app?
+├── Public/private
+└── Share link
+Important rule
+
+For Community Games, make it clear:
+
+This venue is not managed by the app.
+The organizer is responsible for pitch booking and venue payment.
+User story
+
+As a player who already has a pitch, I want to create a community game so that I can organize players and payments in one place.
+
+16. Team vs Team Challenge
+
+This is where your football app can beat Playtomic because football is naturally team-based.
+
+Challenge Team module
+Challenge Team
+├── Find opponent team
+├── Filter by level
+├── Filter by area
+├── Filter by format
+├── Send challenge
+├── Propose date/time
+├── Propose turf
+├── Agree payment split
+├── Confirm match
+└── Record result
+Team challenge card
+South C Ballers
+Level: Competitive
+Format: 7v7
+Home area: South C
+Record: 8W - 2D - 3L
+Available: Fridays, Sundays
+[Challenge]
+Challenge flow
+Team A sends challenge
+        ↓
+Team B accepts / counters
+        ↓
+Both agree turf and time
+        ↓
+Captain pays deposit
+        ↓
+Players confirm availability
+        ↓
+Match happens
+        ↓
+Score recorded
+        ↓
+Team rankings updated
+User stories
+
+As a team captain, I want to challenge another team so that we can organize competitive matches easily.
+
+As a team, I want a match record so that other teams know our level before challenging us.
+
+17. Team profiles
+Playtomic equivalent
+
+Player profiles and club communities.
+
+Football equivalent
+
+You need both player profiles and team profiles.
+
+Team profile structure
+Team Profile
+├── Team logo
+├── Team name
+├── Home area
+├── Main turf
+├── Format: 5v5 / 7v7 / 11v11
+├── Level
+├── Captain
+├── Squad list
+├── Preferred playing days
+├── Record
+│   ├── Wins
+│   ├── Draws
+│   ├── Losses
+│   └── Goals scored/conceded
+├── Upcoming matches
+├── Past results
+├── Open positions
+└── Challenge button
+Team roles
+Team Roles
+├── Captain
+├── Assistant captain
+├── Player
+├── Guest player
+├── Goalkeeper
+├── Coach/manager
+└── Treasurer
+User stories
+
+As a captain, I want to create a team profile so that I can manage my squad and receive match challenges.
+
+As a player, I want to join a team so that I can participate in regular games.
+
+18. Player profile
+Playtomic equivalent
+
+My Profile with photo, level, stats, friends, favorite clubs.
+
+Football equivalent
+
+Player football identity.
+
+Player profile structure
+Player Profile
+├── Profile photo
+├── Name
+├── Location
+├── Main position
+├── Secondary positions
+├── Preferred foot
+├── Skill level
+├── Availability
+├── Teams
+├── Favorite turfs
+├── Match history
+├── Stats
+├── Reliability score
+├── Player tags
+└── Follow / invite button
+Football-specific player fields
+Player Details
+├── Position
+│   ├── Goalkeeper
+│   ├── Defender
+│   ├── Midfielder
+│   ├── Winger
+│   └── Striker
+│
+├── Preferred foot
+│   ├── Right
+│   ├── Left
+│   └── Both
+│
+├── Playing style
+│   ├── Fast
+│   ├── Technical
+│   ├── Physical
+│   ├── Defensive
+│   ├── Playmaker
+│   └── Finisher
+│
+├── Availability
+│   ├── Weekday evenings
+│   ├── Saturday morning
+│   ├── Saturday evening
+│   └── Sunday afternoon
+│
+└── Level
+    ├── Beginner
+    ├── Casual
+    ├── Intermediate
+    ├── Competitive
+    └── Semi-pro
+User story
+
+As a football player, I want a profile showing my position, level, and availability so that captains can invite me to suitable matches.
+
+19. Football level system
+
+Playtomic has player level. Your app needs a football-friendly level.
+
+Simple level system
+Football Level
+├── 1.0 - Beginner
+├── 2.0 - Casual
+├── 3.0 - Intermediate
+├── 4.0 - Competitive
+└── 5.0 - Elite / Semi-pro
+Level inputs
+
+Use a mix of self-selection and match history.
+
+Level Calculation Inputs
+├── Self-declared level
+├── Captain rating
+├── Match results
+├── Team level
+├── Number of games played
+├── Reliability
+├── Position performance
+└── Tournament performance
+Do not overcomplicate the first version
+
+For MVP:
+
+MVP Level
+├── User chooses level during onboarding
+├── Captains can rate after games
+├── App adjusts slowly after repeated matches
+User story
+
+As a player, I want to join games near my level so that matches are balanced and enjoyable.
+
+20. Match detail page
+Playtomic equivalent
+
+Open match details with players, level, price, join button.
+
+Football equivalent
+
+Full game detail page.
+
+Match detail structure
+Match Detail
+├── Game title
+├── Turf/location
+├── Date/time
+├── Format
+├── Level
+├── Game type
+│   ├── Casual
+│   ├── Competitive
+│   ├── Training
+│   └── Team challenge
+├── Price per player
+├── Payment status
+├── Players joined
+├── Positions needed
+├── Team layout
+├── Captain details
+├── Rules
+├── Join/request button
+├── Share button
+├── Chat/comments
+├── Add to calendar
+└── Directions
+Team layout view
+
+For 7v7:
+
+Team A
+GK: Brian
+DEF: Musa
+DEF: Allan
+MID: Hassan
+MID: Kevin
+FWD: John
+FWD: Open
+
+Team B
+GK: Open
+DEF: Peter
+DEF: Mark
+MID: Open
+MID: Alex
+FWD: Steve
+FWD: James
+
+This is better than a plain list.
+
+User story
+
+As a player, I want to see who is playing, what positions are open, and how much I need to pay before joining a game.
+
+21. Join Game flow
+Steps
+Join Game
+├── Open game card
+├── View match details
+├── Select position
+├── Confirm level fit
+├── Pay player share
+├── Join game
+├── Receive confirmation
+└── Match appears in profile
+Join states
+Join States
+├── Join instantly
+├── Request to join
+├── Waiting for captain approval
+├── Payment pending
+├── Joined
+├── Removed
+├── Game full
+└── Cancelled
+User story
+
+As a player, I want to request or instantly join a game so that I can secure my slot.
+
+22. Captain approval
+
+Football open games often need captain control.
+
+Approval options
+Captain Approval
+├── Auto-approve anyone
+├── Approve by level
+├── Approve by position
+├── Approve friends/team members only
+└── Manual approval
+User story
+
+As a captain, I want to approve players before they join so that the game remains balanced and reliable.
+
+23. Game chat
+
+Playtomic may have match communication. For football, this is very important.
+
+Match chat features
+Game Chat
+├── Match-specific chat
+├── Captain announcement
+├── Payment reminders
+├── Location pin
+├── Kit color discussion
+├── Arrival time
+├── Replacement requests
+└── Post-match discussion
+User story
+
+As a match participant, I want a game chat so that players can coordinate arrival time, kit color, and last-minute changes.
+
+24. Kit color feature
+
+Football needs this. Playtomic does not need it much.
+
+Kit color module
+Kit Color
+├── Team A color
+├── Team B color
+├── Bibs needed?
+├── Turf provides bibs?
+└── Captain announcement
+
+Example:
+
+Team A: Black
+Team B: White
+Bibs: Provided by turf
+User story
+
+As a captain, I want to set kit colors so that teams do not clash during the game.
+
+25. Goalkeeper-specific feature
+
+This is a huge football-specific feature.
+
+Goalkeeper slot
+Goalkeeper Feature
+├── Mark game as needing goalkeeper
+├── Goalkeeper pays discounted/free rate
+├── Search goalkeepers nearby
+├── Invite goalkeeper
+├── Goalkeeper reliability rating
+└── Emergency keeper request
+Example
+Need Goalkeeper
+Game: 7v7 at Kilimani Turf
+Time: 8:00 PM
+Keeper fee: Free
+[Invite Keepers Nearby]
+User story
+
+As a captain, I want to find a goalkeeper quickly so that the game can happen properly.
+
+26. Payments and M-Pesa
+
+This should be better than Playtomic for your local market.
+
+Payment states
+Payment Status
+├── Deposit paid
+├── Fully paid
+├── Player share pending
+├── Partially paid
+├── Failed
+├── Refunded
+├── Cancelled
+└── Debt
+M-Pesa split payment
+M-Pesa Split Flow
+├── Captain creates booking
+├── Captain pays deposit
+├── App calculates player share
+├── Players receive payment request
+├── Each player pays via STK Push
+├── Captain sees who has paid
+├── Unpaid players receive reminders
+└── Booking is cleared before kickoff
+Payment reminders
+Payment Reminder
+├── 24 hours before game
+├── 6 hours before game
+├── 1 hour before game
+├── Captain manual reminder
+└── Auto-remove unpaid player if enabled
+User stories
+
+As a captain, I want to see who has paid so that I do not chase players manually.
+
+As a player, I want to pay my share through M-Pesa so that payment is fast and trusted.
+
+As a turf owner, I want deposits and balances tracked so that bookings are not abused.
+
+27. Cancellation and refund policy
+
+Football turfs need strict cancellation logic.
+
+Cancellation rules
+Cancellation Policy
+├── Free cancellation before X hours
+├── Deposit non-refundable after X hours
+├── Rain/weather policy
+├── Turf owner approval required
+├── Replacement booking allowed
+├── Reschedule allowed
+└── No-show penalty
+Football-specific situations
+Cancellation Cases
+├── Captain cancels
+├── Turf cancels
+├── Rain makes pitch unusable
+├── Not enough players
+├── Opponent team fails to show
+├── Payment not completed
+└── Maintenance issue
+User story
+
+As a captain, I want clear cancellation and refund rules before booking so that I understand the financial risk.
+
+28. No-show and reliability
+
+This is very important for football.
+
+Reliability score
+Reliability Score
+├── Joined and attended
+├── Cancelled early
+├── Cancelled late
+├── No-show
+├── Paid on time
+├── Captain rating
+└── Repeat behavior
+Player badge examples
+Badges
+├── Reliable Player
+├── Always Pays
+├── Good Captain
+├── Top Keeper
+├── Team Player
+├── No-show Risk
+└── New Player
+User story
+
+As a captain, I want to see player reliability so that I avoid people who join but do not show up.
+
+29. Learn / Training
+Playtomic equivalent
+
+Learn section for classes.
+
+Football equivalent
+
+Training, coaching, academy sessions, goalkeeper training, fitness drills.
+
+Learn screen
+Learn
+├── Football classes
+├── Private coaching
+├── Goalkeeper training
+├── Kids academy
+├── Fitness sessions
+├── Team training slots
+├── Beginner sessions
+├── Position-specific training
+└── Coach profiles
+Training card
+Goalkeeper Training
+Kilimani Turf
+Saturday 9:00 AM
+Coach: Kevin
+Level: Beginner - Intermediate
+KES 800/player
+8 spots left
+[Book]
+User story
+
+As a player, I want to find football training sessions so that I can improve my skills and fitness.
+
+30. Compete / tournaments
+Playtomic equivalent
+
+Compete: leagues, tournaments, rankings.
+
+Football equivalent
+
+Football tournaments, leagues, cups, corporate leagues, estate leagues.
+
+Compete screen
+Compete
+├── Tournaments
+├── Leagues
+├── Cups
+├── Corporate competitions
+├── School/college leagues
+├── Rankings
+├── Fixtures
+├── Results
+└── Standings
+Tournament detail page
+Tournament Detail
+├── Tournament name
+├── Turf/venue
+├── Date
+├── Format: 5v5 / 7v7 / 11v11
+├── Entry fee
+├── Prize
+├── Number of teams
+├── Registration deadline
+├── Rules
+├── Fixtures
+├── Groups
+├── Knockout bracket
+├── Standings
+├── Results
+└── Register team
+League detail page
+League Detail
+├── League name
+├── Season
+├── Division
+├── Teams
+├── Fixtures
+├── Standings
+├── Results
+├── Top scorers
+├── Clean sheets
+├── Cards
+├── Rules
+└── Join/register
+User stories
+
+As a team captain, I want to register my team for tournaments so that we can compete officially.
+
+As a player, I want to see fixtures and standings so that I can follow my team’s progress.
+
+31. Match results and stats
+Playtomic equivalent
+
+Results and level.
+
+Football equivalent
+
+Game scores, scorers, assists, MVP, team record, player history.
+
+Result entry
+Result Entry
+├── Final score
+├── Team A goals
+├── Team B goals
+├── Goal scorers
+├── Assists
+├── MVP
+├── Cards
+├── Clean sheet
+├── Captain confirmation
+└── Dispute result
+Simple MVP result
+
+For MVP, do not start with too many stats.
+
+Start with:
+
+MVP Result Fields
+├── Team A score
+├── Team B score
+├── Winner
+├── Captain confirmation
+└── Optional scorers
+
+Later add:
+
+Advanced Stats
+├── Goals
+├── Assists
+├── Saves
+├── Clean sheets
+├── Yellow cards
+├── Red cards
+├── MVP votes
+├── Win rate
+└── Attendance
+User story
+
+As a captain, I want to enter match results so that team records and rankings stay updated.
+
+32. Community tab
+Playtomic equivalent
+
+Players, friends, suggested players, club community.
+
+Football equivalent
+
+Players, teams, captains, turfs, open squads.
+
+Community screen
+Community
+├── Players
+├── Teams
+├── Captains
+├── Goalkeepers
+├── Turfs
+├── Friends
+├── Nearby games
+└── Suggested connections
+Community filters
+Community Filters
+├── Position
+├── Level
+├── Location
+├── Availability
+├── Team status
+├── Looking for team
+├── Looking for players
+└── Reliable players only
+User stories
+
+As a player, I want to find teams looking for my position so that I can join regular games.
+
+As a captain, I want to find players by position and reliability so that I can complete my squad.
+
+33. Profile tab
+Profile structure
+Profile
+├── Header
+│   ├── Photo
+│   ├── Name
+│   ├── Position
+│   ├── Level
+│   └── Reliability score
+│
+├── My Activity
+│   ├── Upcoming games
+│   ├── Past games
+│   ├── Bookings
+│   └── Training sessions
+│
+├── My Teams
+│   ├── Teams I captain
+│   ├── Teams I play for
+│   └── Team invites
+│
+├── My Stats
+│   ├── Games played
+│   ├── Wins/draws/losses
+│   ├── Goals
+│   ├── Assists
+│   └── Attendance
+│
+├── Favorite Turfs
+├── Wallet & Payments
+├── Notifications
+├── Settings
+└── Help
+User story
+
+As a player, I want one profile showing my games, teams, stats, payments, and favorite turfs so that I can manage my football life in one place.
+
+34. Notifications
+Notification types
+Notifications
+├── Booking confirmed
+├── Booking cancelled
+├── Payment request
+├── Payment received
+├── Player joined game
+├── Player left game
+├── Captain approved request
+├── Game is full
+├── Game needs goalkeeper
+├── Match reminder
+├── Turf changed/cancelled
+├── Team challenge received
+├── Tournament fixture released
+├── Result pending
+├── Result confirmed
+├── Refund processed
+└── No-show warning
+User story
+
+As a player, I want notifications for games, payments, team invites, and cancellations so that I do not miss important updates.
+
+35. Favorite system
+Playtomic equivalent
+
+Favorite clubs.
+
+Football equivalent
+
+Favorite turfs, favorite teams, favorite players.
+
+Favorite entities
+Favorites
+├── Favorite turfs
+├── Favorite players
+├── Favorite teams
+├── Favorite captains
+└── Favorite tournaments
+User story
+
+As a player, I want to favorite my usual turfs so that I can book them faster.
+
+36. Turf owner side
+
+Even though the user app is the main focus, this platform needs a turf owner/admin app.
+
+Turf owner dashboard
+Turf Owner Dashboard
+├── Bookings calendar
+├── Pitch availability
+├── Pricing
+├── Payments
+├── Deposits
+├── Refunds
+├── Open games
+├── Tournaments
+├── Customer list
+├── Reviews
+├── Reports
+└── Staff users
+Turf owner features
+Turf Management
+├── Add pitches
+├── Set pitch size
+├── Set hourly prices
+├── Set peak/off-peak prices
+├── Block maintenance times
+├── Confirm manual bookings
+├── Manage deposits
+├── Manage cancellations
+├── Add amenities
+├── Upload photos
+├── Configure rules
+├── Add referees
+├── Add equipment rentals
+└── View revenue reports
+User story
+
+As a turf owner, I want to manage availability, pricing, bookings, and payments so that customers can book online without calling me.
+
+37. Full app sitemap
+Football Turf App
+├── Auth
+│   ├── Login
+│   ├── Register
+│   ├── OTP
+│   ├── Forgot Password
+│   └── Onboarding
+│
+├── Onboarding
+│   ├── Select location
+│   ├── Select position
+│   ├── Select level
+│   ├── Select availability
+│   ├── Add profile photo
+│   └── Follow turfs/teams
+│
+├── Home
+│   ├── Quick actions
+│   ├── Upcoming game
+│   ├── Games needing players
+│   ├── Suggested turfs
+│   ├── Suggested teams
+│   └── Suggested players
+│
+├── Book
+│   ├── Search turfs
+│   ├── Map view
+│   ├── Filters
+│   ├── Turf listing
+│   ├── Turf detail
+│   ├── Book pitch
+│   ├── Checkout
+│   └── Confirmation
+│
+├── Play
+│   ├── Open games
+│   ├── Create game
+│   ├── Join game
+│   ├── Community game
+│   ├── Team challenge
+│   └── Match details
+│
+├── Compete
+│   ├── Tournaments
+│   ├── Leagues
+│   ├── Fixtures
+│   ├── Standings
+│   ├── Results
+│   └── Rankings
+│
+├── Community
+│   ├── Players
+│   ├── Teams
+│   ├── Captains
+│   ├── Goalkeepers
+│   ├── Friends
+│   └── Invites
+│
+├── Profile
+│   ├── My activity
+│   ├── My bookings
+│   ├── My games
+│   ├── My teams
+│   ├── My stats
+│   ├── Favorite turfs
+│   ├── Wallet
+│   ├── Payments
+│   └── Settings
+│
+└── Support
+    ├── Help center
+    ├── Contact turf
+    ├── Report issue
+    ├── Refund request
+    └── Account deletion
+38. Complete user stories by module
+Authentication
+
+As a new user, I want to register using phone number, email, or Google so that I can start using the app quickly.
+
+As a user, I want OTP verification so that my phone number is trusted for M-Pesa and match communication.
+
+Onboarding
+
+As a player, I want to select my position, level, and location so that the app recommends suitable games.
+
+As a goalkeeper, I want to mark myself as a goalkeeper so that captains can invite me when they need one.
+
+Book turf
+
+As a captain, I want to search turfs by area, price, time, and pitch size so that I can find a suitable venue.
+
+As a captain, I want to view available and unavailable slots so that I can pick a confirmed time.
+
+As a captain, I want to pay a deposit so that I can reserve the turf without paying everything upfront.
+
+Open games
+
+As a solo player, I want to find open games near me so that I can play even without a team.
+
+As a player, I want to filter games by position needed so that I join games where I fit.
+
+As a captain, I want to create an open game and list missing positions so that I can fill the squad.
+
+Team challenge
+
+As a captain, I want to challenge another team so that we can organize competitive fixtures.
+
+As a team, I want to accept, reject, or counter a challenge so that both teams agree on time, venue, and payment.
+
+Payments
+
+As a player, I want to pay my share through M-Pesa so that I do not need to send cash to the captain.
+
+As a captain, I want to track who has paid so that I can manage the match financially.
+
+As a turf owner, I want deposits and balances visible so that I can reduce unpaid bookings.
+
+Teams
+
+As a captain, I want to create a team profile so that players can join and other teams can challenge us.
+
+As a player, I want to join a team so that I can participate in regular matches.
+
+As a captain, I want to invite players by position so that I can balance my squad.
+
+Community
+
+As a player, I want to discover nearby players so that I can build a regular football network.
+
+As a captain, I want to find reliable players so that my games do not collapse because of no-shows.
+
+Competitions
+
+As a team captain, I want to register for tournaments so that my team can compete.
+
+As a player, I want to see league fixtures, results, and standings so that I can follow progress.
+
+Results and stats
+
+As a captain, I want to enter final scores so that team records are updated.
+
+As a player, I want my games, goals, assists, and wins tracked so that I can see my progress.
+
+Notifications
+
+As a player, I want reminders before games so that I arrive on time.
+
+As a captain, I want alerts when players join, leave, or pay so that I can manage the game.
+
+39. MVP feature set
+
+Do not build the full thing at once. Start with the features that create the marketplace.
+
+MVP version
+MVP
+├── User registration
+├── Player profile
+├── Turf listing
+├── Turf detail
+├── Search and filters
+├── Availability calendar
+├── Booking checkout
+├── M-Pesa deposit/full payment
+├── Split payment
+├── Create open game
+├── Join open game
+├── Match detail
+├── Notifications
+├── Favorite turfs
+└── Turf owner dashboard
+Version 2
+Version 2
+├── Teams
+├── Team challenge
+├── Goalkeeper finder
+├── Player reliability
+├── Match chat
+├── Community games
+├── Results
+└── Basic stats
+Version 3
+Version 3
+├── Leagues
+├── Tournaments
+├── Team rankings
+├── Advanced player stats
+├── Referee booking
+├── Video/photo add-ons
+├── Wallet
+└── Premium features
+40. Best final navigation for your app
+
+This is the cleanest structure I would recommend.
+
+Home
+├── Book Turf
+├── Find Game
+├── Create Game
+├── Challenge Team
+└── Compete
+
+Book
+├── Search
+├── Map
+├── Filters
+├── Turf Detail
+└── Checkout
+
+Play
+├── Open Games
+├── My Games
+├── Create Game
+├── Team Challenge
+└── Community Game
+
+Community
+├── Players
+├── Teams
+├── Goalkeepers
+├── Captains
+└── Friends
+
+Profile
+├── My Activity
+├── My Bookings
+├── My Teams
+├── Stats
+├── Wallet
+└── Settings
+41. The most important Playtomic features to copy, but footballize
+Playtomic Feature	Football Turf Equivalent
+Book court	Book turf/pitch
+Club profile	Turf profile
+Court availability	Pitch time slots
+Open match	Open football game
+Community match	Community football game
+Player level	Football level
+Player profile	Football player profile
+Suggested clubs	Suggested turfs
+Suggested players	Suggested players by position
+Favorite club	Favorite turf
+Learn	Football training/coaching
+Compete	Tournaments/leagues
+Split payment	M-Pesa split payment
+Match results	Football scores/stats
+Club wallet	Turf/team wallet
+Top players	Top players/top teams
+Open match positions	Football positions needed
+Match type casual/competitive	Casual kickabout/competitive game
+Club amenities	Turf amenities
+Cancellation policy	Deposit/refund/no-show policy
+42. Your unique football advantage
+
+Do not clone Playtomic blindly. Football needs these features that Playtomic does not emphasize enough:
+
+Football-Specific Differentiators
+├── Goalkeeper finder
+├── Team vs team challenge
+├── Position-based joining
+├── M-Pesa deposit and split payments
+├── Captain dashboard
+├── Team profiles
+├── Kit color selection
+├── No-show reliability score
+├── Referee add-on
+├── Ball/bibs add-on
+├── Turf rules: no metal studs, arrive early
+├── Player availability calendar
+├── Team wallet
+├── Corporate/estate leagues
+└── Tournament brackets
+43. The final product sentence
+
+Your app should be positioned like this:
+
+A football turf booking and match-making platform where players can book pitches, join open games, create teams, challenge opponents, split payments, and compete in leagues or tournaments.
